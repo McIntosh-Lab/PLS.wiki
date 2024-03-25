@@ -1,156 +1,156 @@
 # User Guide for PLS Applications
 
 
-1.     Introduction
+[1.     Introduction](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137819)
 
-2.     PLS Applications Support
+[2.     PLS Applications Support](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137820)
 
-3.     System Requirement
+[3.     System Requirement](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137821)
 
-4.     Getting Started
+[4.     Getting Started](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137822)
 
-5.     Session Profile
+[5.     Session Profile](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137823)
 
-5.1.      Creating PET sessiondata file
+[5.1.      Creating PET sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137824)
 
-5.2.      Creating ERP sessiondata file
+[5.2.      Creating ERP sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137825)
 
-5.3.      Modifying ERP sessiondata file and saving to a different file name
+[5.3.      Modifying ERP sessiondata file and saving to a different file name](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137826)
 
-5.4.      Creating E.R.fMRI sessiondata file
+[5.4.      Creating E.R.fMRI sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137827)
 
-5.5.      Creating E.R.fMRI sessiondata file with user defined HRF
+[5.5.      Creating E.R.fMRI sessiondata file with user defined HRF](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137828)
 
-5.6.      Creating Blocked fMRI sessiondata file
+[5.6.      Creating Blocked fMRI sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137829)
 
-5.7.      Creating Structural sessiondata file
+[5.7.      Creating Structural sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137830)
 
-5.8.      Modifying Structural sessiondata file and saving to a different name
+[5.8.      Modifying Structural sessiondata file and saving to a different name](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137831)
 
-6.     Run PLS analysis
+[6.     Run PLS analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137832)
 
-7.     Show PLS Result
+[7.     Show PLS Result](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137833)
 
-7.1.      Displaying PET result file
+[7.1.      Displaying PET result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137834)
 
-7.1.1.       Singular Values Plot
+[7.1.1.       Singular Values Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137835)
 
-7.1.2.       Voxel Intensity Response
+[7.1.2.       Voxel Intensity Response](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137836)
 
-7.1.3.       Multiple Voxels Extraction
+[7.1.3.       Multiple Voxels Extraction](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137837)
 
-7.1.4.       Design LV and Design Scores Plot
+[7.1.4.       Design LV and Design Scores Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137838)
 
-7.1.5.       Task PLS Brain Scores with CI
+[7.1.5.       Task PLS Brain Scores with CI](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137839)
 
-7.1.6.       Brain Scores vs. Behavior Data Plot
+[7.1.6.       Brain Scores vs. Behavior Data Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137840)
 
-7.1.7.       Datamat Correlations Response
+[7.1.7.       Datamat Correlations Response](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137841)
 
-7.1.8.       Datamat Correlations Plot
+[7.1.8.       Datamat Correlations Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137842)
 
-7.1.9.       Cluster Report
+[7.1.9.       Cluster Report](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137843)
 
-7.1.10.     File menu
+[7.1.10.     File menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137844)
 
-7.2.      Displaying Structural MRI result file
+[7.2.      Displaying Structural MRI result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137845)
 
-7.3.      Displaying Blocked fMRI result file
+[7.3.      Displaying Blocked fMRI result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137846)
 
-7.4.      Displaying E.R.fMRI result file
+[7.4.      Displaying E.R.fMRI result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137847)
 
-7.4.1.       Different slices layout in result window
+[7.4.1.       Different slices layout in result window](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137848)
 
-7.4.2.       Response Function Plot vs. Voxel Intensity Response
+[7.4.2.       Response Function Plot vs. Voxel Intensity Response](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137849)
 
-7.4.3.       Temporal Brain Scores Plot
+[7.4.3.       Temporal Brain Scores Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137850)
 
-7.4.4.       Temporal Brain Correlation Plot
+[7.4.4.       Temporal Brain Correlation Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137851)
 
-7.4.5.       Different Datamat Correlations Response window
+[7.4.5.       Different Datamat Correlations Response window](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137852)
 
-7.5.      Displaying ERP result file
+[7.5.      Displaying ERP result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137853)
 
-7.5.1.       TOOL menu
+[7.5.1.       TOOL menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137854)
 
-7.5.2.       LEGEND menu
+[7.5.2.       LEGEND menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137855)
 
-7.5.3.       ZOOM menu
+[7.5.3.       ZOOM menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137856)
 
-7.5.4.       EDIT menu
+[7.5.4.       EDIT menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137857)
 
-7.5.5.       VIEW menu
+[7.5.5.       VIEW menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137858)
 
-8.     Seed PLS Analysis
+[8.     Seed PLS Analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137859)
 
-8.1.      Step-by-Step Procedures
+[8.1.      Step-by-Step Procedures](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137860)
 
-9.     Batch Process
+[9.     Batch Process](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137861)
 
-9.1.      How to write a batch file
+[9.1.      How to write a batch file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137862)
 
-9.2.      Batch file to create E.R.fMRI sessiondata
+[9.2.      Batch file to create E.R.fMRI sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137863)
 
-9.3.      Batch file to run E.R.fMRI analysis
+[9.3.      Batch file to run E.R.fMRI analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137864)
 
-9.4.      Batch file to create Blocked fMRI sessiondata
+[9.4.      Batch file to create Blocked fMRI sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137865)
 
-9.5.      Batch file to run Blocked fMRI analysis
+[9.5.      Batch file to run Blocked fMRI analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137866)
 
-9.6.      Batch file to create ERP sessiondata
+[9.6.      Batch file to create ERP sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137867)
 
-9.7.      Batch file to run ERP analysis
+[9.7.      Batch file to run ERP analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137868)
 
-9.8.      Batch file to create PET sessiondata
+[9.8.      Batch file to create PET sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137869)
 
-9.9.      Batch file to run PET analysis
+[9.9.      Batch file to run PET analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137870)
 
-9.10.        Batch file to create Structural sessiondata
+[9.10.        Batch file to create Structural sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137871)
 
-9.11.        Batch file to run Structural analysis
+[9.11.        Batch file to run Structural analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137872)
 
-10.       Appendix
+[10.       Appendix](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137873)
 
-10.1.        Appendix A: Test Data Sets
+[10.1.        Appendix A: Test Data Sets](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137874)
 
-10.1.1.     PET Experiment
+[10.1.1.     PET Experiment](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137875)
 
-10.1.2.     fMRI Experiment
+[10.1.2.     fMRI Experiment](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137876)
 
-10.2.        Appendix B: Command-Line PLS
+[10.2.        Appendix B: Command-Line PLS](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137877)
 
-10.3.        Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses
+[10.3.        Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137878)
 
-11.       Acknowledgments
+[11.       Acknowledgments](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137879)
 
-12.       References
+[12.       References](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137880)
 
-Partial Least Squares (PLS), which was first introduced to the neuroimaging community in 1996 (McIntosh et al., 1996), has proven to be a robust method for describing the relationship between signal changes in brain and a set of exogenous variables (i.e. task demands, performance, or activity in other brain regions).
+Partial Least Squares (PLS), which was first introduced to the neuroimaging community in [1996 (McIntosh et al., 1996)](http://pls.rotman-baycrest.on.ca/UserGuide.htm#R1996), has proven to be a robust method for describing the relationship between signal changes in brain and a set of exogenous variables (i.e. task demands, performance, or activity in other brain regions).
 
 PLS Applications include a Graphic User Interface - GUI application and a Command-Line computation application. Both applications must be kept under the same parent folder, and their folder names (i.e. plsgui and plscmd) can not be changed.
 
-If you would like to use GUI interface, path to plsgui folder must be manually added in MATLAB command window. When you run PLS analysis, computation part in plscmd folder will automatically be called internally. You only need to type plsgui, and a GUI interface will be driven by messages from your mouse and keyboard inputs. As an alternative, you can also run GUI interface unattendedly with Batch Process.
+If you would like to use GUI interface, path to plsgui folder must be manually added in MATLAB command window. When you run PLS analysis, computation part in plscmd folder will automatically be called internally. You only need to type plsgui, and a GUI interface will be driven by messages from your mouse and keyboard inputs. As an alternative, you can also run GUI interface unattendedly with [Batch Process](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Batch_Process).
 
-Command-Line PLS (see Appendix B) pls\_analysis is the core computation application of PLS. All PLS computations in the GUI will resort to pls\_analysis application. If you would like to use Command-Line PLS alone, you can manually add a path to plscmd folder in MATLAB command window. However, keep in mind that its result is only part of GUI result, and cannot be displayed under GUI interface.
+[Command-Line PLS](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Appendix_B:_Command-Line) (see Appendix B) pls\_analysis is the core computation application of PLS. All PLS computations in the GUI will resort to pls\_analysis application. If you would like to use Command-Line PLS alone, you can manually add a path to plscmd folder in MATLAB command window. However, keep in mind that its result is only part of GUI result, and cannot be displayed under GUI interface.
 
-PLS Applications are zipped into Pls.zip file, and can be downloaded from the Download Files web page.
+PLS Applications are zipped into Pls.zip file, and can be downloaded from the [Download Files](http://pls.rotman-baycrest.on.ca/source) web page.
 
-This User Guide only intends to show _HOW_ to use PLS Applications for those users who have already understood the PLS method. If PLS is new to you and you want to know _WHY_ PLS Applications are designed this way, please refer to the relevant articles listed at the bottom.
+This User Guide only intends to show _HOW_ to use PLS Applications for those users who have already understood the PLS method. If PLS is new to you and you want to know _WHY_ PLS Applications are designed this way, please refer to the [relevant articles](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_References) listed at the bottom.
 
 Here are the links to some useful web pages for PLS Applications:
 
-*   For on-line help: http://pls.rotman-baycrest.on.ca/UserGuide.htm
-*   To download files: http://pls.rotman-baycrest.on.ca/source
-*   For the latest update: http://pls.rotman-baycrest.on.ca/whatsnew.txt
-*   Frequently asked questions: http://pls.rotman-baycrest.on.ca/FAQ.txt
-*   To post questions: http://www.rotman-baycrest.on.ca/index.php?section=105
-*   Journal Articles: http://www.rotman-baycrest.on.ca/index.php?section=101
+*   For on-line help: [http://pls.rotman-baycrest.on.ca/UserGuide.htm](http://pls.rotman-baycrest.on.ca/UserGuide.htm)
+*   To download files: [http://pls.rotman-baycrest.on.ca/source](http://pls.rotman-baycrest.on.ca/source)
+*   For the latest update: [http://pls.rotman-baycrest.on.ca/whatsnew.txt](http://pls.rotman-baycrest.on.ca/whatsnew.txt)
+*   Frequently asked questions: [http://pls.rotman-baycrest.on.ca/FAQ.txt](http://pls.rotman-baycrest.on.ca/FAQ.txt)
+*   To post questions: [http://www.rotman-baycrest.on.ca/index.php?section=105](http://www.rotman-baycrest.on.ca/index.php?section=105)
+*   Journal Articles: [http://www.rotman-baycrest.on.ca/index.php?section=101](http://www.rotman-baycrest.on.ca/index.php?section=101)
 
 PLS Applications are able to run on all versions of MATLAB from 5.3.1 and above, on all the platforms. Because PLS Applications are based on all the information from the raw images, we suggest that you would better add as much memory as your system can support. If you use MATLAB Version 7 (R14) and above, all modules except ERP will automatically take advantage of MATLAB's single precision math operation feature.
 
 If you do not have powerful system with lots of memories, you might want to consider re-sampling the raw images to larger voxel size. When you increase the voxel size, the total number of voxel is reduced, and the dataset size is also reduced.
 
-In MATLAB command window, type plsgui, and you will see PLS start window (Figure 1).
+In MATLAB command window, type plsgui, and you will see PLS start window ([Figure 1](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure1)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image001.jpg)
 
@@ -179,7 +179,7 @@ All raw data must be properly pre-processed (registered to the same brain templa
 5.1.         Creating PET sessiondata file
 ------------------------------------------
 
-In PLS start window, click _PET_ button and it will be highlighted. Then click _Session Profile for PET data_ button below, the session window will open (Figure 2).
+In PLS start window, click _PET_ button and it will be highlighted. Then click _Session Profile for PET data_ button below, the session window will open ([Figure 2](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure2)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image002.jpg)
 
@@ -193,7 +193,7 @@ Click _Input Conditions_ button, and add condition names one by one into the _Ed
 
 As we mentioned above, all PET scan images for each subject should be kept in one folder, and all subjects for one analysis should be under a single folder. If a PET file is in NIfTI image and contains multiple-scans, it must be expanded to multiple single-scan files with MATLAB program expand\_nii\_scan.m that is included in PLS Applications.
 
-Now, click _Select Subjects_ button, and the _Edit Subject Directory_ window will open (Figure 3).
+Now, click _Select Subjects_ button, and the _Edit Subject Directory_ window will open ([Figure 3](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure3)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image003.jpg)
 
@@ -205,7 +205,7 @@ There is an edit box called _Number of character for subject initial_ in the _Ed
 2.  Across all subject directories, the condition name part should be the same for the same condition.
 3.  Within each subject directory, the subject initial part should be the same for all conditions within this subject.
 
-Click _Add_ button, and the _Subject Directory Detail_ window will open (Figure 4).
+Click _Add_ button, and the _Subject Directory Detail_ window will open ([Figure 4](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure4)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image004.jpg)
 
@@ -240,7 +240,7 @@ Now, click _Create_ button to generate PET sessiondata file.
 5.2.         Creating ERP sessiondata file
 ------------------------------------------
 
-In PLS start window, click _ERP_ button and it will be highlighted. Then click _Session Profile for ERP data_ button below, the session window will open (Figure 5).
+In PLS start window, click _ERP_ button and it will be highlighted. Then click _Session Profile for ERP data_ button below, the session window will open ([Figure 5](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure5)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image005.jpg)
 
@@ -260,7 +260,7 @@ As we mentioned above, all ERP raw data for each subject should be kept in one f
 
 If ERP data is a delimited text file, each row usually stands for an electrode channel and each column usually stands for a time point. However, column can be used for channel if _Channel in column_ check box is selected.
 
-In order to match row (or column) of ERP data with electrode channel name, you need to click _Edit Channel Order_ button. If your ERP data are binary files, an additional _Select an EEG format_ window will popup, and you can select the proper vendor name and machine format. No matter your ERP data are binary files or plain text files, you will end up with an _Edit Channel Order_ window (Figure 6).
+In order to match row (or column) of ERP data with electrode channel name, you need to click _Edit Channel Order_ button. If your ERP data are binary files, an additional _Select an EEG format_ window will popup, and you can select the proper vendor name and machine format. No matter your ERP data are binary files or plain text files, you will end up with an _Edit Channel Order_ window ([Figure 6](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure6)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image006.jpg)
 
@@ -367,7 +367,7 @@ Obviously, here the _ERP/BESAThetaPhi_ system now represents your own system ins
 
 ERP module is very different from other modules, because of its small raw dataset. For this reason, we put all subjects with all conditions into one file, which we call it ERP data file. Then you can have several ERP sessiondata files point to one ERP data file, and each of those ERP sessiondata file is part (or all) of this ERP data. ERP data file is generated at the same time when you generate ERP sessiondata file.
 
-Go back to ERP session window, and click _Create Datamat_ button to open _Create Datamat_ window (Figure 7).
+Go back to ERP session window, and click _Create Datamat_ button to open _Create Datamat_ window ([Figure 7](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure7)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image007.jpg)
 
@@ -396,7 +396,7 @@ Click _Modify_ button to save the modified sessiondata file, and the _ERP Amplit
 5.4.         Creating E.R.fMRI sessiondata file
 -----------------------------------------------
 
-In PLS start window, click _E.R.fMRI_ button and it will be highlighted. Then click _Session Profile for E.R.fMRI data_ button below, the session window will open (Figure 8).
+In PLS start window, click _E.R.fMRI_ button and it will be highlighted. Then click _Session Profile for E.R.fMRI data_ button below, the session window will open ([Figure 8](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure8)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image008.jpg)
 
@@ -412,7 +412,7 @@ Click _Edit Conditions_ button, and add condition names one by one into the _Edi
 
 _Number of Runs_ field must be entered first before clicking _Edit Runs_. It indicates how many runs of data will be used. Each run of data must be kept in a separate folder.
 
-Click _Edit Runs_ button to open _Run Information_ window (Figure 9):
+Click _Edit Runs_ button to open _Run Information_ window ([Figure 9](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure9)):
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image009.jpg)
 
@@ -428,7 +428,7 @@ Figure 9
 
 Click >> button to go to next run, and repeat the steps above for all the runs.
 
-Go back to E.R.fMRI session window, and click _Create ST Datamat_ button to open _Generate ST Datamat_ window (Figure 10).
+Go back to E.R.fMRI session window, and click _Create ST Datamat_ button to open _Generate ST Datamat_ window ([Figure 10](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure10)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image010.jpg)
 
@@ -451,7 +451,7 @@ Now, click _Create_ button to generate E.R.fMRI sessiondata file.
 5.5.         Creating E.R.fMRI sessiondata file with user defined HRF
 ---------------------------------------------------------------------
 
-In PLS start window, click _Blocked fMRI_ button and it will be highlighted. Then click _Session Profile for Blocked fMRI data_ button below, the session window will open (Figure 11).
+In PLS start window, click _Blocked fMRI_ button and it will be highlighted. Then click _Session Profile for Blocked fMRI data_ button below, the session window will open ([Figure 11](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure11)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image011.jpg)
 
@@ -459,7 +459,7 @@ Figure 11
 
 This window is very similar to the regular E.R.fMRI session window, except that there is a check box called _Use HRF instead of Blocked Length_. If you check this box, your sessiondata file is for E.R.fMRI with user defined HRF; if you uncheck this box, your sessiondata file will become Blocked fMRI, which will be described below. Once you make the decision, it cannot be changed. If you really want to change, you will have to make a new sessiondata file.
 
-Like regular E.R.fMRI session window, click _Edit Runs_ button to open _Run Information_ window (Figure 12):
+Like regular E.R.fMRI session window, click _Edit Runs_ button to open _Run Information_ window ([Figure 12](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure12)):
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image012.jpg)
 
@@ -467,7 +467,7 @@ Figure 12
 
 This is also very similar to the regular E.R.fMRI _Run Information_ window, except that there is one more field under _Onsets_, which is called _Duration_, and is used for epoch-related response. If your experiment is only for event-related response, just enter 0.
 
-Go back to session window, click _Create Datamat_ button to open the _Generate Datamat_ window (Figure 13).
+Go back to session window, click _Create Datamat_ button to open the _Generate Datamat_ window ([Figure 13](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure13)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image013.jpg)
 
@@ -497,7 +497,7 @@ Creating Blocked fMRI sessiondata file is almost the same as Creating E.R.fMRI s
 5.7.         Creating Structural sessiondata file
 -------------------------------------------------
 
-In PLS start window, click _Structural_ button and it will be highlighted. Then click _Session Profile for Structural data_ button below, the session window will open (Figure 14).
+In PLS start window, click _Structural_ button and it will be highlighted. Then click _Session Profile for Structural data_ button below, the session window will open ([Figure 14](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure14)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image014.jpg)
 
@@ -509,13 +509,13 @@ _Datamat Prefix_ is used to compose file names for Structural sessiondata file a
 
 _Dataset Directory_ is where raw data of all subjects with all conditions are kept. The file name convention for dataset file here is criticlly important. All those file names have to be composed in three parts: subject part followed by condition part followed by dataset format part. For the same subject, different conditions should have the same subject part; for the same condition, different subjects should have the same condition part; the dataset format part should be either .nii or .img/hdr. For example, assuming that there are subjects "s1\_" "s2\_" "s3\_" with conditions "wm" "gm" and format "nii", there must be at least six files in this folder: s1\_wm.nii, s2\_wm.nii, s3\_wm.nii, s1\_gm.nii, s2\_gm.nii, s3\_gm.nii.
 
-Click _Input Conditions_ button, and add condition names one by one into the _Edit Condition_ window (Figure 15). Besides _Condition Name_ field, there is one more field: _Condition Filter_. You must enter wildcard (e.g. \*wm.nii) to distinguish files with different conditions. When you click _DONE_, _Number of Conditions_ will show how many conditions you have selected.
+Click _Input Conditions_ button, and add condition names one by one into the _Edit Condition_ window ([Figure 15](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure15)). Besides _Condition Name_ field, there is one more field: _Condition Filter_. You must enter wildcard (e.g. \*wm.nii) to distinguish files with different conditions. When you click _DONE_, _Number of Conditions_ will show how many conditions you have selected.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image015.jpg)
 
 Figure 15
 
-Click _Select Subjects_ button, and the _Edit Subject Directory_ window will open (Figure 3). Now, click _Add_ button, and the _Subject Directory Detail_ window will open (Figure 16). You can select one or more subjects for this datamat group. By default, subject name is the dataset file name without condition filter part. If you feel the subject name too long, you can always change it in the _Edit Subject Directory_ window.
+Click _Select Subjects_ button, and the _Edit Subject Directory_ window will open ([Figure 3](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure3)). Now, click _Add_ button, and the _Subject Directory Detail_ window will open ([Figure 16](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure16)). You can select one or more subjects for this datamat group. By default, subject name is the dataset file name without condition filter part. If you feel the subject name too long, you can always change it in the _Edit Subject Directory_ window.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image016.jpg)
 
@@ -523,7 +523,7 @@ Figure 16
 
 Like ERP module, we put all subjects with all conditions into one file, which we call it Structural data file. Then we have several Structural sessiondata files point to one Structural data file, and each of those Structural sessiondata file is part (or all) of this Structural data. Structural data file is generated at the same time when you create Structural sessiondata file.
 
-In Structural session window, click _Create Datamat_ button and it opens _Create Datamat_ window (Figure 17).
+In Structural session window, click _Create Datamat_ button and it opens _Create Datamat_ window ([Figure 17](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure17)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image017.jpg)
 
@@ -554,7 +554,7 @@ The purpose of performing PLS analysis on neuroimaging data is to obtain result 
 4.  Run permutation for significance test (optional).
 5.  Run bootstrap for reliability test (optional).
 
-In PLS start window, select a module and then click _Run PLS Analysis_ button below, the analysis window will open (Figure 18).
+In PLS start window, select a module and then click _Run PLS Analysis_ button below, the analysis window will open ([Figure 18](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure18)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image018.jpg)
 
@@ -562,7 +562,7 @@ Figure 18
 
 The PLS analysis window is almost identical across all modules. However, there are still some slight differences. e.g. For PET, ERP and Structural module, each group only contains one sessiondata file. For E.R.fMRI and Blocked fMRI module, each group can contain more than one sessiondata file.
 
-In the analysis window, group files must be added first. For PET, ERP and Structural module, click _Add_ button to select a sessiondata file for each group. For E.R.fMRI and Blocked fMRI module, click _Add_ button will open a _Select Session Profiles_ window (Figure 19) for a group.
+In the analysis window, group files must be added first. For PET, ERP and Structural module, click _Add_ button to select a sessiondata file for each group. For E.R.fMRI and Blocked fMRI module, click _Add_ button will open a _Select Session Profiles_ window ([Figure 19](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure19)) for a group.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image019.jpg)
 
@@ -574,9 +574,9 @@ The _Group Total_ in PLS analysis window will display how many groups you select
 
 Now you have to select one of the PLS options:
 
-If you choose _Mean-Centering Task PLS_ option, the data will be mean-centered before being decomposed with singular value decomposition (SVD) to singular values, singular vectors, etc. In _Mean-Centering Task PLS_, _Non-Rotated Task PLS_, _Multiblock PLS_ and _Non-Rotated Multiblock PLS_, _Mean-Centering Type_ can be selected, which is set to 0 by default.
+If you choose _Mean-Centering Task PLS_ option, the data will be mean-centered before being decomposed with singular value decomposition (SVD) to singular values, singular vectors, etc. In _Mean-Centering Task PLS_, _Non-Rotated Task PLS_, _Multiblock PLS_ and _Non-Rotated Multiblock PLS_, _[Mean-Centering Type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meantypecoremode)_ can be selected, which is set to 0 by default.
 
-If you choose _Non-Rotated Task PLS_, _No-Rotated Behav PLS_ or _Non-Rotated Multiblock PLS_, priori contrast is used to restrict the patterns derived from PLS. So you also need to provide a contrast in order to run this analysis. Click _Load design data_ button below, and the _Contrast_ window (Figure 20) will open.
+If you choose _Non-Rotated Task PLS_, _No-Rotated Behav PLS_ or _Non-Rotated Multiblock PLS_, priori contrast is used to restrict the patterns derived from PLS. So you also need to provide a contrast in order to run this analysis. Click _Load design data_ button below, and the _Contrast_ window ([Figure 20](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure20)) will open.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image020.jpg)
 
@@ -586,7 +586,7 @@ In the contrast window, field _Contrast 1_ stands for 1st contrast, and field _C
 
 By clicking _Load_ or _Save_ item under _File_ menu of the contrast window, you can load a contrast from a text file or save it to a text file.
 
-For _Regular Behav PLS_, _Non-Rotated Behav PLS_, _Multiblock PLS_ or _Non-Rotated Multiblock PLS_, you must have at least 3 subjects in order to generate proper correlation matrix and run PLS properly. In these PLS options, you can select _Correlation Mode_ which is set to 0 by default. In addition, behavior data must be provided to compute the correlation matrix between the measures and the datamat. Each column in the behavior data stands for one behavior measure, and is separated by a space. The rows should be arranged in the order of **subjects in selected conditions in groups**, which is the same as datamat row order.
+For _Regular Behav PLS_, _Non-Rotated Behav PLS_, _Multiblock PLS_ or _Non-Rotated Multiblock PLS_, you must have at least 3 subjects in order to generate proper correlation matrix and run PLS properly. In these PLS options, you can select _[Correlation Mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meantypecoremode)_ which is set to 0 by default. In addition, behavior data must be provided to compute the correlation matrix between the measures and the datamat. Each column in the behavior data stands for one behavior measure, and is separated by a space. The rows should be arranged in the order of **subjects in selected conditions in groups**, which is the same as datamat row order.
 
 For example, let's say you have group1 and group2 with condition1, and condition2. In group1, you have 2 subjects, and in group2 you have 3 subjects. Here is the order of the behavior file:
 
@@ -612,7 +612,7 @@ group2      condition2      subject3
 
 In _Multiblock PLS_, some conditions in behavior block can also be deselected, and there is no behavior data for the deselected conditions. In that case, please pad any number (e.g. 0) to the missing value in behavior data for those deselected conditions, which will be skipped during the analysis.
 
-To input behavior data for PLS Applications, click _Load behavior data_ button, and the _Edit Behavior Data_ window will open (Figure 21).
+To input behavior data for PLS Applications, click _Load behavior data_ button, and the _Edit Behavior Data_ window will open ([Figure 21](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure21)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image021.jpg)
 
@@ -620,7 +620,7 @@ Figure 21
 
 In this window, you can either input behavior data values directly into _Behavior Data_ text editor, or you can click _Load_ button to load a behavior data text file. Once the behavior data is inputted or loaded, you can change the _Behavior name_ to some meaningful string, such as RT and ACC etc. Click _OK_ button when finish. If you deselect any condition after loading behavior data, you have to click _Load behavior data_ button again. This is because the behavior data should correspond to the selected conditions only.
 
-If _Mean-Centering Type_ or _Correlation Mode_ pull-down menu is enabled, you can have the opportunities to choose different values. If you do not know how to do so, please leave the default value (i.e. 0) unchanged, so the conventional mean-centering or correlation algorithm will be applied. The meanings of these two menus are provided by N. Kovacevic below.
+If _[Mean-Centering Type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type)_ or _[Correlation Mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode)_ pull-down menu is enabled, you can have the opportunities to choose different values. If you do not know how to do so, please leave the default value (i.e. 0) unchanged, so the conventional mean-centering or correlation algorithm will be applied. The meanings of these two menus are provided by N. Kovacevic below.
 
 _Mean-Centering Type_ feature allows you to choose the kind of mean-centering of the data matrix before running _Mean-Centering Task PLS_, _Non-Rotated Task PLS_, _Multiblock PLS_, _Non-Rotated Multiblock PLS_. Depending on your scientific question, by selecting a specific type for mean-centering you can remove main effects that are not of interest and focus on those that are relevant. The options are as follows:
 
@@ -644,7 +644,7 @@ _Correlation Mode_ feature applies to _Regular Behav PLS_, _Non-Rotated Behav PL
 
 Permuatation tests are used for significance testing, where an effect size, measured by the corresponding singular value is tested for being grater than chance using permutations. In order to run Permutation tests, you need to set values greater than 0 for _Number of Permutation_ loops.
 
-Within each Permutation loop, you can also run additional _Number of Split_ loops for reliability tests. The Splithalf resampling examines each latent variable for the reliability of association between brain and design patterns. If you want to learn more about the Splithalf resampling, please read the paper in the link: http://www.utdallas.edu/~herve/abdi2013-kabam-plscv.pdf. In this case, PLS application will estimate two p-values, which reflect the reliability of the brain pattern (p\_ucorr) and the design pattern (p\_vcorr). Simulations have shown that this type of testing is less prone to false positives and may improve detection rate. However, this option is computationally more demanding. In order to run Splithalf resampling, you need to set values greater than 0 to both _Number of Permutation_ and _Number of Split_ fields. Good rule of thumb is to choose 100 for both values. If you have parallel computing toolbox for Matlab, it is a good idea to set matlabpool open, because it will considerably speed up the tests. If your computer is not fast enough to run Splithalf permutation, you can disable this option by setting _Number of Split_ field to default value (i.e. 0).
+Within each Permutation loop, you can also run additional _Number of Split_ loops for reliability tests. The Splithalf resampling examines each latent variable for the reliability of association between brain and design patterns. If you want to learn more about the Splithalf resampling, please read the paper in the link: [http://www.utdallas.edu/~herve/abdi2013-kabam-plscv.pdf](http://www.utdallas.edu/~herve/abdi2013-kabam-plscv.pdf). In this case, PLS application will estimate two p-values, which reflect the reliability of the brain pattern (p\_ucorr) and the design pattern (p\_vcorr). Simulations have shown that this type of testing is less prone to false positives and may improve detection rate. However, this option is computationally more demanding. In order to run Splithalf resampling, you need to set values greater than 0 to both _Number of Permutation_ and _Number of Split_ fields. Good rule of thumb is to choose 100 for both values. If you have parallel computing toolbox for Matlab, it is a good idea to set matlabpool open, because it will considerably speed up the tests. If your computer is not fast enough to run Splithalf permutation, you can disable this option by setting _Number of Split_ field to default value (i.e. 0).
 
 Reliability of individual voxels, as part of a brain pattern is tested using Bootstrap resampling. In order to run Bootstrap tests, you need to set values greater than 0 for _Number of Bootstrap_ loops. However, make sure you have enough subjects, because we reorder bootstrap data with replacement and it contains repeated subjects after reordering. The bootstrap result includes the upper and lower percentile of Correlations or Brain Scores. It is determined by the value in _Confidence Level_ field, which is 95 percent by default.
 
@@ -657,7 +657,7 @@ This User's Guide only describes how to display a PLS result file. If you would 
 7.1.         Displaying PET result file
 ---------------------------------------
 
-In the PLS start window, click _PET_ button and the button will be highlighted. Then click _Show PLS Result for PET data_ button below, you will be asked to select a result file. Once you have selected the result file, the _PET Result_ window will open (Figure 22). All slices are displayed, and slice indices are equal to X value plus Y value. This kind of labeling is very helpful in zooming.
+In the PLS start window, click _PET_ button and the button will be highlighted. Then click _Show PLS Result for PET data_ button below, you will be asked to select a result file. Once you have selected the result file, the _PET Result_ window will open ([Figure 22](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure22)). All slices are displayed, and slice indices are equal to X value plus Y value. This kind of labeling is very helpful in zooming.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image022.jpg)
 
@@ -675,7 +675,7 @@ Most information in result data is rendered under _Windows_ menu.
 
 ### 7.1.1.           Singular Values Plot
 
-Singular values are usually checked first (Figure 23).
+Singular values are usually checked first ([Figure 23](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure23)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image023.jpg)
 
@@ -685,7 +685,7 @@ Click _Singular Values Plot_ under _Windows_ menu, and the _Singular Value Plot_
 
 ### 7.1.2.           Voxel Intensity Response
 
-To view voxel values in the created datamat, click _Voxel Intensity Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere of the brain in result window, voxel value in the location that is specified by XYZ will be plotted (Figure 24).
+To view voxel values in the created datamat, click _Voxel Intensity Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere of the brain in result window, voxel value in the location that is specified by XYZ will be plotted ([Figure 24](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure24)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image024.jpg)
 
@@ -718,7 +718,7 @@ Columns of the extracted files stand for voxels in the order listed in the voxel
 
 ### 7.1.4.           Design LV and Design Scores Plot
 
-For Mean-Centering PLS, Non-Rotated Task PLS, or Multiblock PLS, you have the option to click _Design LV and Design Scores Plot_ under _Windows_ menu, and the plot window will open (Figure 25).
+For Mean-Centering PLS, Non-Rotated Task PLS, or Multiblock PLS, you have the option to click _Design LV and Design Scores Plot_ under _Windows_ menu, and the plot window will open ([Figure 25](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure25)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image025.jpg)
 
@@ -728,7 +728,7 @@ This window has three views: _Brain Scores vs. Design Scores_, _Design Scores_ a
 
 ### 7.1.5.           Task PLS Brain Scores with CI
 
-For Mean-Centering PLS and Non-Rotated Task PLS, you also have the option to click _Task PLS Brain Scores with CI_ under _Windows_ menu, and the plot window will open (Figure 26).
+For Mean-Centering PLS and Non-Rotated Task PLS, you also have the option to click _Task PLS Brain Scores with CI_ under _Windows_ menu, and the plot window will open ([Figure 26](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure26)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image026.jpg)
 
@@ -738,7 +738,7 @@ For Behavior PLS or Multiblock PLS, the following submenu will also be available
 
 ### 7.1.6.           Brain Scores vs. Behavior Data Plot
 
-Click _Brain Scores vs. Behavior Data Plot_ submenu will start with the _Brain Scores Plot_ window (Figure 27).
+Click _Brain Scores vs. Behavior Data Plot_ submenu will start with the _Brain Scores Plot_ window ([Figure 27](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure27)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image027.jpg)
 
@@ -746,19 +746,19 @@ Figure 27
 
 It displays brain scores vs. behavior data for each condition and each LV. If you have more than one group, select the group that you would like to watch in the upper left panel. If the result has more than one LV, select the LV that you would like to watch in the lower left panel. The title of each plot shows which LV is currently selected, and the variable _r_ stands for correlation coefficient between behavior data and datamat.
 
-You can click _Show Brain Scores Overview_ under _Plot_ menu to view all plots of different conditions and behavior measures (Figure 28).
+You can click _Show Brain Scores Overview_ under _Plot_ menu to view all plots of different conditions and behavior measures ([Figure 28](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure28)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image028.jpg)
 
 Figure 28
 
-Click _Show Correlation Plot_ under _Plot_ menu will display the correlation bar. It reflects the correlations between behavior data and brain scores. If bootstrap test is included, correlation bar will come with an error bar specified by upper and lower error range for the correlation. You can also select different groups and LVs in the same way above. Click _Show Correlation Overview_ under _Plot_ menu to view a correlation bar that includes all groups and conditions with all behavior measures (Figure 29).
+Click _Show Correlation Plot_ under _Plot_ menu will display the correlation bar. It reflects the correlations between behavior data and brain scores. If bootstrap test is included, correlation bar will come with an error bar specified by upper and lower error range for the correlation. You can also select different groups and LVs in the same way above. Click _Show Correlation Overview_ under _Plot_ menu to view a correlation bar that includes all groups and conditions with all behavior measures ([Figure 29](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure29)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image029.jpg)
 
 Figure 29
 
-Click _Show Behavior LV Overview_ under _Plot_ menu to view Behavior LV bar for all groups and conditions (Figure 30).
+Click _Show Behavior LV Overview_ under _Plot_ menu to view Behavior LV bar for all groups and conditions ([Figure 30](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure30)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image030.jpg)
 
@@ -766,7 +766,7 @@ Figure 30
 
 ### 7.1.7.           Datamat Correlations Response
 
-The Datamat correlations are correlation between behavior data and datamats. Click _Datamat Correlations Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere of the brain in result window, correlation value at XYZ will be plotted in bar graph (Figure 31).
+The Datamat correlations are correlation between behavior data and datamats. Click _Datamat Correlations Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere of the brain in result window, correlation value at XYZ will be plotted in bar graph ([Figure 31](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure31)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image031.jpg)
 
@@ -774,7 +774,7 @@ Figure 31
 
 ### 7.1.8.           Datamat Correlations Plot
 
-Like datamat correlations in the above response window, _Datamat Correlations Plot_ window also reflects the correlations between behavior data and datamats. However, Datamat Correlations Plot gives you an overview of the correlation values in the entire brain for each condition and each behavior measure (Figure 32).
+Like datamat correlations in the above response window, _Datamat Correlations Plot_ window also reflects the correlations between behavior data and datamats. However, Datamat Correlations Plot gives you an overview of the correlation values in the entire brain for each condition and each behavior measure ([Figure 32](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure32)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image032.jpg)
 
@@ -788,7 +788,7 @@ We define it as a cluster if there are at lease N voxels connected together (5 v
 
 The accuracy of cluster report also depends on the recursion limitation of the MATLAB on your computer. Because of this recursion limit, you may encounter active voxels in the same cluster are separated into two or more clusters, some active cluster are not listed, the result of cluster report are different from one computer (or MATLAB version) to the other. Please refer to the FAQ.txt for more details.
 
-Click _Create Cluster Report_ under _Report_ menu will generate cluster report for the current view (either Brain LV or Bootstrap). The report will display _Voxel Mean_, _XYZ (absolute location)_, _XYZ in mm_, _Brain LV Value_ or _Bootstrap Value_, and _Cluster Size in voxels_ for the peak voxels of all clusters that are listed sequentially. It will also display the _Source result file name_, _Current LV index_, _Current Threshold_, _Minimum Cluster Size_, and _Minimum Cluster Distance_ at the bottom (Figure 33).
+Click _Create Cluster Report_ under _Report_ menu will generate cluster report for the current view (either Brain LV or Bootstrap). The report will display _Voxel Mean_, _XYZ (absolute location)_, _XYZ in mm_, _Brain LV Value_ or _Bootstrap Value_, and _Cluster Size in voxels_ for the peak voxels of all clusters that are listed sequentially. It will also display the _Source result file name_, _Current LV index_, _Current Threshold_, _Minimum Cluster Size_, and _Minimum Cluster Distance_ at the bottom ([Figure 33](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure33)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image033.jpg)
 
@@ -830,7 +830,7 @@ The way to display an E.R.fMRI result file is a little bit different from the wa
 
 ### 7.4.1.           Different slices layout in result window
 
-E.R.fMRI displays all lags of temporal window in the result window (Figure 34).
+E.R.fMRI displays all lags of temporal window in the result window ([Figure 34](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure34)).
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image034.jpg)
 
@@ -846,7 +846,7 @@ Here we use two different thresholds (Pos / Neg Thresh) just in case the distrib
 
 _Response Function Plot_ window in E.R.fMRI plots the intensity change of a clicked voxel for the entire temporal window. Its counterpart in Blocked fMRI and PET is _Voxel Intensity Response_ window, which does not have temporal window time series information.
 
-In Response Function Plot window (Figure 35), all subjects for each condition take one row, with an average plotted at the end. _Intensity value_ is displayed on Y-axis, and _Lag number_ is displayed on X-axis. If bootstrap test is included, special symbols (small circle and diamond) will also be marked at top and bottom of each plot to represent the stable time points for the 1st & 2nd LVs. Click _Stable off_ menu to hide those stable symbols.
+In Response Function Plot window ([Figure 35](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure35)), all subjects for each condition take one row, with an average plotted at the end. _Intensity value_ is displayed on Y-axis, and _Lag number_ is displayed on X-axis. If bootstrap test is included, special symbols (small circle and diamond) will also be marked at top and bottom of each plot to represent the stable time points for the 1st & 2nd LVs. Click _Stable off_ menu to hide those stable symbols.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image035.jpg)
 
@@ -873,7 +873,7 @@ _Datamat Correlations Response_ window in E.R.fMRI plots the correlations betwee
 
 The way to display ERP result file is much different from the way to display Blocked fMRI, E.R.fMRI, or PET result file.
 
-In PLS start window, click _ERP_ button and it will be highlighted. Then click _Show PLS Result for ERP data_ button below, you will be asked to select a result file. Once you select the result file, ERP _Electrode Salience_ waveform window will open (Figure 36). It plots the salience on each electrode, and uses menu to control the display. If you click any waveform, a pink information box that contains channel name and wave name will be popped up.
+In PLS start window, click _ERP_ button and it will be highlighted. Then click _Show PLS Result for ERP data_ button below, you will be asked to select a result file. Once you select the result file, ERP _Electrode Salience_ waveform window will open ([Figure 36](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure36)). It plots the salience on each electrode, and uses menu to control the display. If you click any waveform, a pink information box that contains channel name and wave name will be popped up.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image036.jpg)
 
@@ -933,7 +933,7 @@ It also has its own _Display Options_ window under _Tool_ menu to select which o
 
 If you only want to plot some of those electrodes, you can open _Plot Detail_ window once you have selected one or more electrodes. You know the electrodes are selected if their names become bold. Click on the names can toggle the electrode select or deselect. You can also select or deselect electrodes using the tools provided under _Edit_ Menu.
 
-In _Plot Detail_ window (Figure 37), it only displays the waveforms of the selected electrodes, with detail grid and units. If you click on any waveform, an pink information box that contains wave name, channel name, X & Y locations will be popped up.
+In _Plot Detail_ window ([Figure 37](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure37)), it only displays the waveforms of the selected electrodes, with detail grid and units. If you click on any waveform, an pink information box that contains wave name, channel name, X & Y locations will be popped up.
 
 ![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image037.jpg)
 
@@ -1071,11 +1071,11 @@ As I mentioned above, the easiest way to get batch file for running PLS analysis
 1.  Value of result\_file keyword is a string for result file name with path information. It **must be listed first** in the analysis batch file.
 2.  Values of the first group\_files keyword stand for all sessiondata file names for group1. (In E.R.fMRI or Blocked fMRI, each group can contain more than one sessiondata file, and each sessiondata file can have more than one run). Group2 is listed after group1 in sequence for value of the second group\_files keyword.
 3.  You have 6 PLS analysis option. Set value of pls keyword to 1 if you would like to do _Mean-Centering PLS_; set it to 2 for _Non-Rotated Task PLS_; set it to 3 for _Regular Behav PLS_; set it to 4 for _Multiblock PLS_; set it to 5 for _Non-Rotated Behav PLS_; set it to 6 for _Non-Rotated Multiblock PLS_.
-4.  Value of mean\_type keyword refers to mean-centering type. It can be _\[0 1 2 3\]_, and default value is 0.
-5.  Value of cormode keyword refers to correlation mode. It can be _\[0 2 4 6\]_, and default value is 0.
-6.  Value of num\_perm keyword refers to number of permutations.
-7.  Value of num\_split keyword refers to number of split half permutations.
-8.  Value of num\_boot keyword refers to number of bootstraps.
+4.  Value of mean\_type keyword refers to [mean-centering type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type). It can be _\[0 1 2 3\]_, and default value is 0.
+5.  Value of cormode keyword refers to [correlation mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode). It can be _\[0 2 4 6\]_, and default value is 0.
+6.  Value of num\_perm keyword refers to [number of permutations](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm).
+7.  Value of num\_split keyword refers to [number of split half](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split) permutations.
+8.  Value of num\_boot keyword refers to [number of bootstraps](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot).
 9.  Value of boot\_type keyword refers to bootstrap type. It can be _strat_ or _nonstrat_, and default is _strat_ (Please do not change this value).
 10.  Value of clim keyword refers to confidence level of bootstrap test for Behavior (or Multiblock) PLS.
 11.  Value of save\_data keyword can be either _0_ or _1_. Choose _1_ if you would like to save the stacked datamat; choose 0 otherwise.
@@ -1159,7 +1159,7 @@ It is very similar to Batch file to run ERP analysis. The only difference would 
 
 The subjects' data below is only for the purpose of illustrating the usage of PLS applications:
 
-http://pls.rotman-baycrest.on.ca/source/Testdata.zip
+[http://pls.rotman-baycrest.on.ca/source/Testdata.zip](http://pls.rotman-baycrest.on.ca/source/Testdata.zip)
 
 After unzip the above data, go to the unzipped "Testdata" folder and launch MATLAB from there. Follow the instructions below for the experiments.
 
@@ -1252,13 +1252,13 @@ o       **method**: This option will decide which PLS method that the prog
 
 If it is not specified, program will use default value 1.
 
-o       **num\_perm**: If specified and num\_perm > 0, PLS will run permutation test with num\_perm amount of samples; otherwise, num\_perm will use default value 0, and program will not run permutation test.
+o       [**num\_perm**](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm): If specified and num\_perm > 0, PLS will run permutation test with num\_perm amount of samples; otherwise, num\_perm will use default value 0, and program will not run permutation test.
 
 o       **is\_struct**: If it is not specified, is\_struct will use default value 0. If specified and is\_struct = 1, PLS will not permute conditions within a group. You only need to specify it when you run Non-Behavior Structure PLS and the segmented data is used.
 
-o       **num\_split**: If specified and num\_split > 0, PLS will run additonal loops for splithalf reliability test; otherwise num\_split will take default value 0, and program will not run splithalf.
+o       [**num\_split**](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split): If specified and num\_split > 0, PLS will run additonal loops for splithalf reliability test; otherwise num\_split will take default value 0, and program will not run splithalf.
 
-o       **num\_boot**: If specified and num\_boot > 0, PLS will run bootstrap test with num\_boot amount of samples; otherwise, num\_boot will use default value 0, and program will not run bootstrap test.
+o       [**num\_boot**](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot): If specified and num\_boot > 0, PLS will run bootstrap test with num\_boot amount of samples; otherwise, num\_boot will use default value 0, and program will not run bootstrap test.
 
 o       **clim**: Confidence level between 0 and 100. If not specified, program will use default value 95.
 
@@ -1268,9 +1268,9 @@ o       **stacked\_designdata**: If you are choosing Non-Rotated Task PLS,
 
 o       **stacked\_behavdata**: If you are choosing any Behavior PLS or Multiblock PLS, you have to specify this 2-D numerical matrix.
 
-o       **meancentering\_type**: Type of meancentering. If it is not specified, program will use default value 0. This option can be applied to method 1, 2, 4, and 6.
+o       [**meancentering\_type**](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type): Type of meancentering. If it is not specified, program will use default value 0. This option can be applied to method 1, 2, 4, and 6.
 
-o       **cormode**: correaltion mode determines correlation type to analyze. If it is not specified, program will use default value 0. This option can be applied to method 3, 4, 5, and 6.
+o       [**cormode**](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode): correaltion mode determines correlation type to analyze. If it is not specified, program will use default value 0. This option can be applied to method 3, 4, 5, and 6.
 
 o       **boot\_type**: It can be strat or nonstrat, and default is strat (Please do not change this value).
 
@@ -1369,7 +1369,7 @@ save -ascii my\_compare.txt result.boot\_result.compare\_u
 
 The sample data below is only for the purpose of illustration the usage of plotroi tool:
 
-http://pls.rotman-baycrest.on.ca/source/Plotroi\_testdata.zip
+[http://pls.rotman-baycrest.on.ca/source/Plotroi\_testdata.zip](http://pls.rotman-baycrest.on.ca/source/Plotroi_testdata.zip)
 
 Thanks to Prof. A. R. McIntosh, Dr. N. J. Lobaugh, Dr. W. Chau, Jimmy Shen, and many others who made contribution to this PLS Applications.
 
