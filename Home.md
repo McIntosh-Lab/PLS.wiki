@@ -1,754 +1,715 @@
-::: Section1
-[]{#_Toc126995332}[]{#_Toc126995438}[]{#_Toc127000556}[]{#_Toc127253510}[]{#_Toc127610996}[]{#_Toc127613168}[]{#_Toc127613327}[]{#_Toc127613979}[]{#_Toc127680365}[]{#_Toc127680679}[]{#_Toc127680858}[]{#_Toc127765067}[]{#_Toc127765264}[]{#_Toc127765929}[]{#_Toc127766441}[]{#_Toc127769440}[]{#_Toc127849460}[]{#_Toc127852204}[]{#_Toc128206833}[]{#_Toc128287168}[]{#_Toc128287330}[]{#_Toc128820572}[]{#_Toc128820708}[]{#_Toc146088874}[]{#_Toc146620428}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:
-  _Toc146620428"}]{#_Toc146686539}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[What's
-New]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:
-  _Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://pls.rotman-baycrest.on.ca/whatsnew.txt)[[[[[[[[[[[[[[[[[[[[[[[[[[**[[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}]{.underline}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
-:::
+<span id="_Toc126995332"></span><span id="_Toc126995438"></span><span id="_Toc127000556"></span><span id="_Toc127253510"></span><span id="_Toc127610996"></span><span id="_Toc127613168"></span><span id="_Toc127613327"></span><span id="_Toc127613979"></span><span id="_Toc127680365"></span><span id="_Toc127680679"></span><span id="_Toc127680858"></span><span id="_Toc127765067"></span><span id="_Toc127765264"></span><span id="_Toc127765929"></span><span id="_Toc127766441"></span><span id="_Toc127769440"></span><span id="_Toc127849460"></span><span id="_Toc127852204"></span><span id="_Toc128206833"></span><span id="_Toc128287168"></span><span id="_Toc128287330"></span><span id="_Toc128820572"></span><span id="_Toc128820708"></span><span id="_Toc146088874"></span><span id="_Toc146620428"></span><span id="_Toc146686539"><span style="mso-bookmark:
+  _Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:
+  _Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">What’s
+New</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://pls.rotman-baycrest.on.ca/whatsnew.txt)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<u><span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span></u>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[FAQ]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:
-  _Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://pls.rotman-baycrest.on.ca/FAQ.txt)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:
+  _Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">FAQ</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://pls.rotman-baycrest.on.ca/FAQ.txt)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[User's
-Guide]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:
-  _Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:
+  _Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">User’s
+Guide</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[Download
-Files]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:
-  _Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://pls.rotman-baycrest.on.ca/source)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:
+  _Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">Download
+Files</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://pls.rotman-baycrest.on.ca/source)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[Journal
-Articles]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://www.rotman-baycrest.on.ca/index.php?section=101)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">Journal
+Articles</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://www.rotman-baycrest.on.ca/index.php?section=101)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[Message
-Board]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://www.rotman-baycrest.on.ca/index.php?section=105)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">Message
+Board</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://www.rotman-baycrest.on.ca/index.php?section=105)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[[**[Events]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}](http://www.rotman-baycrest.on.ca/index.php?section=107)[[[[[[[[[[[[[[[[[[[[[[[[[[**[]{style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"}**]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>[<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial">Events</span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>](http://www.rotman-baycrest.on.ca/index.php?section=107)<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332">**<span style="font-size:11.0pt;mso-bidi-font-size:10.0pt;font-family:Arial"></span>**</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-[[[[[[[[[[[[[[[[[[[[[[[[[[ ]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}
+<span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"> </span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-# [[[[[[[[[[[[[[[[[[[[[[[[[[[]{#_Toc146697607}[]{#_Toc146699235}[]{#_Toc160011632}[]{#_Toc160011790}[]{#_Toc160011913}[]{#_Toc160014357}[]{#_Toc160269392}[]{#_Toc166382770}[]{#_Toc166382855}[]{#_Toc166382964}[]{#_Toc166409441}[]{#_Toc183841008}[]{#_Toc183842818}[]{#_Toc184198124}[]{#_Toc199933992}[]{#_Toc204507134}[]{#_Toc207431076}[]{#_Toc267304427}[]{#_Toc303694886}[]{#_Toc303956345}[]{#_Toc339378244}[]{#_Toc339447703}[]{#_Toc339467823}[]{#_Toc348537628}[]{#_Toc348541410}[]{#_Toc348610285}[]{#_Toc348610353}[]{#_Toc348621712}[]{#_Toc348625316}[]{#_Toc349128511}[]{#_Toc349131839}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[User Guide]{style="font-size:18.0pt;mso-bidi-font-size:16.0pt;
-mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:
-_Toc146697607"}]{style="mso-bookmark:_Toc146699235"}]{style="mso-bookmark:
-_Toc160011632"}]{style="mso-bookmark:_Toc160011790"}]{style="mso-bookmark:
-_Toc160011913"}]{style="mso-bookmark:_Toc160014357"}]{style="mso-bookmark:
-_Toc160269392"}]{style="mso-bookmark:_Toc166382770"}]{style="mso-bookmark:
-_Toc166382855"}]{style="mso-bookmark:_Toc166382964"}]{style="mso-bookmark:
-_Toc166409441"}]{style="mso-bookmark:_Toc183841008"}]{style="mso-bookmark:
-_Toc183842818"}]{style="mso-bookmark:_Toc184198124"}]{style="mso-bookmark:
-_Toc199933992"}]{style="mso-bookmark:_Toc204507134"}]{style="mso-bookmark:
-_Toc207431076"}]{style="mso-bookmark:_Toc267304427"}]{style="mso-bookmark:
-_Toc303694886"}]{style="mso-bookmark:_Toc303956345"}]{style="mso-bookmark:
-_Toc339378244"}]{style="mso-bookmark:_Toc339447703"}]{style="mso-bookmark:
-_Toc339467823"}]{style="mso-bookmark:_Toc348537628"}]{style="mso-bookmark:
-_Toc348541410"}]{style="mso-bookmark:_Toc348610285"}]{style="mso-bookmark:
-_Toc348610353"}]{style="mso-bookmark:_Toc348621712"}]{style="mso-bookmark:
-_Toc348625316"}]{style="mso-bookmark:_Toc349128511"}]{style="mso-bookmark:
-_Toc349131839"}]{#_Toc349137817}]{style="mso-bookmark:_Toc126995332"}]{style="mso-bookmark:_Toc126995438"}]{style="mso-bookmark:_Toc127000556"}]{style="mso-bookmark:_Toc127253510"}]{style="mso-bookmark:_Toc127610996"}]{style="mso-bookmark:_Toc127613168"}]{style="mso-bookmark:_Toc127613327"}]{style="mso-bookmark:_Toc127613979"}]{style="mso-bookmark:_Toc127680365"}]{style="mso-bookmark:_Toc127680679"}]{style="mso-bookmark:_Toc127680858"}]{style="mso-bookmark:_Toc127765067"}]{style="mso-bookmark:_Toc127765264"}]{style="mso-bookmark:_Toc127765929"}]{style="mso-bookmark:_Toc127766441"}]{style="mso-bookmark:_Toc127769440"}]{style="mso-bookmark:_Toc127849460"}]{style="mso-bookmark:_Toc127852204"}]{style="mso-bookmark:_Toc128206833"}]{style="mso-bookmark:_Toc128287168"}]{style="mso-bookmark:_Toc128287330"}]{style="mso-bookmark:_Toc128820572"}]{style="mso-bookmark:_Toc128820708"}]{style="mso-bookmark:_Toc146088874"}]{style="mso-bookmark:_Toc146620428"}]{style="mso-bookmark:_Toc146686539"}[[[[[[[[[[[[[ for PLS Applications]{style="font-size:18.0pt;mso-bidi-font-size:16.0pt;mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc339378244"}]{style="mso-bookmark:_Toc339447703"}]{style="mso-bookmark:_Toc339467823"}]{style="mso-bookmark:_Toc348537628"}]{style="mso-bookmark:_Toc348541410"}]{style="mso-bookmark:_Toc348610285"}]{style="mso-bookmark:_Toc348610353"}]{style="mso-bookmark:_Toc348621712"}]{style="mso-bookmark:_Toc348625316"}]{style="mso-bookmark:_Toc349128511"}]{style="mso-bookmark:_Toc349131839"}]{style="mso-bookmark:_Toc349137817"}[]{style="font-size:18.0pt;mso-bidi-font-size:16.0pt;mso-bidi-font-family:\"Times New Roman\""} {#user-guide-for-pls-applications style="margin-left:0in;text-indent:0in;mso-list:none;tab-stops:.5in"}
+# <span style="mso-bookmark:_Toc146686539"><span style="mso-bookmark:_Toc146620428"><span style="mso-bookmark:_Toc146088874"><span style="mso-bookmark:_Toc128820708"><span style="mso-bookmark:_Toc128820572"><span style="mso-bookmark:_Toc128287330"><span style="mso-bookmark:_Toc128287168"><span style="mso-bookmark:_Toc128206833"><span style="mso-bookmark:_Toc127852204"><span style="mso-bookmark:_Toc127849460"><span style="mso-bookmark:_Toc127769440"><span style="mso-bookmark:_Toc127766441"><span style="mso-bookmark:_Toc127765929"><span style="mso-bookmark:_Toc127765264"><span style="mso-bookmark:_Toc127765067"><span style="mso-bookmark:_Toc127680858"><span style="mso-bookmark:_Toc127680679"><span style="mso-bookmark:_Toc127680365"><span style="mso-bookmark:_Toc127613979"><span style="mso-bookmark:_Toc127613327"><span style="mso-bookmark:_Toc127613168"><span style="mso-bookmark:_Toc127610996"><span style="mso-bookmark:_Toc127253510"><span style="mso-bookmark:_Toc127000556"><span style="mso-bookmark:_Toc126995438"><span style="mso-bookmark:_Toc126995332"><span id="_Toc146697607"></span><span id="_Toc146699235"></span><span id="_Toc160011632"></span><span id="_Toc160011790"></span><span id="_Toc160011913"></span><span id="_Toc160014357"></span><span id="_Toc160269392"></span><span id="_Toc166382770"></span><span id="_Toc166382855"></span><span id="_Toc166382964"></span><span id="_Toc166409441"></span><span id="_Toc183841008"></span><span id="_Toc183842818"></span><span id="_Toc184198124"></span><span id="_Toc199933992"></span><span id="_Toc204507134"></span><span id="_Toc207431076"></span><span id="_Toc267304427"></span><span id="_Toc303694886"></span><span id="_Toc303956345"></span><span id="_Toc339378244"></span><span id="_Toc339447703"></span><span id="_Toc339467823"></span><span id="_Toc348537628"></span><span id="_Toc348541410"></span><span id="_Toc348610285"></span><span id="_Toc348610353"></span><span id="_Toc348621712"></span><span id="_Toc348625316"></span><span id="_Toc349128511"></span><span id="_Toc349131839"></span><span id="_Toc349137817"><span style="mso-bookmark:
+_Toc349131839"><span style="mso-bookmark:_Toc349128511"><span style="mso-bookmark:
+_Toc348625316"><span style="mso-bookmark:_Toc348621712"><span style="mso-bookmark:
+_Toc348610353"><span style="mso-bookmark:_Toc348610285"><span style="mso-bookmark:
+_Toc348541410"><span style="mso-bookmark:_Toc348537628"><span style="mso-bookmark:
+_Toc339467823"><span style="mso-bookmark:_Toc339447703"><span style="mso-bookmark:
+_Toc339378244"><span style="mso-bookmark:_Toc303956345"><span style="mso-bookmark:
+_Toc303694886"><span style="mso-bookmark:_Toc267304427"><span style="mso-bookmark:
+_Toc207431076"><span style="mso-bookmark:_Toc204507134"><span style="mso-bookmark:
+_Toc199933992"><span style="mso-bookmark:_Toc184198124"><span style="mso-bookmark:
+_Toc183842818"><span style="mso-bookmark:_Toc183841008"><span style="mso-bookmark:
+_Toc166409441"><span style="mso-bookmark:_Toc166382964"><span style="mso-bookmark:
+_Toc166382855"><span style="mso-bookmark:_Toc166382770"><span style="mso-bookmark:
+_Toc160269392"><span style="mso-bookmark:_Toc160014357"><span style="mso-bookmark:
+_Toc160011913"><span style="mso-bookmark:_Toc160011790"><span style="mso-bookmark:
+_Toc160011632"><span style="mso-bookmark:_Toc146699235"><span style="mso-bookmark:
+_Toc146697607"><span style="font-size:18.0pt;mso-bidi-font-size:16.0pt;
+mso-bidi-font-family:&quot;Times New Roman&quot;">User Guide</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span style="mso-bookmark:_Toc349137817"><span style="mso-bookmark:_Toc349131839"><span style="mso-bookmark:_Toc349128511"><span style="mso-bookmark:_Toc348625316"><span style="mso-bookmark:_Toc348621712"><span style="mso-bookmark:_Toc348610353"><span style="mso-bookmark:_Toc348610285"><span style="mso-bookmark:_Toc348541410"><span style="mso-bookmark:_Toc348537628"><span style="mso-bookmark:_Toc339467823"><span style="mso-bookmark:_Toc339447703"><span style="mso-bookmark:_Toc339378244"><span style="font-size:18.0pt;mso-bidi-font-size:16.0pt;mso-bidi-font-family:&quot;Times New Roman&quot;"> for PLS Applications</span></span></span></span></span></span></span></span></span></span></span></span></span><span style="font-size:18.0pt;mso-bidi-font-size:16.0pt;mso-bidi-font-family:&quot;Times New Roman&quot;"></span>
 
-[]{#_Toc126995333}[]{#_Toc126995439}[]{#_Toc127000557}[]{#_Toc127253511}[]{#_Toc127610997}[]{#_Toc127613169}[]{#_Toc127613328}[]{#_Toc127613980}[]{#_Toc127680366}[]{#_Toc127680680}[]{#_Toc127680859}[]{#_Toc127765068}[]{#_Toc127765265}[]{#_Toc127765930}[]{#_Toc127766442}[]{#_Toc127769441}[]{#_Toc127849461}[]{#_Toc127852205}[]{#_Toc128206834}[]{#_Toc128287169}[]{#_Toc128287331}[]{#_Toc128820573}[]{#_Toc128820709}[]{#_Toc146088875}[]{#_Toc146620429}[[[[[[[[[[[[[[[[[[[[[[[[[[ ]{style="mso-bookmark:_Toc126995333"}]{style="mso-bookmark:_Toc126995439"}]{style="mso-bookmark:_Toc127000557"}]{style="mso-bookmark:_Toc127253511"}]{style="mso-bookmark:_Toc127610997"}]{style="mso-bookmark:_Toc127613169"}]{style="mso-bookmark:_Toc127613328"}]{style="mso-bookmark:_Toc127613980"}]{style="mso-bookmark:_Toc127680366"}]{style="mso-bookmark:_Toc127680680"}]{style="mso-bookmark:_Toc127680859"}]{style="mso-bookmark:_Toc127765068"}]{style="mso-bookmark:_Toc127765265"}]{style="mso-bookmark:_Toc127765930"}]{style="mso-bookmark:_Toc127766442"}]{style="mso-bookmark:_Toc127769441"}]{style="mso-bookmark:_Toc127849461"}]{style="mso-bookmark:_Toc127852205"}]{style="mso-bookmark:_Toc128206834"}]{style="mso-bookmark:_Toc128287169"}]{style="mso-bookmark:_Toc128287331"}]{style="mso-bookmark:_Toc128820573"}]{style="mso-bookmark:_Toc128820709"}]{style="mso-bookmark:_Toc146088875"}]{style="mso-bookmark:_Toc146620429"}]{#_Toc146686540}
+<span id="_Toc126995333"></span><span id="_Toc126995439"></span><span id="_Toc127000557"></span><span id="_Toc127253511"></span><span id="_Toc127610997"></span><span id="_Toc127613169"></span><span id="_Toc127613328"></span><span id="_Toc127613980"></span><span id="_Toc127680366"></span><span id="_Toc127680680"></span><span id="_Toc127680859"></span><span id="_Toc127765068"></span><span id="_Toc127765265"></span><span id="_Toc127765930"></span><span id="_Toc127766442"></span><span id="_Toc127769441"></span><span id="_Toc127849461"></span><span id="_Toc127852205"></span><span id="_Toc128206834"></span><span id="_Toc128287169"></span><span id="_Toc128287331"></span><span id="_Toc128820573"></span><span id="_Toc128820709"></span><span id="_Toc146088875"></span><span id="_Toc146620429"></span><span id="_Toc146686540"><span style="mso-bookmark:_Toc146620429"><span style="mso-bookmark:_Toc146088875"><span style="mso-bookmark:_Toc128820709"><span style="mso-bookmark:_Toc128820573"><span style="mso-bookmark:_Toc128287331"><span style="mso-bookmark:_Toc128287169"><span style="mso-bookmark:_Toc128206834"><span style="mso-bookmark:_Toc127852205"><span style="mso-bookmark:_Toc127849461"><span style="mso-bookmark:_Toc127769441"><span style="mso-bookmark:_Toc127766442"><span style="mso-bookmark:_Toc127765930"><span style="mso-bookmark:_Toc127765265"><span style="mso-bookmark:_Toc127765068"><span style="mso-bookmark:_Toc127680859"><span style="mso-bookmark:_Toc127680680"><span style="mso-bookmark:_Toc127680366"><span style="mso-bookmark:_Toc127613980"><span style="mso-bookmark:_Toc127613328"><span style="mso-bookmark:_Toc127613169"><span style="mso-bookmark:_Toc127610997"><span style="mso-bookmark:_Toc127253511"><span style="mso-bookmark:_Toc127000557"><span style="mso-bookmark:_Toc126995439"><span style="mso-bookmark:_Toc126995333"> </span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
 
-# [[[[[[[[[[[[[[[[[[[[[[[[[[[]{#_Toc146697608}[]{#_Toc146699236}[]{#_Toc160011633}[]{#_Toc160011791}[]{#_Toc160011914}[]{#_Toc160014358}[]{#_Toc160269393}[]{#_Toc166382771}[]{#_Toc166382856}[]{#_Toc166382965}[]{#_Toc166409442}[]{#_Toc183841009}[]{#_Toc183842819}[]{#_Toc184198125}[]{#_Toc199933993}[]{#_Toc204507135}[]{#_Toc207431077}[]{#_Toc267304428}[]{#_Toc303694887}[]{#_Toc303956346}[]{#_Toc339378245}[]{#_Toc339447704}[]{#_Toc339467824}[]{#_Toc348537629}[]{#_Toc348541411}[]{#_Toc348610286}[]{#_Toc348610354}[]{#_Toc348621713}[]{#_Toc348625317}[]{#_Toc349128512}[]{#_Toc349131840}[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[Contents]{style="mso-bookmark:_Toc146697608"}]{style="mso-bookmark:_Toc146699236"}]{style="mso-bookmark:_Toc160011633"}]{style="mso-bookmark:_Toc160011791"}]{style="mso-bookmark:_Toc160011914"}]{style="mso-bookmark:_Toc160014358"}]{style="mso-bookmark:_Toc160269393"}]{style="mso-bookmark:_Toc166382771"}]{style="mso-bookmark:_Toc166382856"}]{style="mso-bookmark:_Toc166382965"}]{style="mso-bookmark:_Toc166409442"}]{style="mso-bookmark:_Toc183841009"}]{style="mso-bookmark:_Toc183842819"}]{style="mso-bookmark:_Toc184198125"}]{style="mso-bookmark:_Toc199933993"}]{style="mso-bookmark:_Toc204507135"}]{style="mso-bookmark:_Toc207431077"}]{style="mso-bookmark:_Toc267304428"}]{style="mso-bookmark:_Toc303694887"}]{style="mso-bookmark:_Toc303956346"}]{style="mso-bookmark:_Toc339378245"}]{style="mso-bookmark:_Toc339447704"}]{style="mso-bookmark:_Toc339467824"}]{style="mso-bookmark:_Toc348537629"}]{style="mso-bookmark:_Toc348541411"}]{style="mso-bookmark:_Toc348610286"}]{style="mso-bookmark:_Toc348610354"}]{style="mso-bookmark:_Toc348621713"}]{style="mso-bookmark:_Toc348625317"}]{style="mso-bookmark:_Toc349128512"}]{style="mso-bookmark:_Toc349131840"}]{#_Toc349137818}]{style="mso-bookmark:_Toc126995333"}]{style="mso-bookmark:_Toc126995439"}]{style="mso-bookmark:_Toc127000557"}]{style="mso-bookmark:_Toc127253511"}]{style="mso-bookmark:_Toc127610997"}]{style="mso-bookmark:_Toc127613169"}]{style="mso-bookmark:_Toc127613328"}]{style="mso-bookmark:_Toc127613980"}]{style="mso-bookmark:_Toc127680366"}]{style="mso-bookmark:_Toc127680680"}]{style="mso-bookmark:_Toc127680859"}]{style="mso-bookmark:_Toc127765068"}]{style="mso-bookmark:_Toc127765265"}]{style="mso-bookmark:_Toc127765930"}]{style="mso-bookmark:_Toc127766442"}]{style="mso-bookmark:_Toc127769441"}]{style="mso-bookmark:_Toc127849461"}]{style="mso-bookmark:_Toc127852205"}]{style="mso-bookmark:_Toc128206834"}]{style="mso-bookmark:_Toc128287169"}]{style="mso-bookmark:_Toc128287331"}]{style="mso-bookmark:_Toc128820573"}]{style="mso-bookmark:_Toc128820709"}]{style="mso-bookmark:_Toc146088875"}]{style="mso-bookmark:_Toc146620429"}]{style="mso-bookmark:_Toc146686540"}[]{#_Toc127613170}[[]{style="mso-bookmark:
-_Toc127613170"}]{#_Toc127613329}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"} {#contents style="margin-left:0in;text-indent:0in;line-height:150%;mso-list:none;
-tab-stops:.5in"}
+# <span style="mso-bookmark:_Toc146686540"><span style="mso-bookmark:_Toc146620429"><span style="mso-bookmark:_Toc146088875"><span style="mso-bookmark:_Toc128820709"><span style="mso-bookmark:_Toc128820573"><span style="mso-bookmark:_Toc128287331"><span style="mso-bookmark:_Toc128287169"><span style="mso-bookmark:_Toc128206834"><span style="mso-bookmark:_Toc127852205"><span style="mso-bookmark:_Toc127849461"><span style="mso-bookmark:_Toc127769441"><span style="mso-bookmark:_Toc127766442"><span style="mso-bookmark:_Toc127765930"><span style="mso-bookmark:_Toc127765265"><span style="mso-bookmark:_Toc127765068"><span style="mso-bookmark:_Toc127680859"><span style="mso-bookmark:_Toc127680680"><span style="mso-bookmark:_Toc127680366"><span style="mso-bookmark:_Toc127613980"><span style="mso-bookmark:_Toc127613328"><span style="mso-bookmark:_Toc127613169"><span style="mso-bookmark:_Toc127610997"><span style="mso-bookmark:_Toc127253511"><span style="mso-bookmark:_Toc127000557"><span style="mso-bookmark:_Toc126995439"><span style="mso-bookmark:_Toc126995333"><span id="_Toc146697608"></span><span id="_Toc146699236"></span><span id="_Toc160011633"></span><span id="_Toc160011791"></span><span id="_Toc160011914"></span><span id="_Toc160014358"></span><span id="_Toc160269393"></span><span id="_Toc166382771"></span><span id="_Toc166382856"></span><span id="_Toc166382965"></span><span id="_Toc166409442"></span><span id="_Toc183841009"></span><span id="_Toc183842819"></span><span id="_Toc184198125"></span><span id="_Toc199933993"></span><span id="_Toc204507135"></span><span id="_Toc207431077"></span><span id="_Toc267304428"></span><span id="_Toc303694887"></span><span id="_Toc303956346"></span><span id="_Toc339378245"></span><span id="_Toc339447704"></span><span id="_Toc339467824"></span><span id="_Toc348537629"></span><span id="_Toc348541411"></span><span id="_Toc348610286"></span><span id="_Toc348610354"></span><span id="_Toc348621713"></span><span id="_Toc348625317"></span><span id="_Toc349128512"></span><span id="_Toc349131840"></span><span id="_Toc349137818"><span style="mso-bookmark:_Toc349131840"><span style="mso-bookmark:_Toc349128512"><span style="mso-bookmark:_Toc348625317"><span style="mso-bookmark:_Toc348621713"><span style="mso-bookmark:_Toc348610354"><span style="mso-bookmark:_Toc348610286"><span style="mso-bookmark:_Toc348541411"><span style="mso-bookmark:_Toc348537629"><span style="mso-bookmark:_Toc339467824"><span style="mso-bookmark:_Toc339447704"><span style="mso-bookmark:_Toc339378245"><span style="mso-bookmark:_Toc303956346"><span style="mso-bookmark:_Toc303694887"><span style="mso-bookmark:_Toc267304428"><span style="mso-bookmark:_Toc207431077"><span style="mso-bookmark:_Toc204507135"><span style="mso-bookmark:_Toc199933993"><span style="mso-bookmark:_Toc184198125"><span style="mso-bookmark:_Toc183842819"><span style="mso-bookmark:_Toc183841009"><span style="mso-bookmark:_Toc166409442"><span style="mso-bookmark:_Toc166382965"><span style="mso-bookmark:_Toc166382856"><span style="mso-bookmark:_Toc166382771"><span style="mso-bookmark:_Toc160269393"><span style="mso-bookmark:_Toc160014358"><span style="mso-bookmark:_Toc160011914"><span style="mso-bookmark:_Toc160011791"><span style="mso-bookmark:_Toc160011633"><span style="mso-bookmark:_Toc146699236"><span style="mso-bookmark:_Toc146697608">Contents</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="_Toc127613170"></span><span id="_Toc127613329"><span style="mso-bookmark:
+_Toc127613170"></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Introduction]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[2]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137819)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Introduction</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">2</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137819)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}PLS
-Applications
-Support]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[3]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137820)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>PLS Applications
+Support</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">3</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137820)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}System
-Requirement]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[3]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137821)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>System
+Requirement</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">3</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137821)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Getting
-Started]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[3]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137822)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Getting
+Started</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">3</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137822)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Session
-Profile]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[4]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137823)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Session
+Profile</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">4</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137823)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-PET sessiondata
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137824)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating PET sessiondata
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">5</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137824)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-ERP sessiondata
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137825)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating ERP sessiondata
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">9</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137825)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Modifying
-ERP sessiondata file and saving to a different file
-name]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[15]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137826)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Modifying ERP sessiondata file and saving to a different
+file
+name</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">15</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137826)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-E.R.fMRI sessiondata
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[16]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137827)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating E.R.fMRI sessiondata
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">16</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137827)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-E.R.fMRI sessiondata file with user defined
-HRF]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[21]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137828)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating E.R.fMRI sessiondata file with user defined
+HRF</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">21</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137828)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.6.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-Blocked fMRI sessiondata
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[25]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137829)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.6.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating Blocked fMRI sessiondata
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">25</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137829)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.7.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Creating
-Structural sessiondata
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[25]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137830)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.7.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Creating Structural sessiondata
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">25</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137830)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[5.8.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Modifying
-Structural sessiondata file and saving to a different
-name]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[. ]{style="mso-tab-count:1 dotted"}]{style="color:
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">5.8.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Modifying Structural sessiondata file and saving to a
+different name</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:
 windowtext;display:none;mso-hide:screen;text-decoration:none;text-underline:
-none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[29]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137831)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">29</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137831)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[6.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Run
-PLS analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[30]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137832)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">6.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Run PLS
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">30</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137832)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Show
-PLS Result]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[37]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137833)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Show PLS
+Result</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">37</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137833)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Displaying
-PET result
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[37]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137834)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Displaying PET result
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">37</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137834)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Singular
-Values Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[39]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137835)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Singular Values
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">39</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137835)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Voxel
-Intensity
-Response]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[40]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137836)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Voxel Intensity
+Response</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">40</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137836)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Multiple
-Voxels
-Extraction]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[41]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137837)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Multiple Voxels
+Extraction</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">41</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137837)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Design
-LV and Design Scores
-Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[42]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137838)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Design LV and Design Scores
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">42</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137838)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Task
-PLS Brain Scores with
-CI]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[43]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137839)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Task PLS Brain Scores with
+CI</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">43</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137839)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.6.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Brain
-Scores vs. Behavior Data
-Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[44]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137840)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.6.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Brain Scores vs. Behavior Data
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">44</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137840)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[7.1.7.]{lang="FR"
-style="mso-ansi-language:FR"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:12.0pt;color:windowtext;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[Datamat
-Correlations Response]{lang="FR"
-style="mso-ansi-language:FR"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[48]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137841)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span lang="FR"
+style="mso-ansi-language:FR">7.1.7.</span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt;color:windowtext;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">      
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span lang="FR"
+style="mso-ansi-language:FR">Datamat Correlations
+Response</span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">48</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137841)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.8.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Datamat
-Correlations
-Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[49]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137842)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.8.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Datamat Correlations
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">49</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137842)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.9.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Cluster
-Report]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[51]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137843)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.9.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Cluster
+Report</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">51</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137843)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.1.10.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}File
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[53]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137844)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.1.10.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>File
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">53</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137844)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Displaying
-Structural MRI result
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[53]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137845)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Displaying Structural MRI result
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">53</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137845)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Displaying
-Blocked fMRI result
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[53]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137846)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Displaying Blocked fMRI result
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">53</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137846)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Displaying
-E.R.fMRI result
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[53]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137847)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Displaying E.R.fMRI result
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">53</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137847)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.4.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Different
-slices layout in result
-window]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[  
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[54]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137848)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Different slices layout in result
+window</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">  
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">54</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137848)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.4.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Response
-Function Plot vs. Voxel Intensity
-Response]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[55]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137849)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Response Function Plot vs. Voxel Intensity
+Response</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">55</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137849)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.4.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Temporal
-Brain Scores
-Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[57]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137850)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Temporal Brain Scores
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">57</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137850)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.4.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Temporal
-Brain Correlation
-Plot]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[57]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137851)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Temporal Brain Correlation
+Plot</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">57</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137851)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.4.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Different
-Datamat Correlations Response
-window]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[  
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[57]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137852)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.4.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Different Datamat Correlations Response
+window</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">  
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">57</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137852)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[7.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Displaying
-ERP result
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[57]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137853)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Displaying ERP result
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">57</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137853)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.5.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}TOOL
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[58]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137854)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>TOOL
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">58</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137854)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.5.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}LEGEND
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[59]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137855)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>LEGEND
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">59</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137855)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.5.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}ZOOM
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[59]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137856)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>ZOOM
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">59</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137856)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.5.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}EDIT
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[59]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137857)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>EDIT
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">59</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137857)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[7.5.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}VIEW
-menu]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[ 
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[60]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137858)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">7.5.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>VIEW
+menu</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1"> 
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">60</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137858)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[8.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Seed
-PLS Analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[63]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137859)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">8.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Seed PLS
+Analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">63</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137859)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[8.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Step-by-Step
-Procedures]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[63]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137860)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">8.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Step-by-Step
+Procedures</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">63</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137860)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-Process]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[64]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137861)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>Batch
+Process</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">64</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137861)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}How to
-write a batch
-file]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[64]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137862)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>How to write a batch
+file</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">64</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137862)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to create E.R.fMRI
-sessiondata]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[66]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137863)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to create E.R.fMRI
+sessiondata</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">66</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137863)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to run E.R.fMRI
-analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[67]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137864)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to run E.R.fMRI
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">67</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137864)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.4.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to create Blocked fMRI
-sessiondata]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[69]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137865)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.4.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to create Blocked fMRI
+sessiondata</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">69</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137865)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.5.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to run Blocked fMRI
-analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[69]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137866)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.5.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to run Blocked fMRI
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">69</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137866)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.6.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to create ERP
-sessiondata]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[69]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137867)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.6.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to create ERP
+sessiondata</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">69</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137867)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.7.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to run ERP
-analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[70]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137868)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.7.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to run ERP
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">70</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137868)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.8.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to create PET
-sessiondata]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[70]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137869)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.8.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to create PET
+sessiondata</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">70</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137869)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.9.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[     
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to run PET
-analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[71]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137870)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.9.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">     
+</span></span>Batch file to run PET
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">71</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137870)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.10.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[       
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to create Structural
-sessiondata]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[71]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137871)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.10.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">       
+</span></span>Batch file to create Structural
+sessiondata</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">71</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137871)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[9.11.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[       
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Batch
-file to run Structural
-analysis]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;
-mso-hide:screen;text-decoration:none;text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[71]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137872)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">9.11.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">       
+</span></span>Batch file to run Structural
+analysis</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">71</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137872)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[10.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Appendix]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[71]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137873)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Appendix</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">71</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137873)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[10.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[       
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Appendix
-A: Test Data
-Sets]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[71]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137874)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">       
+</span></span>Appendix A: Test Data
+Sets</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">71</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137874)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[10.1.1.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}PET
-Experiment]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[72]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137875)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.1.1.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>PET
+Experiment</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">72</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137875)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[10.1.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[    
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}fMRI
-Experiment]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[
-]{style="mso-tab-count:1"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[72]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137876)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.1.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">    
+</span></span>fMRI
+Experiment</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1">
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">72</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137876)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[10.2.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[       
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Appendix
-B: Command-Line
-PLS]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[74]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137877)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.2.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">       
+</span></span>Appendix B: Command-Line
+PLS</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">74</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137877)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[10.3.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[       
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Appendix
-C: Plot Bootstrap Results for Region of Interest (ROI)
-analyses]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[77]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137878)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">10.3.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">       
+</span></span>Appendix C: Plot Bootstrap Results for Region of Interest
+(ROI)
+analyses</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">77</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137878)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[11.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}Acknowledgments]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[80]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137879)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">11.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>Acknowledgments</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">80</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137879)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[12.]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[[      
-]{style="mso-tab-count:1"}]{style="mso-bidi-font-size:
-12.0pt;color:windowtext;text-decoration:none;text-underline:none"}References]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}[[[[.
-]{style="mso-tab-count:1 dotted"}]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[[80]{style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
-text-underline:none"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137880)[[[]{style="mso-bidi-font-size:12.0pt"}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>[<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170">12.</span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:
+12.0pt;color:windowtext;text-decoration:none;text-underline:none"><span style="mso-tab-count:1">      
+</span></span>References</span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none"><span style="mso-tab-count:1 dotted">.
+</span></span></span></span><span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none">80</span></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137880)<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span style="mso-bidi-font-size:12.0pt"></span></span></span>
 
-[[]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}[[ ]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:
-_Toc127613329"}
+<span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"></span></span><span style="mso-bookmark:
+_Toc127613329"><span style="mso-bookmark:_Toc127613170"> </span></span>
 
-# [[[]{#_Toc127765069}[[1.[           ]{style="font:7.0pt \"Times New Roman\""}Introduction]{style="mso-bookmark:
-_Toc127765069"}]{#_Toc349137819}]{style="mso-bookmark:_Toc127613170"}]{style="mso-bookmark:_Toc127613329"}
+# <span style="mso-bookmark:_Toc127613329"><span style="mso-bookmark:_Toc127613170"><span id="_Toc127765069"></span><span id="_Toc349137819"><span style="mso-bookmark:
+_Toc127765069">1.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Introduction</span></span></span></span>
 
  
 
@@ -780,8 +741,8 @@ Process](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Batch_Process).
 
 [Command-Line
 PLS](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Appendix_B:_Command-Line)
-(see Appendix B) pls_analysis is the core computation application of
-PLS. All PLS computations in the GUI will resort to pls_analysis
+(see Appendix B) pls\_analysis is the core computation application of
+PLS. All PLS computations in the GUI will resort to pls\_analysis
 application. If you would like to use Command-Line PLS alone, you can
 manually add a path to plscmd folder in MATLAB command window. However,
 keep in mind that its result is only part of GUI result, and cannot be
@@ -790,8 +751,8 @@ displayed under GUI interface.
  
 
 PLS Applications are zipped into
-[Pls.zip]{style="font-family:\"Courier New\""} file, and can be
-downloaded from the [Download
+<span style="font-family:&quot;Courier New&quot;">Pls.zip</span> file,
+and can be downloaded from the [Download
 Files](http://pls.rotman-baycrest.on.ca/source) web page.
 
  
@@ -805,7 +766,7 @@ listed at the bottom.
 
  
 
-# []{#_Toc127613171}[]{#_Toc127613330}[]{#_Toc127765070}[[[[2.[           ]{style="font:7.0pt \"Times New Roman\""}PLS Applications Support]{style="mso-bookmark:_Toc127613171"}]{style="mso-bookmark:_Toc127613330"}]{style="mso-bookmark:_Toc127765070"}]{#_Toc349137820} {#pls-applications-support style="text-align:justify"}
+# <span id="_Toc127613171"></span><span id="_Toc127613330"></span><span id="_Toc127765070"></span><span id="_Toc349137820"><span style="mso-bookmark:_Toc127765070"><span style="mso-bookmark:_Toc127613330"><span style="mso-bookmark:_Toc127613171">2.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>PLS Applications Support</span></span></span></span>
 
  
 
@@ -819,15 +780,15 @@ Here are the links to some useful web pages for PLS Applications:
     <http://pls.rotman-baycrest.on.ca/FAQ.txt>
 -   To post questions:
     <http://www.rotman-baycrest.on.ca/index.php?section=105>
--   [Journal Articles: ]{lang="FR"
-    style="mso-ansi-language:FR"}[[http://www.rotman-baycrest.on.ca/index.php?section=101]{lang="FR"
-    style="mso-ansi-language:FR"}](http://www.rotman-baycrest.on.ca/index.php?section=101)[]{lang="FR"
-    style="mso-ansi-language:FR"}
+-   <span lang="FR" style="mso-ansi-language:FR">Journal Articles:
+    </span>[<span lang="FR"
+    style="mso-ansi-language:FR">http://www.rotman-baycrest.on.ca/index.php?section=101</span>](http://www.rotman-baycrest.on.ca/index.php?section=101)<span lang="FR"
+    style="mso-ansi-language:FR"></span>
 
-[ ]{lang="FR" style="mso-ansi-language:
-FR"}
+<span lang="FR" style="mso-ansi-language:
+FR"> </span>
 
-# [3.[           ]{style="font:7.0pt \"Times New Roman\""}System Requirement]{#_Toc349137821}
+# <span id="_Toc349137821">3.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>System Requirement</span>
 
  
 
@@ -836,7 +797,7 @@ and above, on all the platforms. Because PLS Applications are based on
 all the information from the raw images, we suggest that you would
 better add as much memory as your system can support. If you use MATLAB
 Version 7 (R14) and above, all modules except ERP will automatically
-take advantage of MATLAB\'s single precision math operation feature.
+take advantage of MATLAB's single precision math operation feature.
 
  
 
@@ -847,21 +808,22 @@ dataset size is also reduced.
 
  
 
-# [4.[           ]{style="font:7.0pt \"Times New Roman\""}Getting Started]{#_Toc349137822}
+# <span id="_Toc349137822">4.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Getting Started</span>
 
  
 
 In MATLAB command window, type
-[plsgui]{style="font-family:\"Courier New\""}, and you will see PLS
-start window ([Figure
+<span style="font-family:&quot;Courier New&quot;">plsgui</span>, and you
+will see PLS start window ([Figure
 1](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure1)).
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image001.jpg){border="0"
-width="725" height="508" v:shapes="_x0000_i1025"}]{#figure1}
+<span id="figure1"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image001.jpg"
+data-border="0" v:shapes="_x0000_i1025" width="725" height="508" /></span>
 
-Figure [1]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">1</span>
 
  
 
@@ -886,30 +848,36 @@ Please follow the steps below to learn how to use PLS Applications.
 
  
 
-# []{#_Toc127613173}[]{#_Toc127613332}[]{#_Toc127765072}[]{#_Toc349137823}[]{#_Session_/_Datamat}[[[[5.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137823"}]{style="mso-bookmark:
-_Toc127765072"}]{style="mso-bookmark:_Toc127613332"}]{style="mso-bookmark:
-_Toc127613173"}[[[[Session]{style="mso-bookmark:_Toc349137823"}]{style="mso-bookmark:_Toc127765072"}]{style="mso-bookmark:_Toc127613332"}]{style="mso-bookmark:_Toc127613173"}[ Profile]{style="mso-bookmark:_Toc349137823"} {#session-profile style="text-align:justify"}
+# <span id="_Toc127613173"></span><span id="_Toc127613332"></span><span id="_Toc127765072"></span><span id="_Toc349137823"></span><span id="_Session_/_Datamat"></span><span style="mso-bookmark:
+_Toc127613173"><span style="mso-bookmark:_Toc127613332"><span style="mso-bookmark:
+_Toc127765072"><span style="mso-bookmark:_Toc349137823">5.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613173"><span style="mso-bookmark:_Toc127613332"><span style="mso-bookmark:_Toc127765072"><span style="mso-bookmark:_Toc349137823">Session</span></span></span></span><span style="mso-bookmark:_Toc349137823"> Profile</span>
 
  
 
 PLS session profile need to be created before running analysis. The file
 name of PLS session profile should look like this:
-*[prefix]{style="font-family:\"Courier New\""}*[\_*MODULE*sessiondata.mat]{style="font-family:\"Courier New\""}.
+*<span style="font-family:&quot;Courier New&quot;">prefix</span>*<span style="font-family:&quot;Courier New&quot;">\_*MODULE*sessiondata.mat</span>.
 However, in PLS version 5.x or earlier, old file pair
-[session.mat]{style="font-family:
-\"Courier New\""} / [datamat.mat]{style="font-family:\"Courier New\""}
+<span style="font-family:
+&quot;Courier New&quot;">session.mat</span> /
+<span style="font-family:&quot;Courier New&quot;">datamat.mat</span>
 were used. In order to make the version change seamless, a program
-[session2sessiondata.m]{style="font-family:\"Courier New\""} is
-provided, which can convert old file pair into a single
-[sessiondata.mat]{style="font-family:\"Courier New\""} file. For more
-information, please type: [help
-session2sessiondata]{style="font-family:\"Courier New\""} in MATLAB
-command window. For Structural MRI and ERP modules, sometimes there can
-be more [datamat.mat]{style="font-family:\"Courier New\""} files point
-to one [session.mat]{style="font-family:\"Courier New\""} file. In this
-case, simply copy the [datamat.mat]{style="font-family:\"Courier New\""}
-file to [sessiondata.mat]{style="font-family:\"Courier New\""} file, and
-keep the prefix of [datamat.mat]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">session2sessiondata.m</span>
+is provided, which can convert old file pair into a single
+<span style="font-family:&quot;Courier New&quot;">sessiondata.mat</span>
+file. For more information, please type:
+<span style="font-family:&quot;Courier New&quot;">help
+session2sessiondata</span> in MATLAB command window. For Structural MRI
+and ERP modules, sometimes there can be more
+<span style="font-family:&quot;Courier New&quot;">datamat.mat</span>
+files point to one
+<span style="font-family:&quot;Courier New&quot;">session.mat</span>
+file. In this case, simply copy the
+<span style="font-family:&quot;Courier New&quot;">datamat.mat</span>
+file to
+<span style="font-family:&quot;Courier New&quot;">sessiondata.mat</span>
+file, and keep the prefix of
+<span style="font-family:&quot;Courier New&quot;">datamat.mat</span>
 file. However, this does not apply to other modules.
 
  
@@ -921,12 +889,12 @@ etc.) must be saved in following ways before launching PLS Applications.
 
 1.  For PET and ERP modules, each subject should have its own folder
     containing PET scan images or ERP data of all conditions for this
-    subject, and all subjects\' folders should under the same (parent)
+    subject, and all subjects' folders should under the same (parent)
     folder.
 
  
 
-2.  For E.R.fMRI and Blocked fMRI modules, each run should have its own
+1.  For E.R.fMRI and Blocked fMRI modules, each run should have its own
     folder containing MRI scan images of all conditions for this run.
     All image file names in the run folder should be sorted in
     alphabetic ascend order that represents scans of this run in time
@@ -934,7 +902,7 @@ etc.) must be saved in following ways before launching PLS Applications.
 
  
 
-3.  For Structural MRI module, all subjects with all conditions are kept
+1.  For Structural MRI module, all subjects with all conditions are kept
     in a single folder. The naming convention for raw data files in
     Structural module is critically important, which will be introduced
     in Creating Structural MRI sessiondata file section.
@@ -945,8 +913,8 @@ For PET, Structural MRI, E.R.fMRI and Blocked fMRI data, PLS can use
 both Aanalyze format images (Mayo Clinic) and NIfTI format images
 (National Institutes of Health). For ERP (including MEG) data, PLS can
 read tab (or space) delimited text data files from any system, as well
-as some of the binary data files, such as NeuroScan average data, ANT\'s
-average data, EGI\'s simple-binary data.
+as some of the binary data files, such as NeuroScan average data, ANT's
+average data, EGI's simple-binary data.
 
  
 
@@ -955,7 +923,7 @@ brain template, smoothed with some filters, etc.) prior to using PLS.
 
  
 
-## []{#_Toc127613174}[]{#_Toc127613333}[]{#_Toc127765073}[]{#_Toc349137824}[]{#_Creating_PET_sessiondata}[[[[5.1.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137824"}]{style="mso-bookmark:_Toc127765073"}]{style="mso-bookmark:_Toc127613333"}]{style="mso-bookmark:_Toc127613174"}[[[[Creating PET sessiondata file]{style="mso-bookmark:_Toc349137824"}]{style="mso-bookmark:_Toc127765073"}]{style="mso-bookmark:_Toc127613333"}]{style="mso-bookmark:_Toc127613174"}
+## <span id="_Toc127613174"></span><span id="_Toc127613333"></span><span id="_Toc127765073"></span><span id="_Toc349137824"></span><span id="_Creating_PET_sessiondata"></span><span style="mso-bookmark:_Toc127613174"><span style="mso-bookmark:_Toc127613333"><span style="mso-bookmark:_Toc127765073"><span style="mso-bookmark:_Toc349137824">5.1.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613174"><span style="mso-bookmark:_Toc127613333"><span style="mso-bookmark:_Toc127765073"><span style="mso-bookmark:_Toc349137824">Creating PET sessiondata file</span></span></span></span>
 
  
 
@@ -966,10 +934,11 @@ will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image002.jpg){border="0"
-width="672" height="353" v:shapes="_x0000_i1026"}]{#figure2}
+<span id="figure2"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image002.jpg"
+data-border="0" v:shapes="_x0000_i1026" width="672" height="353" /></span>
 
-Figure [2]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">2</span>
 
  
 
@@ -978,9 +947,10 @@ In the session window, *Session Description* is an optional field.
  
 
 *Datamat Prefix* is used to compose sessiondata file name. For example,
-if you put [demo]{style="font-family:
-\"Courier New\""} in this field, the sessiondata file will become
-[demo_PETsessiondata.mat]{style="font-family:\"Courier New\""}.
+if you put <span style="font-family:
+&quot;Courier New&quot;">demo</span> in this field, the sessiondata file
+will become
+<span style="font-family:&quot;Courier New&quot;">demo\_PETsessiondata.mat</span>.
 
  
 
@@ -994,9 +964,8 @@ As we mentioned above, all PET scan images for each subject should be
 kept in one folder, and all subjects for one analysis should be under a
 single folder. If a PET file is in NIfTI image and contains
 multiple-scans, it must be expanded to multiple single-scan files with
-MATLAB program[ expand_nii_scan.m
-]{style="font-family:\"Courier New\""}that is included in PLS
-Applications.
+MATLAB program<span style="font-family:&quot;Courier New&quot;">
+expand\_nii\_scan.m </span>that is included in PLS Applications.
 
  
 
@@ -1006,23 +975,24 @@ window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image003.jpg){border="0"
-width="622" height="565" v:shapes="_x0000_i1027"}]{#figure3}
+<span id="figure3"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image003.jpg"
+data-border="0" v:shapes="_x0000_i1027" width="622" height="565" /></span>
 
-Figure [3]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">3</span>
 
  
 
 There is an edit box called *Number of character for subject initial* in
 the *Edit Subject Directory* window. Change the value from
-**[-1]{style="font-family:\"Courier New\""}** to the **length of subject
-initial** if your subject files follow the following *Consistent Naming
-Across Subjects* rule:
+**<span style="font-family:&quot;Courier New&quot;">-1</span>** to the
+**length of subject initial** if your subject files follow the following
+*Consistent Naming Across Subjects* rule:
 
  
 
 1.  All subject files consist 2 parts, subject initial part and
-    condition name part. e.g. SubjInit1_CondName1
+    condition name part. e.g. SubjInit1\_CondName1
 2.  Across all subject directories, the condition name part should be
     the same for the same condition.
 3.  Within each subject directory, the subject initial part should be
@@ -1035,10 +1005,11 @@ Click *Add* button, and the *Subject Directory Detail* window will open
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image004.jpg){border="0"
-width="832" height="568" v:shapes="_x0000_i1028"}]{#figure4}
+<span id="figure4"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image004.jpg"
+data-border="0" v:shapes="_x0000_i1028" width="832" height="568" /></span>
 
-Figure [4]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">4</span>
 
  
 
@@ -1071,8 +1042,8 @@ have to go to *Edit Subject Directory* window, click *Edit* button, and
 select correct subject files to match the inputted conditions for each
 single subject.
 
-**[ ]{style="font-size:14.0pt;
-mso-bidi-font-family:Arial;mso-bidi-font-style:italic"}**
+**<span style="font-size:14.0pt;
+mso-bidi-font-family:Arial;mso-bidi-font-style:italic"> </span>**
 
 Go back to PET session window, and click *Create Datamat* button to open
 *Create PET Datamat* window.
@@ -1087,7 +1058,7 @@ There are two ways to define brain region:
     dimension and orientation as any PET scan images in the subjects.
     The intensity of the brain region image should be either 0 or 1
     (binary image), where 1 stands for the brain region.
-2.  Define brain region automatically with a threshold. If a voxel\'s
+2.  Define brain region automatically with a threshold. If a voxel's
     intensity is greater than the threshold multiplied by the maximum
     intensity, it is considered as a brain voxel. Since any voxel
     intensity that is less than the threshold multiplied by the maximum
@@ -1119,7 +1090,7 @@ Now, click *Create* button to generate PET sessiondata file.
 
  
 
-## []{#_Toc127613176}[]{#_Toc127613335}[]{#_Toc127765075}[[[[5.2.[         ]{style="font:7.0pt \"Times New Roman\""}Creating ERP sessiondata file]{style="mso-bookmark:_Toc127613176"}]{style="mso-bookmark:_Toc127613335"}]{style="mso-bookmark:_Toc127765075"}]{#_Toc349137825} {#creating-erp-sessiondata-file style="text-align:justify"}
+## <span id="_Toc127613176"></span><span id="_Toc127613335"></span><span id="_Toc127765075"></span><span id="_Toc349137825"><span style="mso-bookmark:_Toc127765075"><span style="mso-bookmark:_Toc127613335"><span style="mso-bookmark:_Toc127613176">5.2.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Creating ERP sessiondata file</span></span></span></span>
 
  
 
@@ -1130,10 +1101,11 @@ will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image005.jpg){border="0"
-width="725" height="468" v:shapes="_x0000_i1029"}]{#figure5}
+<span id="figure5"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image005.jpg"
+data-border="0" v:shapes="_x0000_i1029" width="725" height="468" /></span>
 
-Figure [5]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">5</span>
 
  
 
@@ -1143,11 +1115,12 @@ In the session window, *Session Description* is an optional field.
 
 *Datamat Prefix* is used to compose file names for ERP sessiondata file
 and ERP data file. For example, if you put
-[demo]{style="font-family:\"Courier New\""} in this field,
-[demo_ERPsessiondata.mat]{style="font-family:\"Courier New\""} will be
-the ERP sessiondata file name and
-[demo_ERPdata.mat]{style="font-family:\"Courier New\""} will be the ERP
-data file name.
+<span style="font-family:&quot;Courier New&quot;">demo</span> in this
+field,
+<span style="font-family:&quot;Courier New&quot;">demo\_ERPsessiondata.mat</span>
+will be the ERP sessiondata file name and
+<span style="font-family:&quot;Courier New&quot;">demo\_ERPdata.mat</span>
+will be the ERP data file name.
 
  
 
@@ -1192,10 +1165,11 @@ up with an *Edit Channel Order* window ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image006.jpg){border="0"
-width="725" height="585" v:shapes="_x0000_i1030"}]{#figure6}
+<span id="figure6"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image006.jpg"
+data-border="0" v:shapes="_x0000_i1030" width="725" height="585" /></span>
 
-Figure [6]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">6</span>
 
  
 
@@ -1229,156 +1203,161 @@ Please follow the steps below to add your own system:
     selection, the most lower left grid is also a good selection.
 3.  Use a ruler (or count the grid) to measure the x and y location from
     the origin.
-4.  Assign your channel names to *chan_nam* variable, and assign x and y
-    location to *chan_loc* variable (x is at left, and y is at right).
-    The rows of *chan_nam* must match the rows of *chan_loc* variable,
-    which stand for the channels. Like this:
+4.  Assign your channel names to *chan\_nam* variable, and assign x and
+    y location to *chan\_loc* variable (x is at left, and y is at
+    right). The rows of *chan\_nam* must match the rows of *chan\_loc*
+    variable, which stand for the channels. Like this:
 
  
 
-[chan_nam=\[]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">chan\_nam=\[</span>
 
-[[    
-]{style="mso-tab-count:1"}\'Fp1\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'Fp1'</span>
 
-[[    
-]{style="mso-tab-count:1"}\'Fp2\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'Fp2'</span>
 
-[[     ]{style="mso-tab-count:1"}\'F7
-\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'F7 '</span>
 
-[[    
-]{style="mso-tab-count:1"}]{style="font-family:\"Courier New\""}[\'F3
-\']{lang="FR" style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span></span><span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR">'F3
+'</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'Fz \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'Fz '</span>
 
-[[     ]{style="mso-tab-count:
-1"}]{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}[\'F4
-\']{style="font-family:\"Courier New\""}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">    
+</span></span><span style="font-family:&quot;Courier New&quot;">'F4
+'</span>
 
-[[     ]{style="mso-tab-count:1"}\'F8
-\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'F8 '</span>
 
-[[    
-]{style="mso-tab-count:1"}]{style="font-family:\"Courier New\""}[\'T7
-\']{lang="FR" style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span></span><span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR">'T7
+'</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'C3 \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'C3 '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'Cz \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'Cz '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'C4 \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'C4 '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'T8 \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'T8 '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'P7 \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'P7 '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'P3 \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'P3 '</span>
 
-[[     ]{style="mso-tab-count:
-1"}\'Pz \']{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">     </span>'Pz '</span>
 
-[[     ]{style="mso-tab-count:
-1"}]{lang="FR"
-style="font-family:\"Courier New\";mso-ansi-language:FR"}[\'P4
-\']{style="font-family:\"Courier New\""}
+<span lang="FR"
+style="font-family:&quot;Courier New&quot;;mso-ansi-language:FR"><span style="mso-tab-count:
+1">    
+</span></span><span style="font-family:&quot;Courier New&quot;">'P4
+'</span>
 
-[[     ]{style="mso-tab-count:1"}\'P8
-\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'P8 '</span>
 
-[[     ]{style="mso-tab-count:1"}\'O1
-\']{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'O1 '</span>
 
-[[     ]{style="mso-tab-count:1"}\'O2 \'[  
-]{style="mso-spacerun: yes"}\]]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>'O2 '<span style="mso-spacerun: yes">   </span>\]</span>
 
-[ ]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"> </span>
 
-[chan_loc=\[]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">chan\_loc=\[</span>
 
-[[     ]{style="mso-tab-count:1"}-3[ 
-]{style="mso-spacerun: yes"}10]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-3<span style="mso-spacerun: yes">  </span>10</span>
 
-[[     ]{style="mso-tab-count:1"}3[  
-]{style="mso-spacerun: yes"}10]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>3<span style="mso-spacerun: yes">   </span>10</span>
 
-[[     ]{style="mso-tab-count:1"}-8[ 
-]{style="mso-spacerun: yes"}6]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-8<span style="mso-spacerun: yes">  </span>6</span>
 
-[[     ]{style="mso-tab-count:1"}-5[ 
-]{style="mso-spacerun: yes"}7]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-5<span style="mso-spacerun: yes">  </span>7</span>
 
-[[     ]{style="mso-tab-count:1"}0[  
-]{style="mso-spacerun: yes"}8]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>0<span style="mso-spacerun: yes">   </span>8</span>
 
-[[     ]{style="mso-tab-count:1"}5[  
-]{style="mso-spacerun: yes"}7]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>5<span style="mso-spacerun: yes">   </span>7</span>
 
-[[     ]{style="mso-tab-count:1"}8[  
-]{style="mso-spacerun: yes"}6]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>8<span style="mso-spacerun: yes">   </span>6</span>
 
-[[     ]{style="mso-tab-count:1"}-10
-0]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-10 0</span>
 
-[[     ]{style="mso-tab-count:1"}-7[ 
-]{style="mso-spacerun: yes"}0]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-7<span style="mso-spacerun: yes">  </span>0</span>
 
-[[     ]{style="mso-tab-count:1"}0[  
-]{style="mso-spacerun: yes"}0]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>0<span style="mso-spacerun: yes">   </span>0</span>
 
-[[     ]{style="mso-tab-count:1"}7[  
-]{style="mso-spacerun: yes"}0]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>7<span style="mso-spacerun: yes">   </span>0</span>
 
-[[     ]{style="mso-tab-count:1"}10[ 
-]{style="mso-spacerun: yes"}0]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>10<span style="mso-spacerun: yes">  </span>0</span>
 
-[[     ]{style="mso-tab-count:1"}-8[ 
-]{style="mso-spacerun: yes"}-6]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-8<span style="mso-spacerun: yes">  </span>-6</span>
 
-[[     ]{style="mso-tab-count:1"}-5[ 
-]{style="mso-spacerun: yes"}-7]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-5<span style="mso-spacerun: yes">  </span>-7</span>
 
-[[     ]{style="mso-tab-count:1"}0[  
-]{style="mso-spacerun: yes"}-8]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>0<span style="mso-spacerun: yes">   </span>-8</span>
 
-[[     ]{style="mso-tab-count:1"}5[  
-]{style="mso-spacerun: yes"}-7]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>5<span style="mso-spacerun: yes">   </span>-7</span>
 
-[[     ]{style="mso-tab-count:1"}8[  
-]{style="mso-spacerun: yes"}-6]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>8<span style="mso-spacerun: yes">   </span>-6</span>
 
-[[     ]{style="mso-tab-count:1"}-3[ 
-]{style="mso-spacerun: yes"}-10]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>-3<span style="mso-spacerun: yes">  </span>-10</span>
 
-[[     ]{style="mso-tab-count:1"}3[   ]{style="mso-spacerun: yes"}-10[  
-]{style="mso-spacerun: yes"}\]]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-tab-count:1">    
+</span>3<span style="mso-spacerun: yes">  
+</span>-10<span style="mso-spacerun: yes">   </span>\]</span>
 
  
 
-5.  Assume that your current folder is the one that you will save
+1.  Assume that your current folder is the one that you will save
     sessiondata & result files, then run:
 
  
 
-[save erp_loc_besa148 chan_loc
-chan_nam]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">save erp\_loc\_besa148
+chan\_loc chan\_nam</span>
 
  
 
@@ -1392,8 +1371,8 @@ system instead of the real *ERP/BESAThetaPhi* system from PLS
 Applications. If you want to restore the real *ERP/BESAThetaPhi* system
 from PLS Applications, you can choose a different folder for different
 experiment, or simply remove
-[erp_loc_basa148.mat]{style="font-family:\"Courier New\""} file in this
-folder.
+<span style="font-family:&quot;Courier New&quot;">erp\_loc\_basa148.mat</span>
+file in this folder.
 
  
 
@@ -1412,10 +1391,11 @@ Go back to ERP session window, and click *Create Datamat* button to open
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image007.jpg){border="0"
-width="880" height="473" v:shapes="_x0000_i1031"}]{#figure7}
+<span id="figure7"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image007.jpg"
+data-border="0" v:shapes="_x0000_i1031" width="880" height="473" /></span>
 
-Figure [7]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">7</span>
 
  
 
@@ -1446,7 +1426,7 @@ file.
 
  
 
-## []{#_Toc127613178}[]{#_Toc127613337}[]{#_Toc127765077}[]{#_Toc349137826}[]{#_Modifying_ERP_datamat}[]{#_Modifying_ERP_sessiondata}[[[[5.3.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137826"}]{style="mso-bookmark:_Toc127765077"}]{style="mso-bookmark:_Toc127613337"}]{style="mso-bookmark:_Toc127613178"}[[[[Modifying ERP sessiondata file and saving to a different file name]{style="mso-bookmark:_Toc349137826"}]{style="mso-bookmark:_Toc127765077"}]{style="mso-bookmark:_Toc127613337"}]{style="mso-bookmark:_Toc127613178"} {#modifying-erp-sessiondata-file-and-saving-to-a-different-file-name style="text-align:justify"}
+## <span id="_Toc127613178"></span><span id="_Toc127613337"></span><span id="_Toc127765077"></span><span id="_Toc349137826"></span><span id="_Modifying_ERP_datamat"></span><span id="_Modifying_ERP_sessiondata"></span><span style="mso-bookmark:_Toc127613178"><span style="mso-bookmark:_Toc127613337"><span style="mso-bookmark:_Toc127765077"><span style="mso-bookmark:_Toc349137826">5.3.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613178"><span style="mso-bookmark:_Toc127613337"><span style="mso-bookmark:_Toc127765077"><span style="mso-bookmark:_Toc349137826">Modifying ERP sessiondata file and saving to a different file name</span></span></span></span>
 
  
 
@@ -1472,7 +1452,7 @@ Click *Modify* button to save the modified sessiondata file, and the
 
  
 
-## []{#_Toc127613179}[]{#_Toc127613338}[]{#_Toc127765078}[]{#_Toc349137827}[]{#_Create_E.R.fMRI_session}[[[[5.4.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137827"}]{style="mso-bookmark:_Toc127765078"}]{style="mso-bookmark:_Toc127613338"}]{style="mso-bookmark:_Toc127613179"}[[[[Creating E.R.fMRI sessiondata file]{style="mso-bookmark:_Toc349137827"}]{style="mso-bookmark:_Toc127765078"}]{style="mso-bookmark:_Toc127613338"}]{style="mso-bookmark:_Toc127613179"} {#creating-e.r.fmri-sessiondata-file style="text-align:justify"}
+## <span id="_Toc127613179"></span><span id="_Toc127613338"></span><span id="_Toc127765078"></span><span id="_Toc349137827"></span><span id="_Create_E.R.fMRI_session"></span><span style="mso-bookmark:_Toc127613179"><span style="mso-bookmark:_Toc127613338"><span style="mso-bookmark:_Toc127765078"><span style="mso-bookmark:_Toc349137827">5.4.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613179"><span style="mso-bookmark:_Toc127613338"><span style="mso-bookmark:_Toc127765078"><span style="mso-bookmark:_Toc349137827">Creating E.R.fMRI sessiondata file</span></span></span></span>
 
  
 
@@ -1483,10 +1463,11 @@ window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image008.jpg){border="0"
-width="725" height="431" v:shapes="_x0000_i1032"}]{#figure8}
+<span id="figure8"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image008.jpg"
+data-border="0" v:shapes="_x0000_i1032" width="725" height="431" /></span>
 
-Figure [8]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">8</span>
 
  
 
@@ -1495,9 +1476,10 @@ In the session window, *Session Description* is an optional field.
  
 
 *Datamat Prefix* is used to compose sessiondata file name. For example,
-if you put [demo]{style="font-family:
-\"Courier New\""} in this field, the sessiondata file will become
-[demo_fMRIdatamat.mat]{style="font-family:\"Courier New\""}.
+if you put <span style="font-family:
+&quot;Courier New&quot;">demo</span> in this field, the sessiondata file
+will become
+<span style="font-family:&quot;Courier New&quot;">demo\_fMRIdatamat.mat</span>.
 
  
 
@@ -1506,7 +1488,7 @@ Datamat can be merged *Across All Runs* or *Within Each Run* only. If
 together across all runs for the same condition names. If *Within Each
 Runs* is selected, the same condition name in different runs will be
 treated as different conditions. So the actual conditions will be
-automatically expand to something like Run1Cond1, Run1Cond2, ...,
+automatically expand to something like Run1Cond1, Run1Cond2, …,
 Run2Cond1, etc.
 
  
@@ -1538,10 +1520,11 @@ Click *Edit Runs* button to open *Run Information* window ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image009.jpg){border="0"
-width="832" height="663" v:shapes="_x0000_i1033"}]{#figure9}
+<span id="figure9"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image009.jpg"
+data-border="0" v:shapes="_x0000_i1033" width="832" height="663" /></span>
 
-Figure [9]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">9</span>
 
  
 
@@ -1576,11 +1559,11 @@ Figure [9]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
 
  
 
-Click \>\> button to go to next run, and repeat the steps above for all
-the runs.
+Click &gt;&gt; button to go to next run, and repeat the steps above for
+all the runs.
 
-**[ ]{style="font-size:14.0pt;
-mso-bidi-font-family:Arial;mso-bidi-font-style:italic"}**
+**<span style="font-size:14.0pt;
+mso-bidi-font-family:Arial;mso-bidi-font-style:italic"> </span>**
 
 Go back to E.R.fMRI session window, and click *Create ST Datamat* button
 to open *Generate ST Datamat* window ([Figure
@@ -1588,10 +1571,11 @@ to open *Generate ST Datamat* window ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image010.jpg){border="0"
-width="622" height="641" v:shapes="_x0000_i1034"}]{#figure10}
+<span id="figure10"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image010.jpg"
+data-border="0" v:shapes="_x0000_i1034" width="622" height="641" /></span>
 
-Figure [10]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">10</span>
 
  
 
@@ -1614,7 +1598,7 @@ If *Normalize data with volume mean* is checked, datamat value will be
 the stacked volume intensity divided by the average intensity for each
 volume; otherwise, datamat value will just be the stacked volume
 intensity. Please be aware that by default *Normalize data with volume
-mean* is not checked for both E.R.fMRI and Blocked fMRI data. Don\'t
+mean* is not checked for both E.R.fMRI and Blocked fMRI data. Don't
 select this check box unless you have good reason to do so.
 
  
@@ -1647,150 +1631,153 @@ Now, click *Create* button to generate E.R.fMRI sessiondata file.
 
  
 
-## []{#_Toc127613181}[]{#_Toc127613340}[]{#_Toc127765080}[]{#_Toc349137828}[]{#_Creating_E.R.fMRI_session}[[[[5.5.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137828"}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[[Creating E.R.fMRI sessiondata file with user defined HRF]{style="mso-bookmark:_Toc349137828"}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"} {#creating-e.r.fmri-sessiondata-file-with-user-defined-hrf style="text-align:justify"}
+## <span id="_Toc127613181"></span><span id="_Toc127613340"></span><span id="_Toc127765080"></span><span id="_Toc349137828"></span><span id="_Creating_E.R.fMRI_session"></span><span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span style="mso-bookmark:_Toc349137828">5.5.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span style="mso-bookmark:_Toc349137828">Creating E.R.fMRI sessiondata file with user defined HRF</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[In PLS start window, click *Blocked fMRI* button and it will be
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">In
+PLS start window, click *Blocked fMRI* button and it will be
 highlighted. Then click *Session Profile for Blocked fMRI data* button
 below, the session window will open
-(]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[[Figure
-11]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure11)[[[).]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+(</span></span></span>[<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+11</span></span></span><span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure11)<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">).</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image011.jpg){border="0"
-width="725" height="431"
-v:shapes="_x0000_i1035"}]{#figure11}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span id="figure11"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image011.jpg"
+data-border="0" v:shapes="_x0000_i1035" width="725" height="431" /></span></span></span></span>
 
-[[[Figure
-[11]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">11</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[This window is very similar to the regular E.R.fMRI session window,
-except that there is a check box called *Use HRF instead of Blocked
-Length*. If you check this box, your sessiondata file is for E.R.fMRI
-with user defined HRF; if you uncheck this box, your sessiondata file
-will become Blocked fMRI, which will be described below. Once you make
-the decision, it cannot be changed. If you really want to change, you
-will have to make a new sessiondata
-file.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">This
+window is very similar to the regular E.R.fMRI session window, except
+that there is a check box called *Use HRF instead of Blocked Length*. If
+you check this box, your sessiondata file is for E.R.fMRI with user
+defined HRF; if you uncheck this box, your sessiondata file will become
+Blocked fMRI, which will be described below. Once you make the decision,
+it cannot be changed. If you really want to change, you will have to
+make a new sessiondata file.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[Like regular E.R.fMRI session window, click *Edit Runs* button to
-open *Run Information* window
-(]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[[Figure
-12]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure12)[[[):]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Like
+regular E.R.fMRI session window, click *Edit Runs* button to open *Run
+Information* window
+(</span></span></span>[<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+12</span></span></span><span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure12)<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">):</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image012.jpg){border="0"
-width="832" height="663"
-v:shapes="_x0000_i1036"}]{#figure12}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span id="figure12"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image012.jpg"
+data-border="0" v:shapes="_x0000_i1036" width="832" height="663" /></span></span></span></span>
 
-[[[Figure
-[12]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">12</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[This is also very similar to the regular E.R.fMRI *Run Information*
-window, except that there is one more field under *Onsets*, which is
-called *Duration*, and is used for epoch-related response. If your
-experiment is only for event-related response, just enter
-0.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">This
+is also very similar to the regular E.R.fMRI *Run Information* window,
+except that there is one more field under *Onsets*, which is called
+*Duration*, and is used for epoch-related response. If your experiment
+is only for event-related response, just enter 0.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[Go back to session window, click *Create Datamat* button to open the
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Go
+back to session window, click *Create Datamat* button to open the
 *Generate Datamat* window
-(]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[[Figure
-13]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}[[[]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure13)[[[).]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+(</span></span></span>[<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+13</span></span></span><span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure13)<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">).</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image013.jpg){border="0"
-width="671" height="638"
-v:shapes="_x0000_i1037"}]{#figure13}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span id="figure13"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image013.jpg"
+data-border="0" v:shapes="_x0000_i1037" width="671" height="638" /></span></span></span></span>
 
-[[[Figure
-[13]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">13</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[The *Brain Region* section is exactly the same as the regular
-E.R.fMRI, but the *Datamat* section is completely
-different.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">The
+*Brain Region* section is exactly the same as the regular E.R.fMRI, but
+the *Datamat* section is completely different.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[If *Normalize data with volume mean* is checked, datamat value will
-be the stacked volume intensity divided by the average intensity for
-each volume; otherwise, datamat value will just be the stacked volume
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">If
+*Normalize data with volume mean* is checked, datamat value will be the
+stacked volume intensity divided by the average intensity for each
+volume; otherwise, datamat value will just be the stacked volume
 intensity. Please be aware that by default *Normalize data with volume
-mean* is not checked for both E.R.fMRI and Blocked fMRI data. Don\'t
+mean* is not checked for both E.R.fMRI and Blocked fMRI data. Don't
 select this check box unless you have good reason to do
-so.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+so.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[If *Use SPM ReML* is checked, you are using the feature that is
-copied from SPM to remove the voxel outliers over the run. It is a
-temporal whitening function using restricted maximum likelihood
-estimation.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">If
+*Use SPM ReML* is checked, you are using the feature that is copied from
+SPM to remove the voxel outliers over the run. It is a temporal
+whitening function using restricted maximum likelihood
+estimation.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[*Degree of Legendre Polynomials for regressors* is used to define the
-baseline regressor(s). By default, it is 0, which provides a single
-column of all
-ones.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">*Degree
+of Legendre Polynomials for regressors* is used to define the baseline
+regressor(s). By default, it is 0, which provides a single column of all
+ones.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[You must enter the length of *TR* (in seconds) in order to define the
-HRF.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">You
+must enter the length of *TR* (in seconds) in order to define the
+HRF.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[Then, you have two options to define the HRF:[ 
-]{style="mso-spacerun: yes"}HRF1 & HRF2. In HRF1, TR will be further
-divided when calculating design matrix. By default, it will use HRF
-model from SPM, since most codes are copied from SPM. In HRF2, TR is
-always the smallest unit when calculating design matrix. By default, it
-will use GAMMA HRF from AFNI. In both case, you can click *Customize
-HRF* to modify the model, and click *Save HRF* to save the
-model.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Then,
+you have two options to define the HRF:<span style="mso-spacerun: yes"> 
+</span>HRF1 & HRF2. In HRF1, TR will be further divided when calculating
+design matrix. By default, it will use HRF model from SPM, since most
+codes are copied from SPM. In HRF2, TR is always the smallest unit when
+calculating design matrix. By default, it will use GAMMA HRF from AFNI.
+In both case, you can click *Customize HRF* to modify the model, and
+click *Save HRF* to save the model.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[When you click *Plot Regressors*, the entire hemodynamic response
-across the run will be displayed. This is actually the convolution
-result between HRF and event (or epoch), which is sometimes also called
-design
-matrix.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">When
+you click *Plot Regressors*, the entire hemodynamic response across the
+run will be displayed. This is actually the convolution result between
+HRF and event (or epoch), which is sometimes also called design
+matrix.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-[[[Now, click *Create* button to generate E.R.fMRI sessiondata file with
-user defined
-HRF.]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080">Now,
+click *Create* button to generate E.R.fMRI sessiondata file with user
+defined HRF.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"}
+<span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"> </span></span></span>
 
-## [[[[5.6.[         ]{style="font:7.0pt \"Times New Roman\""}Creating Blocked fMRI sessiondata file]{#_Toc349137829}]{style="mso-bookmark:_Toc127765080"}]{style="mso-bookmark:_Toc127613340"}]{style="mso-bookmark:_Toc127613181"} {#creating-blocked-fmri-sessiondata-file style="text-align:justify"}
+## <span style="mso-bookmark:_Toc127613181"><span style="mso-bookmark:_Toc127613340"><span style="mso-bookmark:_Toc127765080"><span id="_Toc349137829">5.6.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Creating Blocked fMRI sessiondata file</span></span></span></span>
 
  
 
 Creating Blocked fMRI sessiondata file is almost the same as Creating
-E.R.fMRI sessiondata file with user defined HRF. However, don't check
+E.R.fMRI sessiondata file with user defined HRF. However, don’t check
 *Use HRF instead of Blocked Length* check box, which is for E.R.fMRI
 with user defined HRF.
 
  
 
-## []{#_Toc349137830}[]{#_Creating_Structural_MRI}[5.7.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137830"}[Creating Structural sessiondata file]{style="mso-bookmark:_Toc349137830"}
+## <span id="_Toc349137830"></span><span id="_Creating_Structural_MRI"></span><span style="mso-bookmark:_Toc349137830">5.7.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span><span style="mso-bookmark:_Toc349137830">Creating Structural sessiondata file</span>
 
  
 
@@ -1801,10 +1788,11 @@ below, the session window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image014.jpg){border="0"
-width="671" height="504" v:shapes="_x0000_i1038"}]{#figure14}
+<span id="figure14"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image014.jpg"
+data-border="0" v:shapes="_x0000_i1038" width="671" height="504" /></span>
 
-Figure [14]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">14</span>
 
  
 
@@ -1814,8 +1802,9 @@ In the session window, *Session Description* is an optional field.
 
 *Datamat Prefix* is used to compose file names for Structural
 sessiondata file and Structural data file. For example, if you put demo
-in this field, demo_STRUCTdatamat.mat will be the Structural sessiondata
-file name and demo_STRUCTdata.mat will be the Structural data file name.
+in this field, demo\_STRUCTdatamat.mat will be the Structural
+sessiondata file name and demo\_STRUCTdata.mat will be the Structural
+data file name.
 
  
 
@@ -1827,17 +1816,17 @@ format part. For the same subject, different conditions should have the
 same subject part; for the same condition, different subjects should
 have the same condition part; the dataset format part should be either
 .nii or .img/hdr. For example, assuming that there are subjects
-[\"s1\_\" \"s2\_\" \"s3\_\"]{style="font-family:\"Courier New\""} with
-conditions [\"wm\" \"gm\"]{style="font-family:
-\"Courier New\""} and format
-[\"nii\"]{style="font-family:\"Courier New\""}, there must be at least
-six files in this folder:
-[s1_wm.nii]{style="font-family:\"Courier New\""},[
-s2_wm.nii]{style="font-family:\"Courier New\""},
-[s3_wm.nii]{style="font-family:
-\"Courier New\""}, [s1_gm.nii]{style="font-family:\"Courier New\""},
-[s2_gm.nii]{style="font-family:\"Courier New\""},
-[s3_gm.nii]{style="font-family:\"Courier New\""}.
+<span style="font-family:&quot;Courier New&quot;">"s1\_" "s2\_"
+"s3\_"</span> with conditions <span style="font-family:
+&quot;Courier New&quot;">"wm" "gm"</span> and format
+<span style="font-family:&quot;Courier New&quot;">"nii"</span>, there
+must be at least six files in this folder:
+<span style="font-family:&quot;Courier New&quot;">s1\_wm.nii</span>,<span style="font-family:&quot;Courier New&quot;">
+s2\_wm.nii</span>, <span style="font-family:
+&quot;Courier New&quot;">s3\_wm.nii</span>,
+<span style="font-family:&quot;Courier New&quot;">s1\_gm.nii</span>,
+<span style="font-family:&quot;Courier New&quot;">s2\_gm.nii</span>,
+<span style="font-family:&quot;Courier New&quot;">s3\_gm.nii</span>.
 
  
 
@@ -1846,16 +1835,17 @@ the *Edit Condition* window ([Figure
 15](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure15)). Besides
 *Condition Name* field, there is one more field: *Condition Filter*. You
 must enter wildcard (e.g.
-[\*wm.nii]{style="font-family:\"Courier New\""}) to distinguish files
-with different conditions. When you click *DONE*, *Number of Conditions*
-will show how many conditions you have selected.
+<span style="font-family:&quot;Courier New&quot;">\*wm.nii</span>) to
+distinguish files with different conditions. When you click *DONE*,
+*Number of Conditions* will show how many conditions you have selected.
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image015.jpg){border="0"
-width="622" height="565" v:shapes="_x0000_i1039"}]{#figure15}
+<span id="figure15"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image015.jpg"
+data-border="0" v:shapes="_x0000_i1039" width="622" height="565" /></span>
 
-Figure [15]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">15</span>
 
  
 
@@ -1871,10 +1861,11 @@ you feel the subject name too long, you can always change it in the
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image016.jpg){border="0"
-width="316" height="335" v:shapes="_x0000_i1040"}]{#figure16}
+<span id="figure16"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image016.jpg"
+data-border="0" v:shapes="_x0000_i1040" width="316" height="335" /></span>
 
-Figure [16]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">16</span>
 
  
 
@@ -1893,10 +1884,11 @@ In Structural session window, click *Create Datamat* button and it opens
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image017.jpg){border="0"
-width="622" height="527" v:shapes="_x0000_i1041"}]{#figure17}
+<span id="figure17"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image017.jpg"
+data-border="0" v:shapes="_x0000_i1041" width="622" height="527" /></span>
 
-Figure [17]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">17</span>
 
  
 
@@ -1915,7 +1907,7 @@ Structural data file.
 
  
 
-## [5.8.[         ]{style="font:7.0pt \"Times New Roman\""}Modifying Structural sessiondata file and saving to a different name]{#_Toc349137831}
+## <span id="_Toc349137831">5.8.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Modifying Structural sessiondata file and saving to a different name</span>
 
  
 
@@ -1941,9 +1933,9 @@ Click Modify button to save the modified sessiondata file.
 
  
 
-# []{#_Toc127613183}[]{#_Toc127613342}[]{#_Toc127765082}[]{#_Toc349137832}[]{#_Running_PLS_analysis}[[[[6.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137832"}]{style="mso-bookmark:
-_Toc127765082"}]{style="mso-bookmark:_Toc127613342"}]{style="mso-bookmark:
-_Toc127613183"}[[[[Run PLS analysis]{style="mso-bookmark:_Toc349137832"}]{style="mso-bookmark:_Toc127765082"}]{style="mso-bookmark:_Toc127613342"}]{style="mso-bookmark:_Toc127613183"} {#run-pls-analysis style="text-align:justify"}
+# <span id="_Toc127613183"></span><span id="_Toc127613342"></span><span id="_Toc127765082"></span><span id="_Toc349137832"></span><span id="_Running_PLS_analysis"></span><span style="mso-bookmark:
+_Toc127613183"><span style="mso-bookmark:_Toc127613342"><span style="mso-bookmark:
+_Toc127765082"><span style="mso-bookmark:_Toc349137832">6.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613183"><span style="mso-bookmark:_Toc127613342"><span style="mso-bookmark:_Toc127765082"><span style="mso-bookmark:_Toc349137832">Run PLS analysis</span></span></span></span>
 
  
 
@@ -1972,10 +1964,11 @@ button below, the analysis window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image018.jpg){border="0"
-width="622" height="660" v:shapes="_x0000_i1042"}]{#figure18}
+<span id="figure18"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image018.jpg"
+data-border="0" v:shapes="_x0000_i1042" width="622" height="660" /></span>
 
-Figure [18]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">18</span>
 
  
 
@@ -1996,15 +1989,16 @@ group.
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image019.jpg){border="0"
-width="725" height="585" v:shapes="_x0000_i1043"}]{#figure19}
+<span id="figure19"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image019.jpg"
+data-border="0" v:shapes="_x0000_i1043" width="725" height="585" /></span>
 
-Figure [19]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">19</span>
 
  
 
 Highlight E.R.fMRI and Blocked fMRI sessiondata files for this group,
-and click \>\> button to add them into the right panel. You can save
+and click &gt;&gt; button to add them into the right panel. You can save
 this selection by clicking *Save to a text file* under *File* menu of
 *Select Session Profiles* window. Next time, you do not need to select
 those sessiondata files again. You can click *Load from a text file*
@@ -2023,7 +2017,8 @@ do not have to do this unless it is necessary.
 
  
 
-[]{#pls_method_option}Now you have to select one of the PLS options:
+<span id="pls_method_option"></span>Now you have to select one of the
+PLS options:
 
  
 
@@ -2046,10 +2041,11 @@ the *Contrast* window ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image020.jpg){border="0"
-width="832" height="663" v:shapes="_x0000_i1044"}]{#figure20}
+<span id="figure20"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image020.jpg"
+data-border="0" v:shapes="_x0000_i1044" width="832" height="663" /></span>
 
-Figure [20]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">20</span>
 
  
 
@@ -2084,41 +2080,51 @@ same as datamat row order.
 
  
 
-For example, let\'s say you have group1 and group2 with condition1, and
+For example, let's say you have group1 and group2 with condition1, and
 condition2. In group1, you have 2 subjects, and in group2 you have 3
 subjects. Here is the order of the behavior file:
 
  
 
-group1[      ]{style="mso-spacerun:
-yes"}condition1[      ]{style="mso-spacerun: yes"}subject1
+group1<span style="mso-spacerun:
+yes">      </span>condition1<span style="mso-spacerun: yes">     
+</span>subject1
 
-group1[      ]{style="mso-spacerun:
-yes"}condition1[      ]{style="mso-spacerun: yes"}subject2
+group1<span style="mso-spacerun:
+yes">      </span>condition1<span style="mso-spacerun: yes">     
+</span>subject2
 
-group1[      ]{style="mso-spacerun:
-yes"}condition2[      ]{style="mso-spacerun: yes"}subject1
+group1<span style="mso-spacerun:
+yes">      </span>condition2<span style="mso-spacerun: yes">     
+</span>subject1
 
-group1[      ]{style="mso-spacerun:
-yes"}condition2[      ]{style="mso-spacerun: yes"}subject2
+group1<span style="mso-spacerun:
+yes">      </span>condition2<span style="mso-spacerun: yes">     
+</span>subject2
 
-group2[      ]{style="mso-spacerun:
-yes"}condition1[      ]{style="mso-spacerun: yes"}subject1
+group2<span style="mso-spacerun:
+yes">      </span>condition1<span style="mso-spacerun: yes">     
+</span>subject1
 
-group2[      ]{style="mso-spacerun:
-yes"}condition1[      ]{style="mso-spacerun: yes"}subject2
+group2<span style="mso-spacerun:
+yes">      </span>condition1<span style="mso-spacerun: yes">     
+</span>subject2
 
-group2[      ]{style="mso-spacerun:
-yes"}condition1[      ]{style="mso-spacerun: yes"}subject3
+group2<span style="mso-spacerun:
+yes">      </span>condition1<span style="mso-spacerun: yes">     
+</span>subject3
 
-group2[      ]{style="mso-spacerun:
-yes"}condition2[      ]{style="mso-spacerun: yes"}subject1
+group2<span style="mso-spacerun:
+yes">      </span>condition2<span style="mso-spacerun: yes">     
+</span>subject1
 
-group2[      ]{style="mso-spacerun:
-yes"}condition2[      ]{style="mso-spacerun: yes"}subject2
+group2<span style="mso-spacerun:
+yes">      </span>condition2<span style="mso-spacerun: yes">     
+</span>subject2
 
-group2[      ]{style="mso-spacerun:
-yes"}condition2[      ]{style="mso-spacerun: yes"}subject3
+group2<span style="mso-spacerun:
+yes">      </span>condition2<span style="mso-spacerun: yes">     
+</span>subject3
 
  
 
@@ -2136,10 +2142,11 @@ button, and the *Edit Behavior Data* window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image021.jpg){border="0"
-width="831" height="489" v:shapes="_x0000_i1045"}]{#figure21}
+<span id="figure21"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image021.jpg"
+data-border="0" v:shapes="_x0000_i1045" width="831" height="489" /></span>
 
-Figure [21]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">21</span>
 
  
 
@@ -2147,15 +2154,16 @@ In this window, you can either input behavior data values directly into
 *Behavior Data* text editor, or you can click *Load* button to load a
 behavior data text file. Once the behavior data is inputted or loaded,
 you can change the *Behavior name* to some meaningful string, such as
-[RT]{style="font-family:\"Courier New\""} and
-[ACC]{style="font-family:\"Courier New\""} etc. Click *OK* button when
-finish. If you deselect any condition after loading behavior data, you
-have to click *Load behavior data* button again. This is because the
-behavior data should correspond to the selected conditions only.
+<span style="font-family:&quot;Courier New&quot;">RT</span> and
+<span style="font-family:&quot;Courier New&quot;">ACC</span> etc. Click
+*OK* button when finish. If you deselect any condition after loading
+behavior data, you have to click *Load behavior data* button again. This
+is because the behavior data should correspond to the selected
+conditions only.
 
  
 
-[]{#meantypecoremode}If *[Mean-Centering
+<span id="meantypecoremode"></span>If *[Mean-Centering
 Type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type)*
 or *[Correlation
 Mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode)* pull-down
@@ -2167,13 +2175,13 @@ by N. Kovacevic below.
 
  
 
-[*Mean-Centering Type*]{#meancentering_type} feature allows you to
-choose the kind of mean-centering of the data matrix before running
-*Mean-Centering Task PLS*, *Non-Rotated Task PLS*, *Multiblock PLS*,
-*Non-Rotated Multiblock PLS*. Depending on your scientific question, by
-selecting a specific type for mean-centering you can remove main effects
-that are not of interest and focus on those that are relevant. The
-options are as follows:
+<span id="meancentering_type">*Mean-Centering Type*</span> feature
+allows you to choose the kind of mean-centering of the data matrix
+before running *Mean-Centering Task PLS*, *Non-Rotated Task PLS*,
+*Multiblock PLS*, *Non-Rotated Multiblock PLS*. Depending on your
+scientific question, by selecting a specific type for mean-centering you
+can remove main effects that are not of interest and focus on those that
+are relevant. The options are as follows:
 
  
 
@@ -2197,10 +2205,10 @@ condition interaction.
 
  
 
-[*Correlation Mode*]{#cormode} feature applies to *Regular Behav PLS*,
-*Non-Rotated Behav PLS*, *Multiblock PLS*, *Non-Rotated Multiblock PLS*.
-You can choose among different measures of association between brain
-data and behavioral data. The options are as follows:
+<span id="cormode">*Correlation Mode*</span> feature applies to *Regular
+Behav PLS*, *Non-Rotated Behav PLS*, *Multiblock PLS*, *Non-Rotated
+Multiblock PLS*. You can choose among different measures of association
+between brain data and behavioral data. The options are as follows:
 
  
 
@@ -2214,23 +2222,23 @@ data and behavioral data. The options are as follows:
 
  
 
-[]{#num_perm}Permuatation tests are used for significance testing, where
-an effect size, measured by the corresponding singular value is tested
-for being grater than chance using permutations. In order to run
-Permutation tests, you need to set values greater than 0 for *Number of
-Permutation* loops.
+<span id="num_perm"></span>Permuatation tests are used for significance
+testing, where an effect size, measured by the corresponding singular
+value is tested for being grater than chance using permutations. In
+order to run Permutation tests, you need to set values greater than 0
+for *Number of Permutation* loops.
 
  
 
-[]{#num_split}Within each Permutation loop, you can also run additional
-*Number of Split* loops for reliability tests. The Splithalf resampling
-examines each latent variable for the reliability of association between
-brain and design patterns. If you want to learn more about the Splithalf
-resampling, please read the paper in the link:
+<span id="num_split"></span>Within each Permutation loop, you can also
+run additional *Number of Split* loops for reliability tests. The
+Splithalf resampling examines each latent variable for the reliability
+of association between brain and design patterns. If you want to learn
+more about the Splithalf resampling, please read the paper in the link:
 <http://www.utdallas.edu/~herve/abdi2013-kabam-plscv.pdf>. In this case,
 PLS application will estimate two p-values, which reflect the
-reliability of the brain pattern (p_ucorr) and the design pattern
-(p_vcorr). Simulations have shown that this type of testing is less
+reliability of the brain pattern (p\_ucorr) and the design pattern
+(p\_vcorr). Simulations have shown that this type of testing is less
 prone to false positives and may improve detection rate. However, this
 option is computationally more demanding. In order to run Splithalf
 resampling, you need to set values greater than 0 to both *Number of
@@ -2243,14 +2251,14 @@ run Splithalf permutation, you can disable this option by setting
 
  
 
-[]{#num_boot}Reliability of individual voxels, as part of a brain
-pattern is tested using Bootstrap resampling. In order to run Bootstrap
-tests, you need to set values greater than 0 for *Number of Bootstrap*
-loops. However, make sure you have enough subjects, because we reorder
-bootstrap data with replacement and it contains repeated subjects after
-reordering. The bootstrap result includes the upper and lower percentile
-of Correlations or Brain Scores. It is determined by the value in
-*Confidence Level* field, which is 95 percent by default.
+<span id="num_boot"></span>Reliability of individual voxels, as part of
+a brain pattern is tested using Bootstrap resampling. In order to run
+Bootstrap tests, you need to set values greater than 0 for *Number of
+Bootstrap* loops. However, make sure you have enough subjects, because
+we reorder bootstrap data with replacement and it contains repeated
+subjects after reordering. The bootstrap result includes the upper and
+lower percentile of Correlations or Brain Scores. It is determined by
+the value in *Confidence Level* field, which is 95 percent by default.
 
  
 
@@ -2274,19 +2282,19 @@ setting, and you can bring the setting up in the future by clicking
 
  
 
-# []{#_Toc127613184}[]{#_Toc127613343}[]{#_Toc127765083}[[[[7.[           ]{style="font:7.0pt \"Times New Roman\""}Show PLS Result]{style="mso-bookmark:_Toc127613184"}]{style="mso-bookmark:_Toc127613343"}]{style="mso-bookmark:_Toc127765083"}]{#_Toc349137833} {#show-pls-result style="text-align:justify"}
+# <span id="_Toc127613184"></span><span id="_Toc127613343"></span><span id="_Toc127765083"></span><span id="_Toc349137833"><span style="mso-bookmark:_Toc127765083"><span style="mso-bookmark:_Toc127613343"><span style="mso-bookmark:_Toc127613184">7.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Show PLS Result</span></span></span></span>
 
  
 
-This User\'s Guide only describes how to display a PLS result file. If
+This User's Guide only describes how to display a PLS result file. If
 you would like to know how to interpret your result, please refer to
 relevant papers.
 
-[]{#_Display_PET_result} 
+<span id="_Display_PET_result"></span> 
 
-## []{#_Toc127613185}[]{#_Toc127613344}[]{#_Toc127765084}[]{#_Toc349137834}[]{#_Displaying_PET_result}[[[[7.1.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137834"}]{style="mso-bookmark:
-_Toc127765084"}]{style="mso-bookmark:_Toc127613344"}]{style="mso-bookmark:
-_Toc127613185"}[[[[Displaying PET result file]{style="mso-bookmark:_Toc349137834"}]{style="mso-bookmark:_Toc127765084"}]{style="mso-bookmark:_Toc127613344"}]{style="mso-bookmark:_Toc127613185"} {#displaying-pet-result-file style="text-align:justify"}
+## <span id="_Toc127613185"></span><span id="_Toc127613344"></span><span id="_Toc127765084"></span><span id="_Toc349137834"></span><span id="_Displaying_PET_result"></span><span style="mso-bookmark:
+_Toc127613185"><span style="mso-bookmark:_Toc127613344"><span style="mso-bookmark:
+_Toc127765084"><span style="mso-bookmark:_Toc349137834">7.1.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613185"><span style="mso-bookmark:_Toc127613344"><span style="mso-bookmark:_Toc127765084"><span style="mso-bookmark:_Toc349137834">Displaying PET result file</span></span></span></span>
 
  
 
@@ -2300,10 +2308,11 @@ value. This kind of labeling is very helpful in zooming.
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image022.jpg){border="0"
-width="878" height="660" v:shapes="_x0000_i1046"}]{#figure22}
+<span id="figure22"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image022.jpg"
+data-border="0" v:shapes="_x0000_i1046" width="878" height="660" /></span>
 
-Figure [22]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">22</span>
 
  
 
@@ -2337,9 +2346,9 @@ Most information in result data is rendered under *Windows* menu.
 
  
 
-### []{#_Toc127613186}[]{#_Toc127613345}[]{#_Toc127765085}[]{#_Toc349137835}[]{#_Singular_Values_Plot}[[[[7.1.1.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137835"}]{style="mso-bookmark:
-_Toc127765085"}]{style="mso-bookmark:_Toc127613345"}]{style="mso-bookmark:
-_Toc127613186"}[[[[Singular Values Plot]{style="mso-bookmark:_Toc349137835"}]{style="mso-bookmark:_Toc127765085"}]{style="mso-bookmark:_Toc127613345"}]{style="mso-bookmark:_Toc127613186"} {#singular-values-plot style="text-align:justify"}
+### <span id="_Toc127613186"></span><span id="_Toc127613345"></span><span id="_Toc127765085"></span><span id="_Toc349137835"></span><span id="_Singular_Values_Plot"></span><span style="mso-bookmark:
+_Toc127613186"><span style="mso-bookmark:_Toc127613345"><span style="mso-bookmark:
+_Toc127765085"><span style="mso-bookmark:_Toc349137835">7.1.1.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613186"><span style="mso-bookmark:_Toc127613345"><span style="mso-bookmark:_Toc127765085"><span style="mso-bookmark:_Toc349137835">Singular Values Plot</span></span></span></span>
 
  
 
@@ -2348,10 +2357,11 @@ Singular values are usually checked first ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image023.jpg){border="0"
-width="931" height="410" v:shapes="_x0000_i1047"}]{#figure23}
+<span id="figure23"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image023.jpg"
+data-border="0" v:shapes="_x0000_i1047" width="931" height="410" /></span>
 
-Figure [23]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">23</span>
 
  
 
@@ -2369,7 +2379,7 @@ discard those LVs.
 
  
 
-### []{#_Toc127613187}[]{#_Toc127613346}[]{#_Toc127765086}[]{#_Toc349137836}[]{#_Voxel_Intensity_Response}[[[[7.1.2.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137836"}]{style="mso-bookmark:_Toc127765086"}]{style="mso-bookmark:_Toc127613346"}]{style="mso-bookmark:_Toc127613187"}[[[[Voxel Intensity Response]{style="mso-bookmark:_Toc349137836"}]{style="mso-bookmark:_Toc127765086"}]{style="mso-bookmark:_Toc127613346"}]{style="mso-bookmark:_Toc127613187"} {#voxel-intensity-response style="text-align:justify"}
+### <span id="_Toc127613187"></span><span id="_Toc127613346"></span><span id="_Toc127765086"></span><span id="_Toc349137836"></span><span id="_Voxel_Intensity_Response"></span><span style="mso-bookmark:_Toc127613187"><span style="mso-bookmark:_Toc127613346"><span style="mso-bookmark:_Toc127765086"><span style="mso-bookmark:_Toc349137836">7.1.2.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613187"><span style="mso-bookmark:_Toc127613346"><span style="mso-bookmark:_Toc127765086"><span style="mso-bookmark:_Toc349137836">Voxel Intensity Response</span></span></span></span>
 
  
 
@@ -2381,10 +2391,11 @@ voxel value in the location that is specified by XYZ will be plotted
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image024.jpg){border="0"
-width="832" height="587" v:shapes="_x0000_i1048"}]{#figure24}
+<span id="figure24"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image024.jpg"
+data-border="0" v:shapes="_x0000_i1048" width="832" height="587" /></span>
 
-Figure [24]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">24</span>
 
  
 
@@ -2413,14 +2424,14 @@ the average intensity will include those voxels:
  
 
 Do not set neighborhood size unnecessary large, because the maximum
-number of neighborhood voxels is equal to the cubic of[ 
-]{style="mso-spacerun: yes"}(SIZE \* 2 + 1). e.g. Neighborhood Size 1
-could have a neighborhood of 27, and Neighborhood Size 3 could have a
-neighborhood of 343, etc.
+number of neighborhood voxels is equal to the cubic
+of<span style="mso-spacerun: yes">  </span>(SIZE \* 2 + 1). e.g.
+Neighborhood Size 1 could have a neighborhood of 27, and Neighborhood
+Size 3 could have a neighborhood of 343, etc.
 
  
 
-### []{#_Toc127613188}[]{#_Toc127613347}[]{#_Toc127765087}[]{#_Toc349137837}[]{#_Multiple_Voxels_Extraction}[[[[7.1.3.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137837"}]{style="mso-bookmark:_Toc127765087"}]{style="mso-bookmark:_Toc127613347"}]{style="mso-bookmark:_Toc127613188"}[[[[Multiple Voxels Extraction]{style="mso-bookmark:_Toc349137837"}]{style="mso-bookmark:_Toc127765087"}]{style="mso-bookmark:_Toc127613347"}]{style="mso-bookmark:_Toc127613188"} {#multiple-voxels-extraction style="text-align:justify"}
+### <span id="_Toc127613188"></span><span id="_Toc127613347"></span><span id="_Toc127765087"></span><span id="_Toc349137837"></span><span id="_Multiple_Voxels_Extraction"></span><span style="mso-bookmark:_Toc127613188"><span style="mso-bookmark:_Toc127613347"><span style="mso-bookmark:_Toc127765087"><span style="mso-bookmark:_Toc349137837">7.1.3.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613188"><span style="mso-bookmark:_Toc127613347"><span style="mso-bookmark:_Toc127765087"><span style="mso-bookmark:_Toc349137837">Multiple Voxels Extraction</span></span></span></span>
 
  
 
@@ -2432,9 +2443,9 @@ separated by spaces, like:
 
  
 
-[            ]{style="mso-tab-count:1"}32.0 24.0 -20.0
+<span style="mso-tab-count:1">            </span>32.0 24.0 -20.0
 
-[            ]{style="mso-tab-count:1"}-36.0 -48.0 -4.0
+<span style="mso-tab-count:1">            </span>-36.0 -48.0 -4.0
 
  
 
@@ -2448,12 +2459,12 @@ generate two kinds of files:
 
  
 
-1.  prefix_MODULEvoxeldata.txt:[  ]{style="mso-spacerun: yes"}This file
-    includes all subjects in all groups. The rows of this file are in
-    the order of **subjects in conditions in groups**.
-2.  prefix_MODULE_grp\_\[subj\]\_voxeldata.txt:[ 
-    ]{style="mso-spacerun: yes"}Each of these files will correspond to
-    each session/datamat pair.
+1.  prefix\_MODULEvoxeldata.txt:<span style="mso-spacerun: yes"> 
+    </span>This file includes all subjects in all groups. The rows of
+    this file are in the order of **subjects in conditions in groups**.
+2.  prefix\_MODULE\_grp\_\[subj\]\_voxeldata.txt:<span style="mso-spacerun: yes"> 
+    </span>Each of these files will correspond to each session/datamat
+    pair.
 
  
 
@@ -2463,9 +2474,9 @@ columns which stand for multiple lags (the size of temporal window).
 
  
 
-### []{#_Toc127613189}[]{#_Toc127613348}[]{#_Toc127765088}[]{#_Toc349137838}[]{#_Design_LV_and}[[[[[7.1.4.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bidi-font-size:10.0pt"}]{style="mso-bookmark:_Toc349137838"}]{style="mso-bookmark:_Toc127765088"}]{style="mso-bookmark:_Toc127613348"}]{style="mso-bookmark:_Toc127613189"}[[[[Design LV and Design Scores Plot]{style="mso-bookmark:_Toc349137838"}]{style="mso-bookmark:
-_Toc127765088"}]{style="mso-bookmark:_Toc127613348"}]{style="mso-bookmark:
-_Toc127613189"}[]{style="mso-bookmark:_Toc349137838"}[]{style="mso-bookmark:_Toc127765088"}[]{style="mso-bookmark:_Toc127613348"}[]{style="mso-bookmark:_Toc127613189"}[]{style="mso-bidi-font-size:10.0pt"} {#design-lv-and-design-scores-plot style="text-align:justify"}
+### <span id="_Toc127613189"></span><span id="_Toc127613348"></span><span id="_Toc127765088"></span><span id="_Toc349137838"></span><span id="_Design_LV_and"></span><span style="mso-bookmark:_Toc127613189"><span style="mso-bookmark:_Toc127613348"><span style="mso-bookmark:_Toc127765088"><span style="mso-bookmark:_Toc349137838"><span style="mso-bidi-font-size:10.0pt">7.1.4.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span></span><span style="mso-bookmark:
+_Toc127613189"><span style="mso-bookmark:_Toc127613348"><span style="mso-bookmark:
+_Toc127765088"><span style="mso-bookmark:_Toc349137838">Design LV and Design Scores Plot</span></span></span></span><span style="mso-bookmark:_Toc349137838"></span><span style="mso-bookmark:_Toc127765088"></span><span style="mso-bookmark:_Toc127613348"></span><span style="mso-bookmark:_Toc127613189"></span><span style="mso-bidi-font-size:10.0pt"></span>
 
  
 
@@ -2476,10 +2487,11 @@ have the option to click *Design LV and Design Scores Plot* under
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image025.jpg){border="0"
-width="880" height="623" v:shapes="_x0000_i1049"}]{#figure25}
+<span id="figure25"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image025.jpg"
+data-border="0" v:shapes="_x0000_i1049" width="880" height="623" /></span>
 
-Figure [25]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">25</span>
 
  
 
@@ -2495,7 +2507,7 @@ subjects.
 
  
 
-### []{#_Toc349137839}[]{#_Brain_Scores_Plot}[7.1.5.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137839"}[Task PLS Brain Scores with CI]{style="mso-bookmark:_Toc349137839"}
+### <span id="_Toc349137839"></span><span id="_Brain_Scores_Plot"></span><span style="mso-bookmark:_Toc349137839">7.1.5.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span><span style="mso-bookmark:_Toc349137839">Task PLS Brain Scores with CI</span>
 
  
 
@@ -2506,10 +2518,11 @@ and the plot window will open ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image026.jpg){border="0"
-width="880" height="623" v:shapes="_x0000_i1050"}]{#figure26}
+<span id="figure26"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image026.jpg"
+data-border="0" v:shapes="_x0000_i1050" width="880" height="623" /></span>
 
-Figure [26]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">26</span>
 
  
 
@@ -2519,9 +2532,9 @@ available under *Windows* menu: *Brain Scores vs. Behavior Data Plot*,
 
  
 
-### []{#_Toc127613190}[]{#_Toc127613349}[]{#_Toc127765089}[]{#_Toc349137840}[]{#_Brain_Scores_vs.}[[[[7.1.6.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137840"}]{style="mso-bookmark:
-_Toc127765089"}]{style="mso-bookmark:_Toc127613349"}]{style="mso-bookmark:
-_Toc127613190"}[[[[Brain Scores vs. Behavior Data Plot]{style="mso-bookmark:_Toc349137840"}]{style="mso-bookmark:_Toc127765089"}]{style="mso-bookmark:_Toc127613349"}]{style="mso-bookmark:_Toc127613190"} {#brain-scores-vs.-behavior-data-plot style="text-align:justify"}
+### <span id="_Toc127613190"></span><span id="_Toc127613349"></span><span id="_Toc127765089"></span><span id="_Toc349137840"></span><span id="_Brain_Scores_vs."></span><span style="mso-bookmark:
+_Toc127613190"><span style="mso-bookmark:_Toc127613349"><span style="mso-bookmark:
+_Toc127765089"><span style="mso-bookmark:_Toc349137840">7.1.6.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613190"><span style="mso-bookmark:_Toc127613349"><span style="mso-bookmark:_Toc127765089"><span style="mso-bookmark:_Toc349137840">Brain Scores vs. Behavior Data Plot</span></span></span></span>
 
  
 
@@ -2531,10 +2544,11 @@ Click *Brain Scores vs. Behavior Data Plot* submenu will start with the
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image027.jpg){border="0"
-width="832" height="587" v:shapes="_x0000_i1051"}]{#figure27}
+<span id="figure27"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image027.jpg"
+data-border="0" v:shapes="_x0000_i1051" width="832" height="587" /></span>
 
-Figure [27]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">27</span>
 
  
 
@@ -2554,10 +2568,11 @@ plots of different conditions and behavior measures ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image028.jpg){border="0"
-width="930" height="661" v:shapes="_x0000_i1052"}]{#figure28}
+<span id="figure28"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image028.jpg"
+data-border="0" v:shapes="_x0000_i1052" width="930" height="661" /></span>
 
-Figure [28]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">28</span>
 
  
 
@@ -2573,10 +2588,11 @@ behavior measures ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image029.jpg){border="0"
-width="832" height="588" v:shapes="_x0000_i1053"}]{#figure29}
+<span id="figure29"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image029.jpg"
+data-border="0" v:shapes="_x0000_i1053" width="832" height="588" /></span>
 
-Figure [29]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">29</span>
 
  
 
@@ -2586,22 +2602,24 @@ bar for all groups and conditions ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image030.jpg){border="0"
-width="832" height="588" v:shapes="_x0000_i1054"}]{#figure30}
+<span id="figure30"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image030.jpg"
+data-border="0" v:shapes="_x0000_i1054" width="832" height="588" /></span>
 
-[Figure ]{lang="FR" style="mso-ansi-language:FR"}[30]{lang="FR"
-style="mso-ansi-language:FR"}[]{lang="FR" style="mso-ansi-language:FR"}
+<span lang="FR" style="mso-ansi-language:FR">Figure
+</span><span lang="FR"
+style="mso-ansi-language:FR">30</span><span lang="FR"
+style="mso-ansi-language:FR"></span>
 
-[]{#_Datamat_Correlations_Response}[ ]{lang="FR"
+<span id="_Datamat_Correlations_Response"></span><span lang="FR"
 style="mso-ansi-language:
-FR"}
+FR"> </span>
 
-### []{#_Toc127613191}[]{#_Toc127613350}[]{#_Toc127765090}[]{#_Toc349137841}[]{#_Datamat_Correlations_Response_1}[[[[[7.1.7.[           ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR" style="mso-ansi-language:FR"}]{style="mso-bookmark:_Toc349137841"}]{style="mso-bookmark:_Toc127765090"}]{style="mso-bookmark:_Toc127613350"}]{style="mso-bookmark:_Toc127613191"}[[[[[Datamat Correlations Response]{lang="FR" style="mso-ansi-language:FR"}]{style="mso-bookmark:_Toc349137841"}]{style="mso-bookmark:
-_Toc127765090"}]{style="mso-bookmark:_Toc127613350"}]{style="mso-bookmark:
-_Toc127613191"}[]{lang="FR" style="mso-ansi-language:FR"} {#datamat-correlations-response style="text-align:justify"}
+### <span id="_Toc127613191"></span><span id="_Toc127613350"></span><span id="_Toc127765090"></span><span id="_Toc349137841"></span><span id="_Datamat_Correlations_Response_1"></span><span style="mso-bookmark:_Toc127613191"><span style="mso-bookmark:_Toc127613350"><span style="mso-bookmark:_Toc127765090"><span style="mso-bookmark:_Toc349137841"><span lang="FR" style="mso-ansi-language:FR">7.1.7.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span></span><span style="mso-bookmark:
+_Toc127613191"><span style="mso-bookmark:_Toc127613350"><span style="mso-bookmark:
+_Toc127765090"><span style="mso-bookmark:_Toc349137841"><span lang="FR" style="mso-ansi-language:FR">Datamat Correlations Response</span></span></span></span></span><span lang="FR" style="mso-ansi-language:FR"></span>
 
-[ ]{lang="FR" style="mso-ansi-language:
-FR"}
+<span lang="FR" style="mso-ansi-language:
+FR"> </span>
 
 The Datamat correlations are correlation between behavior data and
 datamats. Click *Datamat Correlations Response* under *Windows* menu,
@@ -2612,14 +2630,15 @@ plotted in bar graph ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image031.jpg){border="0"
-width="832" height="587" v:shapes="_x0000_i1055"}]{#figure31}
+<span id="figure31"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image031.jpg"
+data-border="0" v:shapes="_x0000_i1055" width="832" height="587" /></span>
 
-Figure [31]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">31</span>
 
  
 
-### []{#_Toc127613192}[]{#_Toc127613351}[]{#_Toc127765091}[]{#_Toc349137842}[]{#_Datamat_Correlations_Plot}[[[[7.1.8.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137842"}]{style="mso-bookmark:_Toc127765091"}]{style="mso-bookmark:_Toc127613351"}]{style="mso-bookmark:_Toc127613192"}[[[[Datamat Correlations Plot]{style="mso-bookmark:_Toc349137842"}]{style="mso-bookmark:_Toc127765091"}]{style="mso-bookmark:_Toc127613351"}]{style="mso-bookmark:_Toc127613192"} {#datamat-correlations-plot style="text-align:justify"}
+### <span id="_Toc127613192"></span><span id="_Toc127613351"></span><span id="_Toc127765091"></span><span id="_Toc349137842"></span><span id="_Datamat_Correlations_Plot"></span><span style="mso-bookmark:_Toc127613192"><span style="mso-bookmark:_Toc127613351"><span style="mso-bookmark:_Toc127765091"><span style="mso-bookmark:_Toc349137842">7.1.8.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613192"><span style="mso-bookmark:_Toc127613351"><span style="mso-bookmark:_Toc127765091"><span style="mso-bookmark:_Toc349137842">Datamat Correlations Plot</span></span></span></span>
 
  
 
@@ -2632,10 +2651,11 @@ condition and each behavior measure ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image032.jpg){border="0"
-width="878" height="660" v:shapes="_x0000_i1056"}]{#figure32}
+<span id="figure32"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image032.jpg"
+data-border="0" v:shapes="_x0000_i1056" width="878" height="660" /></span>
 
-Figure [32]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">32</span>
 
  
 
@@ -2644,12 +2664,12 @@ a group ID, which is ordered sequentially, in *Group Index* field.
 Parameters in *Datamat Correlations* frame below that are merely for
 display purposes. Only those voxels with values that are above the
 *Threshold* (and *BS Threshold* if bootstrap test is included) will be
-displayed. Voxel\'s datamat correlation value is referred by to its
+displayed. Voxel's datamat correlation value is referred by to its
 color.
 
  
 
-### []{#_Toc127613193}[]{#_Toc127613352}[]{#_Toc127765092}[[[[7.1.9.[           ]{style="font:7.0pt \"Times New Roman\""}Cluster Report]{style="mso-bookmark:_Toc127613193"}]{style="mso-bookmark:_Toc127613352"}]{style="mso-bookmark:_Toc127765092"}]{#_Toc349137843} {#cluster-report style="text-align:justify"}
+### <span id="_Toc127613193"></span><span id="_Toc127613352"></span><span id="_Toc127765092"></span><span id="_Toc349137843"><span style="mso-bookmark:_Toc127765092"><span style="mso-bookmark:_Toc127613352"><span style="mso-bookmark:_Toc127613193">7.1.9.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Cluster Report</span></span></span></span>
 
  
 
@@ -2659,8 +2679,8 @@ value as peak voxel. If the distance between the peak voxels of any two
 clusters is too close (10 mm by default), they will be treated as one
 cluster. *Report* menu provides you with capabilities of creating and
 loading a cluster report. You can also click *Set Cluster Report
-Options* under *Report* menu to change the default setting. Don\'t
-change *Origin location* field unless you have a good reason.
+Options* under *Report* menu to change the default setting. Don't change
+*Origin location* field unless you have a good reason.
 
  
 
@@ -2685,10 +2705,11 @@ the bottom ([Figure
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image033.jpg){border="0"
-width="930" height="699" v:shapes="_x0000_i1057"}]{#figure33}
+<span id="figure33"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image033.jpg"
+data-border="0" v:shapes="_x0000_i1057" width="930" height="699" /></span>
 
-Figure [33]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">33</span>
 
  
 
@@ -2697,7 +2718,7 @@ menu of *Cluster Report* window.
 
  
 
--   *Save to .mat file* saves *cluster_info* structure into a MATLAB
+-   *Save to .mat file* saves *cluster\_info* structure into a MATLAB
     file, which can be loaded from *Load Cluster Report* under *Report*
     menu.
 -   *Save to .txt file* writes the content on *Cluster Report* window to
@@ -2715,7 +2736,7 @@ can either close the cluster report window or leave it on.
 
  
 
-### []{#_Toc127613194}[]{#_Toc127613353}[]{#_Toc127765093}[[[[7.1.10.[       ]{style="font:7.0pt \"Times New Roman\""}File menu]{style="mso-bookmark:_Toc127613194"}]{style="mso-bookmark:_Toc127613353"}]{style="mso-bookmark:_Toc127765093"}]{#_Toc349137844} {#file-menu style="text-align:justify"}
+### <span id="_Toc127613194"></span><span id="_Toc127613353"></span><span id="_Toc127765093"></span><span id="_Toc349137844"><span style="mso-bookmark:_Toc127765093"><span style="mso-bookmark:_Toc127613353"><span style="mso-bookmark:_Toc127613194">7.1.10.<span style="font:7.0pt &quot;Times New Roman&quot;">       </span>File menu</span></span></span></span>
 
  
 
@@ -2734,7 +2755,7 @@ file.
 
 *Save Current Display to IMG files* saves the result image that is
 currently displayed to image files, and it also saves the colormap of
-current figure to a MATLAB file that is ended with \"\_cmap.mat\".
+current figure to a MATLAB file that is ended with "\_cmap.mat".
 
  
 
@@ -2744,7 +2765,7 @@ image files.
 
  
 
-## [7.2.[         ]{style="font:7.0pt \"Times New Roman\""}Displaying Structural MRI result file]{#_Toc349137845} {#displaying-structural-mri-result-file style="text-align:justify"}
+## <span id="_Toc349137845">7.2.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Displaying Structural MRI result file</span>
 
  
 
@@ -2753,7 +2774,7 @@ to display a PET result file.
 
  
 
-## []{#_Toc127613195}[]{#_Toc127613354}[]{#_Toc127765094}[[[[7.3.[         ]{style="font:7.0pt \"Times New Roman\""}Displaying Blocked fMRI result file]{style="mso-bookmark:_Toc127613195"}]{style="mso-bookmark:_Toc127613354"}]{style="mso-bookmark:_Toc127765094"}]{#_Toc349137846} {#displaying-blocked-fmri-result-file style="text-align:justify"}
+## <span id="_Toc127613195"></span><span id="_Toc127613354"></span><span id="_Toc127765094"></span><span id="_Toc349137846"><span style="mso-bookmark:_Toc127765094"><span style="mso-bookmark:_Toc127613354"><span style="mso-bookmark:_Toc127613195">7.3.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Displaying Blocked fMRI result file</span></span></span></span>
 
  
 
@@ -2762,7 +2783,7 @@ display a PET result file.
 
  
 
-## []{#_Toc127613196}[]{#_Toc127613355}[]{#_Toc127765095}[[[[7.4.[         ]{style="font:7.0pt \"Times New Roman\""}Displaying E.R.fMRI result file]{style="mso-bookmark:_Toc127613196"}]{style="mso-bookmark:_Toc127613355"}]{style="mso-bookmark:_Toc127765095"}]{#_Toc349137847} {#displaying-e.r.fmri-result-file style="text-align:justify"}
+## <span id="_Toc127613196"></span><span id="_Toc127613355"></span><span id="_Toc127765095"></span><span id="_Toc349137847"><span style="mso-bookmark:_Toc127765095"><span style="mso-bookmark:_Toc127613355"><span style="mso-bookmark:_Toc127613196">7.4.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Displaying E.R.fMRI result file</span></span></span></span>
 
  
 
@@ -2772,7 +2793,7 @@ the differences:
 
  
 
-### []{#_Toc127613197}[]{#_Toc127613356}[]{#_Toc127765096}[[[[7.4.1.[           ]{style="font:7.0pt \"Times New Roman\""}Different slices layout in result window]{style="mso-bookmark:_Toc127613197"}]{style="mso-bookmark:_Toc127613356"}]{style="mso-bookmark:_Toc127765096"}]{#_Toc349137848} {#different-slices-layout-in-result-window style="text-align:justify"}
+### <span id="_Toc127613197"></span><span id="_Toc127613356"></span><span id="_Toc127765096"></span><span id="_Toc349137848"><span style="mso-bookmark:_Toc127765096"><span style="mso-bookmark:_Toc127613356"><span style="mso-bookmark:_Toc127613197">7.4.1.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Different slices layout in result window</span></span></span></span>
 
  
 
@@ -2781,10 +2802,11 @@ E.R.fMRI displays all lags of temporal window in the result window
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image034.jpg){border="0"
-width="878" height="660" v:shapes="_x0000_i1058"}]{#figure34}
+<span id="figure34"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image034.jpg"
+data-border="0" v:shapes="_x0000_i1058" width="878" height="660" /></span>
 
-Figure [34]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">34</span>
 
  
 
@@ -2813,9 +2835,9 @@ modify the threshold arbitrarily, unless you know what you are doing.
 
  
 
-### []{#_Toc127613198}[]{#_Toc127613357}[]{#_Toc127765097}[]{#_Toc349137849}[]{#_Response_Function_Plot}[[[[7.4.2.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137849"}]{style="mso-bookmark:
-_Toc127765097"}]{style="mso-bookmark:_Toc127613357"}]{style="mso-bookmark:
-_Toc127613198"}[[[[Response Function Plot vs. Voxel Intensity Response]{style="mso-bookmark:_Toc349137849"}]{style="mso-bookmark:_Toc127765097"}]{style="mso-bookmark:_Toc127613357"}]{style="mso-bookmark:_Toc127613198"} {#response-function-plot-vs.-voxel-intensity-response style="text-align:justify"}
+### <span id="_Toc127613198"></span><span id="_Toc127613357"></span><span id="_Toc127765097"></span><span id="_Toc349137849"></span><span id="_Response_Function_Plot"></span><span style="mso-bookmark:
+_Toc127613198"><span style="mso-bookmark:_Toc127613357"><span style="mso-bookmark:
+_Toc127765097"><span style="mso-bookmark:_Toc349137849">7.4.2.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613198"><span style="mso-bookmark:_Toc127613357"><span style="mso-bookmark:_Toc127765097"><span style="mso-bookmark:_Toc349137849">Response Function Plot vs. Voxel Intensity Response</span></span></span></span>
 
  
 
@@ -2837,18 +2859,19 @@ plot to represent the stable time points for the 1st & 2nd LVs. Click
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image035.jpg){border="0"
-width="832" height="587" v:shapes="_x0000_i1059"}]{#figure35}
+<span id="figure35"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image035.jpg"
+data-border="0" v:shapes="_x0000_i1059" width="832" height="587" /></span>
 
-Figure [35]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">35</span>
 
  
 
 There is an *Export Data* under *Data* menu of the response window. The
-row order of *st_data* variable in the exported data is determined by
-*st_evt_list* variable. However, we suggest people to use *Multiple
+row order of *st\_data* variable in the exported data is determined by
+*st\_evt\_list* variable. However, we suggest people to use *Multiple
 Voxels Extraction* under *Windows* menu. This way, you can get all
-voxels\' data at once. In addition, you do not have to worry about the
+voxels' data at once. In addition, you do not have to worry about the
 order of rows, which is always in the order of **subjects in conditions
 in groups**.
 
@@ -2861,9 +2884,9 @@ Normalization*; etc.
 
  
 
-### []{#_Toc127613199}[]{#_Toc127613358}[]{#_Toc127765098}[]{#_Toc349137850}[]{#_Temporal_Brain_Scores}[[[[7.4.3.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137850"}]{style="mso-bookmark:
-_Toc127765098"}]{style="mso-bookmark:_Toc127613358"}]{style="mso-bookmark:
-_Toc127613199"}[[[[Temporal Brain Scores Plot]{style="mso-bookmark:_Toc349137850"}]{style="mso-bookmark:_Toc127765098"}]{style="mso-bookmark:_Toc127613358"}]{style="mso-bookmark:_Toc127613199"} {#temporal-brain-scores-plot style="text-align:justify"}
+### <span id="_Toc127613199"></span><span id="_Toc127613358"></span><span id="_Toc127765098"></span><span id="_Toc349137850"></span><span id="_Temporal_Brain_Scores"></span><span style="mso-bookmark:
+_Toc127613199"><span style="mso-bookmark:_Toc127613358"><span style="mso-bookmark:
+_Toc127765098"><span style="mso-bookmark:_Toc349137850">7.4.3.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613199"><span style="mso-bookmark:_Toc127613358"><span style="mso-bookmark:_Toc127765098"><span style="mso-bookmark:_Toc349137850">Temporal Brain Scores Plot</span></span></span></span>
 
  
 
@@ -2878,7 +2901,7 @@ you would like to watch.
 
  
 
-### []{#_Toc127613200}[]{#_Toc127613359}[]{#_Toc127765099}[]{#_Toc349137851}[]{#_Temporal_Brain_Correlation}[[[[7.4.4.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137851"}]{style="mso-bookmark:_Toc127765099"}]{style="mso-bookmark:_Toc127613359"}]{style="mso-bookmark:_Toc127613200"}[[[[Temporal Brain Correlation Plot]{style="mso-bookmark:_Toc349137851"}]{style="mso-bookmark:_Toc127765099"}]{style="mso-bookmark:_Toc127613359"}]{style="mso-bookmark:_Toc127613200"} {#temporal-brain-correlation-plot style="text-align:justify"}
+### <span id="_Toc127613200"></span><span id="_Toc127613359"></span><span id="_Toc127765099"></span><span id="_Toc349137851"></span><span id="_Temporal_Brain_Correlation"></span><span style="mso-bookmark:_Toc127613200"><span style="mso-bookmark:_Toc127613359"><span style="mso-bookmark:_Toc127765099"><span style="mso-bookmark:_Toc349137851">7.4.4.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613200"><span style="mso-bookmark:_Toc127613359"><span style="mso-bookmark:_Toc127765099"><span style="mso-bookmark:_Toc349137851">Temporal Brain Correlation Plot</span></span></span></span>
 
  
 
@@ -2894,7 +2917,7 @@ windows open in front of the result window.
 
  
 
-### []{#_Toc127613201}[]{#_Toc127613360}[]{#_Toc127765100}[[[[7.4.5.[           ]{style="font:7.0pt \"Times New Roman\""}Different Datamat Correlations Response window]{style="mso-bookmark:_Toc127613201"}]{style="mso-bookmark:_Toc127613360"}]{style="mso-bookmark:_Toc127765100"}]{#_Toc349137852} {#different-datamat-correlations-response-window style="text-align:justify"}
+### <span id="_Toc127613201"></span><span id="_Toc127613360"></span><span id="_Toc127765100"></span><span id="_Toc349137852"><span style="mso-bookmark:_Toc127765100"><span style="mso-bookmark:_Toc127613360"><span style="mso-bookmark:_Toc127613201">7.4.5.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>Different Datamat Correlations Response window</span></span></span></span>
 
  
 
@@ -2909,7 +2932,7 @@ the entire temporal window at XYZ will be plotted.
 
  
 
-## []{#_Toc127613202}[]{#_Toc127613361}[]{#_Toc127765101}[[[[7.5.[         ]{style="font:7.0pt \"Times New Roman\""}Displaying ERP result file]{style="mso-bookmark:_Toc127613202"}]{style="mso-bookmark:_Toc127613361"}]{style="mso-bookmark:_Toc127765101"}]{#_Toc349137853} {#displaying-erp-result-file style="text-align:justify"}
+## <span id="_Toc127613202"></span><span id="_Toc127613361"></span><span id="_Toc127765101"></span><span id="_Toc349137853"><span style="mso-bookmark:_Toc127765101"><span style="mso-bookmark:_Toc127613361"><span style="mso-bookmark:_Toc127613202">7.5.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Displaying ERP result file</span></span></span></span>
 
  
 
@@ -2929,14 +2952,15 @@ name and wave name will be popped up.
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image036.jpg){border="0"
-width="974" height="694" v:shapes="_x0000_i1060"}]{#figure36}
+<span id="figure36"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image036.jpg"
+data-border="0" v:shapes="_x0000_i1060" width="974" height="694" /></span>
 
-Figure [36]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">36</span>
 
  
 
-### []{#_Toc127613203}[]{#_Toc127613362}[]{#_Toc127765102}[[[[7.5.1.[           ]{style="font:7.0pt \"Times New Roman\""}TOOL menu]{style="mso-bookmark:_Toc127613203"}]{style="mso-bookmark:_Toc127613362"}]{style="mso-bookmark:_Toc127765102"}]{#_Toc349137854} {#tool-menu style="text-align:justify"}
+### <span id="_Toc127613203"></span><span id="_Toc127613362"></span><span id="_Toc127765102"></span><span id="_Toc349137854"><span style="mso-bookmark:_Toc127765102"><span style="mso-bookmark:_Toc127613362"><span style="mso-bookmark:_Toc127613203">7.5.1.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>TOOL menu</span></span></span></span>
 
  
 
@@ -2968,7 +2992,7 @@ window. You can select one or more LVs to be displayed at the same time.
 
  
 
-### []{#_Toc127613204}[]{#_Toc127613363}[]{#_Toc127765103}[[[[7.5.2.[           ]{style="font:7.0pt \"Times New Roman\""}LEGEND menu]{style="mso-bookmark:_Toc127613204"}]{style="mso-bookmark:_Toc127613363"}]{style="mso-bookmark:_Toc127765103"}]{#_Toc349137855} {#legend-menu style="text-align:justify"}
+### <span id="_Toc127613204"></span><span id="_Toc127613363"></span><span id="_Toc127765103"></span><span id="_Toc349137855"><span style="mso-bookmark:_Toc127765103"><span style="mso-bookmark:_Toc127613363"><span style="mso-bookmark:_Toc127613204">7.5.2.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>LEGEND menu</span></span></span></span>
 
  
 
@@ -2981,7 +3005,7 @@ the subsequent clicks of *Legend On* will be quick.
 
  
 
-### []{#_Toc127613205}[]{#_Toc127613364}[]{#_Toc127765104}[[[[7.5.3.[           ]{style="font:7.0pt \"Times New Roman\""}ZOOM menu]{style="mso-bookmark:_Toc127613205"}]{style="mso-bookmark:_Toc127613364"}]{style="mso-bookmark:_Toc127765104"}]{#_Toc349137856} {#zoom-menu style="text-align:justify"}
+### <span id="_Toc127613205"></span><span id="_Toc127613364"></span><span id="_Toc127765104"></span><span id="_Toc349137856"><span style="mso-bookmark:_Toc127765104"><span style="mso-bookmark:_Toc127613364"><span style="mso-bookmark:_Toc127613205">7.5.3.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>ZOOM menu</span></span></span></span>
 
  
 
@@ -2991,7 +3015,7 @@ it using *Plot Detail* under the *View* menu.
 
  
 
-### []{#_Toc127613206}[]{#_Toc127613365}[]{#_Toc127765105}[]{#_Toc349137857}[]{#_EDIT_menu}[[[[7.5.4.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137857"}]{style="mso-bookmark:_Toc127765105"}]{style="mso-bookmark:_Toc127613365"}]{style="mso-bookmark:_Toc127613206"}[[[[EDIT menu]{style="mso-bookmark:_Toc349137857"}]{style="mso-bookmark:_Toc127765105"}]{style="mso-bookmark:_Toc127613365"}]{style="mso-bookmark:_Toc127613206"} {#edit-menu style="text-align:justify"}
+### <span id="_Toc127613206"></span><span id="_Toc127613365"></span><span id="_Toc127765105"></span><span id="_Toc349137857"></span><span id="_EDIT_menu"></span><span style="mso-bookmark:_Toc127613206"><span style="mso-bookmark:_Toc127613365"><span style="mso-bookmark:_Toc127765105"><span style="mso-bookmark:_Toc349137857">7.5.4.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613206"><span style="mso-bookmark:_Toc127613365"><span style="mso-bookmark:_Toc127765105"><span style="mso-bookmark:_Toc349137857">EDIT menu</span></span></span></span>
 
  
 
@@ -3018,7 +3042,7 @@ from the sessiondata file.
 
  
 
-### []{#_Toc127613207}[]{#_Toc127613366}[]{#_Toc127765106}[[[[7.5.5.[           ]{style="font:7.0pt \"Times New Roman\""}VIEW menu]{style="mso-bookmark:_Toc127613207"}]{style="mso-bookmark:_Toc127613366"}]{style="mso-bookmark:_Toc127765106"}]{#_Toc349137858} {#view-menu style="text-align:justify"}
+### <span id="_Toc127613207"></span><span id="_Toc127613366"></span><span id="_Toc127765106"></span><span id="_Toc349137858"><span style="mso-bookmark:_Toc127765106"><span style="mso-bookmark:_Toc127613366"><span style="mso-bookmark:_Toc127613207">7.5.5.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span>VIEW menu</span></span></span></span>
 
  
 
@@ -3077,9 +3101,9 @@ Difference*.
 *Display Condition Average* allows you to display the average of the
 existing average waves. You can select several conditions from the left
 panel, give a name for the newly averaged condition, and click
-[-\>\>]{style="font-family:\"Courier New\""} button to make the averaged
-condition. The default averaged condition name will be the one with plus
-signs inserted among selected conditions.
+<span style="font-family:&quot;Courier New&quot;">-&gt;&gt;</span>
+button to make the averaged condition. The default averaged condition
+name will be the one with plus signs inserted among selected conditions.
 
  
 
@@ -3129,10 +3153,11 @@ contains wave name, channel name, X & Y locations will be popped up.
 
  
 
-[![](http://pls.rotman-baycrest.on.ca/UserGuide_files/image037.jpg){border="0"
-width="930" height="661" v:shapes="_x0000_i1061"}]{#figure37}
+<span id="figure37"><img src="http://pls.rotman-baycrest.on.ca/UserGuide_files/image037.jpg"
+data-border="0" v:shapes="_x0000_i1061" width="930" height="661" /></span>
 
-Figure [37]{style="mso-field-code:\"SEQ Figure \\\\* ARABIC\""}
+Figure
+<span style="mso-field-code:&quot;SEQ Figure \\* ARABIC&quot;">37</span>
 
  
 
@@ -3177,7 +3202,7 @@ Plot*.
 
  
 
-# []{#_Toc127613208}[]{#_Toc127613367}[]{#_Toc127765107}[]{#_Toc349137859}[]{#_Seed_Voxel_PLS}[[[[8.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137859"}]{style="mso-bookmark:_Toc127765107"}]{style="mso-bookmark:_Toc127613367"}]{style="mso-bookmark:_Toc127613208"}[[[[Seed PLS Analysis]{style="mso-bookmark:_Toc349137859"}]{style="mso-bookmark:_Toc127765107"}]{style="mso-bookmark:_Toc127613367"}]{style="mso-bookmark:_Toc127613208"} {#seed-pls-analysis style="text-align:justify"}
+# <span id="_Toc127613208"></span><span id="_Toc127613367"></span><span id="_Toc127765107"></span><span id="_Toc349137859"></span><span id="_Seed_Voxel_PLS"></span><span style="mso-bookmark:_Toc127613208"><span style="mso-bookmark:_Toc127613367"><span style="mso-bookmark:_Toc127765107"><span style="mso-bookmark:_Toc349137859">8.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613208"><span style="mso-bookmark:_Toc127613367"><span style="mso-bookmark:_Toc127765107"><span style="mso-bookmark:_Toc349137859">Seed PLS Analysis</span></span></span></span>
 
  
 
@@ -3187,9 +3212,9 @@ Seed PLS analysis.
 
  
 
-## []{#_Toc127613209}[]{#_Toc127613368}[]{#_Toc127765108}[[[[8.1.[         ]{style="font:7.0pt \"Times New Roman\""}Step-by-Step Procedures]{style="mso-bookmark:
-_Toc127613209"}]{style="mso-bookmark:_Toc127613368"}]{style="mso-bookmark:
-_Toc127765108"}]{#_Toc349137860}
+## <span id="_Toc127613209"></span><span id="_Toc127613368"></span><span id="_Toc127765108"></span><span id="_Toc349137860"><span style="mso-bookmark:
+_Toc127765108"><span style="mso-bookmark:_Toc127613368"><span style="mso-bookmark:
+_Toc127613209">8.1.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Step-by-Step Procedures</span></span></span></span>
 
  
 
@@ -3198,42 +3223,42 @@ _Toc127765108"}]{#_Toc349137860}
 2.  Write down their XYZmm locations (must be voxel location with unit
     in millimeter, not absolute voxel location). In order to avoid out
     of memory problem, please choose only a few positions. For E.R.fMRI,
-    don\'t worry about lags, since all lags in temporal window will be
+    don't worry about lags, since all lags in temporal window will be
     extracted.
 3.  Click *Multiple Voxel Extraction* under *Windows* menu to extract
     multiple voxels for above locations, and it will generate two kinds
     of files below. However, we only use *Format A* file here, which
     includes all subjects in all groups:
-    a.  Format A:[        
-        ]{style="mso-tab-count:1"}PREFIX_MODULEvoxeldata.txt (only 1
-        file)
+    1.  Format A:<span style="mso-tab-count:1">        
+        </span>PREFIX\_MODULEvoxeldata.txt (only 1 file)
 
-[                        ]{style="mso-tab-count:2"}(This one includes
-all subjects in all groups)
+<span style="mso-tab-count:2">                        </span>(This one
+includes all subjects in all groups)
 
-b.  Format B:[         ]{style="mso-tab-count:
-          1"}PREFIX_MODULE_grp\_\[subj\]\_voxeldata.txt
+1.  Format B:<span style="mso-tab-count:
+          1">        
+    </span>PREFIX\_MODULE\_grp\_\[subj\]\_voxeldata.txt
 
-[            ]{style="mso-tab-count:1"}(Each of these files will
-correspond to each sessiondata file)
+<span style="mso-tab-count:1">            </span>(Each of these files
+will correspond to each sessiondata file)
 
-4.  Check the extracted values. If it is all the same for certain
+1.  Check the extracted values. If it is all the same for certain
     column, please remove the entire column. For example, for E.R.fMRI,
     the baseline lag (lag0) usually contains all 0, and it should be
     removed.
-5.  Start *Run PLS Analysis* window. Add the same datamats and select
+2.  Start *Run PLS Analysis* window. Add the same datamats and select
     the same conditions as you did to create the above result file.
-6.  Choose *Regular Behav PLS* option. Click *Load behavior data*
+3.  Choose *Regular Behav PLS* option. Click *Load behavior data*
     button, and load the behavior data in format A (including all
     subjects in all groups). If there is any column (specified by
     *Behavior Name*) containing the same *Behavior Data* value across
     all rows in the edit window, that column should be removed.
-7.  Enter the number of Permutation / Bootstrap (optional), and click
+4.  Enter the number of Permutation / Bootstrap (optional), and click
     *Run* to run Seed PLS Analysis.
 
  
 
-# []{#_Toc127613210}[]{#_Toc127613369}[]{#_Toc127765109}[]{#_Toc349137861}[]{#_Batch_Process}[[[[9.[           ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137861"}]{style="mso-bookmark:_Toc127765109"}]{style="mso-bookmark:_Toc127613369"}]{style="mso-bookmark:_Toc127613210"}[[[[Batch Process]{style="mso-bookmark:_Toc349137861"}]{style="mso-bookmark:_Toc127765109"}]{style="mso-bookmark:_Toc127613369"}]{style="mso-bookmark:_Toc127613210"} {#batch-process style="text-align:justify"}
+# <span id="_Toc127613210"></span><span id="_Toc127613369"></span><span id="_Toc127765109"></span><span id="_Toc349137861"></span><span id="_Batch_Process"></span><span style="mso-bookmark:_Toc127613210"><span style="mso-bookmark:_Toc127613369"><span style="mso-bookmark:_Toc127765109"><span style="mso-bookmark:_Toc349137861">9.<span style="font:7.0pt &quot;Times New Roman&quot;">           </span></span></span></span></span><span style="mso-bookmark:_Toc127613210"><span style="mso-bookmark:_Toc127613369"><span style="mso-bookmark:_Toc127765109"><span style="mso-bookmark:_Toc349137861">Batch Process</span></span></span></span>
 
  
 
@@ -3253,9 +3278,9 @@ when you want to run batch overnight.
 
  
 
-## []{#_Toc127613211}[]{#_Toc127613370}[]{#_Toc127765110}[[[[9.1.[         ]{style="font:7.0pt \"Times New Roman\""}How to write a batch file]{style="mso-bookmark:
-_Toc127613211"}]{style="mso-bookmark:_Toc127613370"}]{style="mso-bookmark:
-_Toc127765110"}]{#_Toc349137862}
+## <span id="_Toc127613211"></span><span id="_Toc127613370"></span><span id="_Toc127765110"></span><span id="_Toc349137862"><span style="mso-bookmark:
+_Toc127765110"><span style="mso-bookmark:_Toc127613370"><span style="mso-bookmark:
+_Toc127613211">9.1.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>How to write a batch file</span></span></span></span>
 
  
 
@@ -3269,84 +3294,83 @@ Coming with PLS Applications, you will find several demo batch files:
 
  
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_fmri_data1.txt[     
-]{style="mso-tab-count:2"}% batch file to create E.R.fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_fmri\_data1.txt<span style="mso-tab-count:2">     
+</span>% batch file to create E.R.fMRI sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_fmri_data2.txt[     
-]{style="mso-tab-count:2"}% batch file to create E.R.fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_fmri\_data2.txt<span style="mso-tab-count:2">     
+</span>% batch file to create E.R.fMRI sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_fmri_data3.txt[     
-]{style="mso-tab-count:2"}% batch file to create E.R.fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_fmri\_data3.txt<span style="mso-tab-count:2">     
+</span>% batch file to create E.R.fMRI sessiondata</span>
 
-[batch_demo_fmri_analysis.txt[      ]{style="mso-tab-count:2"}% batch
-file to run E.R.fMRI PLS analysis]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_demo\_fmri\_analysis.txt<span style="mso-tab-count:2">     
+</span>% batch file to run E.R.fMRI PLS analysis</span>
 
-[ ]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"> </span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_bfm_data1.txt[      
-]{style="mso-tab-count:2"}% batch file to create Blocked fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_bfm\_data1.txt<span style="mso-tab-count:2">      
+</span>% batch file to create Blocked fMRI sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_bfm_data2.txt[      
-]{style="mso-tab-count:2"}% batch file to create Blocked fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_bfm\_data2.txt<span style="mso-tab-count:2">      
+</span>% batch file to create Blocked fMRI sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_bfm_data3.txt[      
-]{style="mso-tab-count:2"}% batch file to create Blocked fMRI
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_bfm\_data3.txt<span style="mso-tab-count:2">      
+</span>% batch file to create Blocked fMRI sessiondata</span>
 
-[batch_demo_bfm_analysis.txt[       ]{style="mso-tab-count:2"}% batch
-file to run Blocked fMRI PLS
-analysis]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_demo\_bfm\_analysis.txt<span style="mso-tab-count:2">      
+</span>% batch file to run Blocked fMRI PLS analysis</span>
 
-[ ]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"> </span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_erp_data1.txt[      
-]{style="mso-tab-count:2"}% batch file to create ERP
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_erp\_data1.txt<span style="mso-tab-count:2">      
+</span>% batch file to create ERP sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_erp_data2.txt[      
-]{style="mso-tab-count:2"}% batch file to create ERP
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_erp\_data2.txt<span style="mso-tab-count:2">      
+</span>% batch file to create ERP sessiondata</span>
 
-[batch_demo_erp_analysis.txt[       ]{style="mso-tab-count:2"}% batch
-file to run ERP PLS analysis]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_demo\_erp\_analysis.txt<span style="mso-tab-count:2">      
+</span>% batch file to run ERP PLS analysis</span>
 
-[ ]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"> </span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_pet_data1.txt[      
-]{style="mso-tab-count:2"}% batch file to create PET
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_pet\_data1.txt<span style="mso-tab-count:2">      
+</span>% batch file to create PET sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_pet_data2.txt[      
-]{style="mso-tab-count:2"}% batch file to create PET
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_pet\_data2.txt<span style="mso-tab-count:2">      
+</span>% batch file to create PET sessiondata</span>
 
-[batch_demo_pet_analysis.txt[       ]{style="mso-tab-count:2"}% batch
-file to run PET PLS analysis]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_demo\_pet\_analysis.txt<span style="mso-tab-count:2">      
+</span>% batch file to run PET PLS analysis</span>
 
-[ ]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"> </span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_struct_data1.txt[   
-]{style="mso-tab-count:1"}% batch file to create Structural
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_struct\_data1.txt<span style="mso-tab-count:1">   
+</span>% batch file to create Structural sessiondata</span>
 
-[[   ]{style="mso-spacerun: yes"}batch_demo_struct_data2.txt[   
-]{style="mso-tab-count:1"}% batch file to create Structural
-sessiondata]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;"><span style="mso-spacerun: yes">  
+</span>batch\_demo\_struct\_data2.txt<span style="mso-tab-count:1">   
+</span>% batch file to create Structural sessiondata</span>
 
-[batch_demo_struct_analysis.txt[    ]{style="mso-tab-count:1"}% batch
-file to run Structural PLS
-analysis]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_demo\_struct\_analysis.txt<span style="mso-tab-count:1">   
+</span>% batch file to run Structural PLS analysis</span>
 
  
 
 Once you follow the instructions discussed in the following sections and
-create your own batch file, you can run them using[ batch_plsgui
-]{style="font-family:\"Courier New\""}command.
+create your own batch file, you can run them
+using<span style="font-family:&quot;Courier New&quot;"> batch\_plsgui
+</span>command.
 
  
 
@@ -3356,8 +3380,8 @@ create your own batch file, you can run them using[ batch_plsgui
 
  
 
-[batch_plsgui batch_demo_erp_data1.txt
-batch_demo_erp_analysis.txt]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_plsgui
+batch\_demo\_erp\_data1.txt batch\_demo\_erp\_analysis.txt</span>
 
  
 
@@ -3368,17 +3392,17 @@ batch_demo_erp_analysis.txt]{style="font-family:\"Courier New\""}
 
  
 
-[batch_plsgui
-batch_demo_fmri_data1.txt]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_plsgui
+batch\_demo\_fmri\_data1.txt</span>
 
-[batch_plsgui
-batch_demo_fmri_data2.txt]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_plsgui
+batch\_demo\_fmri\_data2.txt</span>
 
-[batch_plsgui
-batch_demo_fmri_data3.txt]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_plsgui
+batch\_demo\_fmri\_data3.txt</span>
 
-[batch_plsgui
-batch_demo_fmri_analysis.txt]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">batch\_plsgui
+batch\_demo\_fmri\_analysis.txt</span>
 
  
 
@@ -3387,17 +3411,19 @@ with PLS Applications, and then modify it based on your scenario:
 
  
 
-1.  Go to [plsgui]{style="font-family:\"Courier New\""} folder in PLS
-    Applications. If you don\'t know where it is, you can type [which
-    plsgui]{style="font-family:\"Courier New\""} in MATLAB command
-    window to locate the path.
-2.  Search batch_demo_MODULE\* for MODULE related batch files. e.g.
-    [batch_demo_erp\*]{style="font-family:\"Courier New\""} is for ERP
-    related batch files.
-    [batch_demo_erp_data1.txt]{style="font-family:\"Courier New\""} is
-    for creating ERP sessiondata file for group1;
-    [batch_demo_erp_analysis.txt]{style="font-family:
-         \"Courier New\""} is for running ERP analysis.
+1.  Go to
+    <span style="font-family:&quot;Courier New&quot;">plsgui</span>
+    folder in PLS Applications. If you don't know where it is, you can
+    type <span style="font-family:&quot;Courier New&quot;">which
+    plsgui</span> in MATLAB command window to locate the path.
+2.  Search batch\_demo\_MODULE\* for MODULE related batch files. e.g.
+    <span style="font-family:&quot;Courier New&quot;">batch\_demo\_erp\*</span>
+    is for ERP related batch files.
+    <span style="font-family:&quot;Courier New&quot;">batch\_demo\_erp\_data1.txt</span>
+    is for creating ERP sessiondata file for group1;
+    <span style="font-family:
+         &quot;Courier New&quot;">batch\_demo\_erp\_analysis.txt</span>
+    is for running ERP analysis.
 3.  Copy all related batch files to your working folder that you prepare
     to keep the result. You may remember that result file must be kept
     in the same folder as sessiondata files and batch files that are
@@ -3406,18 +3432,21 @@ with PLS Applications, and then modify it based on your scenario:
     changes. Sections below and comments in those batch files explain
     how to edit them.
 5.  Each batch file is composed of several lines. Empty line or any line
-    starting with \"[%]{style="font-family:\"Courier New\""}\" will not
-    be parsed. Each line starts with a keyword string (e.g.
-    [prefix]{style="font-family:\"Courier New\""},
-    [num_boot]{style="font-family:\"Courier New\""} etc.). These
-    keywords should never be changed. Following the keyword is its
-    corresponding value. You can use either tab or space to separate
-    \"keyword / value\" and \"value1 / value2\". At the end of value,
-    you also have the option to append a comment starting with
-    \"[%]{style="font-family:\"Courier New\""}\" character.
+    starting with
+    "<span style="font-family:&quot;Courier New&quot;">%</span>" will
+    not be parsed. Each line starts with a keyword string (e.g.
+    <span style="font-family:&quot;Courier New&quot;">prefix</span>,
+    <span style="font-family:&quot;Courier New&quot;">num\_boot</span>
+    etc.). These keywords should never be changed. Following the keyword
+    is its corresponding value. You can use either tab or space to
+    separate "keyword / value" and "value1 / value2". At the end of
+    value, you also have the option to append a comment starting with
+    "<span style="font-family:&quot;Courier New&quot;">%</span>"
+    character.
 6.  Once you have modified (or created) batch files, you can put all
     batch calls into an M file, so they can be executed one after the
-    other (see [batch_demo\_\*.m]{style="font-family:\"Courier New\""}).
+    other (see
+    <span style="font-family:&quot;Courier New&quot;">batch\_demo\_\*.m</span>).
 
  
 
@@ -3428,194 +3457,238 @@ file.
 
  
 
-## []{#_Toc127613212}[]{#_Toc127613371}[]{#_Toc127765111}[]{#_Toc349137863}[]{#_Batch_file_to_1}[[[[9.2.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137863"}]{style="mso-bookmark:_Toc127765111"}]{style="mso-bookmark:_Toc127613371"}]{style="mso-bookmark:_Toc127613212"}[[[[Batch file to create E.R.fMRI sessiondata]{style="mso-bookmark:_Toc349137863"}]{style="mso-bookmark:_Toc127765111"}]{style="mso-bookmark:_Toc127613371"}]{style="mso-bookmark:_Toc127613212"}
+## <span id="_Toc127613212"></span><span id="_Toc127613371"></span><span id="_Toc127765111"></span><span id="_Toc349137863"></span><span id="_Batch_file_to_1"></span><span style="mso-bookmark:_Toc127613212"><span style="mso-bookmark:_Toc127613371"><span style="mso-bookmark:_Toc127765111"><span style="mso-bookmark:_Toc349137863">9.2.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613212"><span style="mso-bookmark:_Toc127613371"><span style="mso-bookmark:_Toc127765111"><span style="mso-bookmark:_Toc349137863">Batch file to create E.R.fMRI sessiondata</span></span></span></span>
 
  
 
 Instead of filling the fields in the *Session Information* window
 manually, we can put them as the values of keywords in a batch file (see
-*batch_demo_fmri_data1.txt*):
+*batch\_demo\_fmri\_data1.txt*):
 
  
 
-1.  Value of [prefix]{style="font-family:\"Courier New\""} keyword is a
-    string (e.g. [demo]{style="font-family:\"Courier New\""}) that will
-    compose sessiondata file name (e.g. demo_fMRIsessiondata.mat).
-2.  Value of [brain_region]{style="font-family:\"Courier New\""} keyword
-    can be either a threshold number or a file name with path info that
-    indicates the brain region binary file.
-3.  Value of [win_size]{style="font-family:\"Courier New\""} keyword
-    indicates the number of scans in one hemodynamic period.
-4.  Value of [across_run]{style="font-family:\"Courier New\""} keyword
-    can be either [1]{style="font-family:\"Courier New\""} or
-    [0]{style="font-family:
-         \"Courier New\""}. Use [1]{style="font-family:\"Courier New\""}
-    for merging data across all run for each condition, and use
-    [0]{style="font-family:\"Courier New\""} for merging data within
-    each run and then stacked together run by run.
-5.  Value of [single_subj]{style="font-family:\"Courier New\""} keyword
-    refers to a feature that does not average all onsets in a condition.
-    To use this feature, set it to
-    [1]{style="font-family:\"Courier New\""}, and scans that are led by
-    each onset will be treated as an individual block in the datamat.
-    Otherwise, scans for all the onsets will be averaged together as one
-    block.
-6.  Value of [single_ref_scan]{style="font-family:\"Courier New\""}
+1.  Value of
+    <span style="font-family:&quot;Courier New&quot;">prefix</span>
+    keyword is a string (e.g.
+    <span style="font-family:&quot;Courier New&quot;">demo</span>) that
+    will compose sessiondata file name (e.g. demo\_fMRIsessiondata.mat).
+2.  Value of
+    <span style="font-family:&quot;Courier New&quot;">brain\_region</span>
+    keyword can be either a threshold number or a file name with path
+    info that indicates the brain region binary file.
+3.  Value of
+    <span style="font-family:&quot;Courier New&quot;">win\_size</span>
+    keyword indicates the number of scans in one hemodynamic period.
+4.  Value of
+    <span style="font-family:&quot;Courier New&quot;">across\_run</span>
+    keyword can be either
+    <span style="font-family:&quot;Courier New&quot;">1</span> or
+    <span style="font-family:
+         &quot;Courier New&quot;">0</span>. Use
+    <span style="font-family:&quot;Courier New&quot;">1</span> for
+    merging data across all run for each condition, and use
+    <span style="font-family:&quot;Courier New&quot;">0</span> for
+    merging data within each run and then stacked together run by run.
+5.  Value of
+    <span style="font-family:&quot;Courier New&quot;">single\_subj</span>
+    keyword refers to a feature that does not average all onsets in a
+    condition. To use this feature, set it to
+    <span style="font-family:&quot;Courier New&quot;">1</span>, and
+    scans that are led by each onset will be treated as an individual
+    block in the datamat. Otherwise, scans for all the onsets will be
+    averaged together as one block.
+6.  Value of
+    <span style="font-family:&quot;Courier New&quot;">single\_ref\_scan</span>
     keyword refers to a feature that will replace the
-    [ref_scan_onset]{style="font-family:\"Courier New\""} keyword and
-    [num_ref_scan]{style="font-family:\"Courier New\""} keyword below.
-    To use this feature, set it to [1]{style="font-family:
-         \"Courier New\""}, and all scans in this datamat will use this
-    reference scan.
-7.  Value of [single_ref_onset]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">ref\_scan\_onset</span>
+    keyword and
+    <span style="font-family:&quot;Courier New&quot;">num\_ref\_scan</span>
+    keyword below. To use this feature, set it to
+    <span style="font-family:
+         &quot;Courier New&quot;">1</span>, and all scans in this
+    datamat will use this reference scan.
+7.  Value of
+    <span style="font-family:&quot;Courier New&quot;">single\_ref\_onset</span>
     keyword is the onset for
-    [single_ref_scan]{style="font-family:\"Courier New\""} keyword
-    above, and starting from 0.
-8.  Value of [single_ref_number]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">single\_ref\_scan</span>
+    keyword above, and starting from 0.
+8.  Value of
+    <span style="font-family:&quot;Courier New&quot;">single\_ref\_number</span>
     keyword is the number of onset for
-    [single_ref_scan]{style="font-family:\"Courier New\""} keyword
-    above, and starting from 1.
-9.  Value of the first [cond_name]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">single\_ref\_scan</span>
+    keyword above, and starting from 1.
+9.  Value of the first
+    <span style="font-family:&quot;Courier New&quot;">cond\_name</span>
     keyword is name of condition1, and the name of condition2 is listed
     after condition1 in sequence for value of the second
-    [cond_name]{style="font-family:\"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">cond\_name</span>
+    keyword.
 10. Value of the first
-    [ref_scan_onset]{style="font-family:\"Courier New\""} keyword is the
-    reference scan onset for condition1, and the one for condition2 is
-    listed afterwards in sequence for value of the second
-    [ref_scan_onset]{style="font-family:
-         \"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">ref\_scan\_onset</span>
+    keyword is the reference scan onset for condition1, and the one for
+    condition2 is listed afterwards in sequence for value of the second
+    <span style="font-family:
+         &quot;Courier New&quot;">ref\_scan\_onset</span> keyword.
 11. Value of the first
-    [num_ref_scan]{style="font-family:\"Courier New\""} keyword is the
-    number of reference scans for condition1, and the one for condition2
-    is listed afterwards in sequence for value of the second
-    [num_ref_scan]{style="font-family:\"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">num\_ref\_scan</span>
+    keyword is the number of reference scans for condition1, and the one
+    for condition2 is listed afterwards in sequence for value of the
+    second
+    <span style="font-family:&quot;Courier New&quot;">num\_ref\_scan</span>
+    keyword.
 12. You can re-organize them to let
-    [cond_name]{style="font-family:\"Courier New\""},
-    [ref_scan_onset]{style="font-family:\"Courier New\""}, and
-    [num_ref_scan]{style="font-family:\"Courier New\""} be grouped
-    together (see *batch_fmri_data1.txt*). However, sequence should not
-    be changed (i.e. name for condition2 can not be listed before name
-    for condition1). The same rule is also applied to
-    [ref_scan_onset]{style="font-family:\"Courier New\""} &
-    [num_ref_scan]{style="font-family:\"Courier New\""} in condition
-    section and [data_files]{style="font-family:\"Courier New\""} &
-    [event_onsets]{style="font-family:\"Courier New\""} in run section.
-13. Value of the first [data_files]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">cond\_name</span>,
+    <span style="font-family:&quot;Courier New&quot;">ref\_scan\_onset</span>,
+    and
+    <span style="font-family:&quot;Courier New&quot;">num\_ref\_scan</span>
+    be grouped together (see *batch\_fmri\_data1.txt*). However,
+    sequence should not be changed (i.e. name for condition2 can not be
+    listed before name for condition1). The same rule is also applied to
+    <span style="font-family:&quot;Courier New&quot;">ref\_scan\_onset</span>
+    &
+    <span style="font-family:&quot;Courier New&quot;">num\_ref\_scan</span>
+    in condition section and
+    <span style="font-family:&quot;Courier New&quot;">data\_files</span>
+    &
+    <span style="font-family:&quot;Courier New&quot;">event\_onsets</span>
+    in run section.
+13. Value of the first
+    <span style="font-family:&quot;Courier New&quot;">data\_files</span>
     keyword stands for all selected file names of scan images in run1
     with path information. All selected image file names in the run
     folder should be sorted in alphabetic ascend order that represent
     scans of this run in time series sequence. Wildcard must be used for
     all selected file names. Run2 is listed after run1 in sequence for
     value of the second
-    [data_files]{style="font-family:\"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">data\_files</span>
+    keyword.
 14. Values of the first
-    [event_onsets]{style="font-family:\"Courier New\""} keyword stand
-    for the onset scans (start from 0) of condition1 in run1. Then,
-    condition2 in run1 for values of the second
-    [event_onsets]{style="font-family:\"Courier New\""} keyword \...
-    etc. So the sequence should always be condition in run.
+    <span style="font-family:&quot;Courier New&quot;">event\_onsets</span>
+    keyword stand for the onset scans (start from 0) of condition1 in
+    run1. Then, condition2 in run1 for values of the second
+    <span style="font-family:&quot;Courier New&quot;">event\_onsets</span>
+    keyword ... etc. So the sequence should always be condition in run.
 
  
 
-## []{#_Toc127613213}[]{#_Toc127613372}[]{#_Toc127765112}[]{#_Toc349137864}[]{#_Batch_file_to}[[[[9.3.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137864"}]{style="mso-bookmark:_Toc127765112"}]{style="mso-bookmark:_Toc127613372"}]{style="mso-bookmark:_Toc127613213"}[[[[Batch file to run E.R.fMRI analysis]{style="mso-bookmark:_Toc349137864"}]{style="mso-bookmark:_Toc127765112"}]{style="mso-bookmark:_Toc127613372"}]{style="mso-bookmark:_Toc127613213"}
+## <span id="_Toc127613213"></span><span id="_Toc127613372"></span><span id="_Toc127765112"></span><span id="_Toc349137864"></span><span id="_Batch_file_to"></span><span style="mso-bookmark:_Toc127613213"><span style="mso-bookmark:_Toc127613372"><span style="mso-bookmark:_Toc127765112"><span style="mso-bookmark:_Toc349137864">9.3.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613213"><span style="mso-bookmark:_Toc127613372"><span style="mso-bookmark:_Toc127765112"><span style="mso-bookmark:_Toc349137864">Batch file to run E.R.fMRI analysis</span></span></span></span>
 
  
 
 As I mentioned above, the easiest way to get batch file for running PLS
 analysis is to click *Save to Batch* button in *PLS Analysis* window.
 However, if you want, you can also manually create such a batch file
-(see *batch\_ demo_fmri_analysis.txt*):
+(see *batch\_ demo\_fmri\_analysis.txt*):
 
  
 
-1.  Value of [result_file]{style="font-family:\"Courier New\""} keyword
-    is a string for result file name with path information. It **must be
-    listed first** in the analysis batch file.
+1.  Value of
+    <span style="font-family:&quot;Courier New&quot;">result\_file</span>
+    keyword is a string for result file name with path information. It
+    **must be listed first** in the analysis batch file.
 2.  Values of the first
-    [group_files]{style="font-family:\"Courier New\""} keyword stand for
-    all sessiondata file names for group1. (In E.R.fMRI or Blocked fMRI,
-    each group can contain more than one sessiondata file, and each
-    sessiondata file can have more than one run). Group2 is listed after
-    group1 in sequence for value of the second
-    [group_files]{style="font-family:\"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">group\_files</span>
+    keyword stand for all sessiondata file names for group1. (In
+    E.R.fMRI or Blocked fMRI, each group can contain more than one
+    sessiondata file, and each sessiondata file can have more than one
+    run). Group2 is listed after group1 in sequence for value of the
+    second
+    <span style="font-family:&quot;Courier New&quot;">group\_files</span>
+    keyword.
 3.  You have 6 PLS analysis option. Set value of
-    [pls]{style="font-family:\"Courier New\""} keyword to
-    [1]{style="font-family:\"Courier New\""} if you would like to do
-    *Mean-Centering PLS*; set it to [2]{style="font-family:
-         \"Courier New\""} for *Non-Rotated Task PLS*; set it to
-    [3]{style="font-family:\"Courier New\""} for *Regular Behav PLS*;
-    set it to [4]{style="font-family:\"Courier New\""} for *Multiblock
-    PLS*; set it to [5]{style="font-family:\"Courier New\""} for
+    <span style="font-family:&quot;Courier New&quot;">pls</span> keyword
+    to <span style="font-family:&quot;Courier New&quot;">1</span> if you
+    would like to do *Mean-Centering PLS*; set it to
+    <span style="font-family:
+         &quot;Courier New&quot;">2</span> for *Non-Rotated Task PLS*;
+    set it to <span style="font-family:&quot;Courier New&quot;">3</span>
+    for *Regular Behav PLS*; set it to
+    <span style="font-family:&quot;Courier New&quot;">4</span> for
+    *Multiblock PLS*; set it to
+    <span style="font-family:&quot;Courier New&quot;">5</span> for
     *Non-Rotated Behav PLS*; set it to
-    [6]{style="font-family:\"Courier New\""} for *Non-Rotated Multiblock
-    PLS*.
-4.  Value of [mean_type]{style="font-family:\"Courier New\""} keyword
-    refers to [mean-centering
+    <span style="font-family:&quot;Courier New&quot;">6</span> for
+    *Non-Rotated Multiblock PLS*.
+4.  Value of
+    <span style="font-family:&quot;Courier New&quot;">mean\_type</span>
+    keyword refers to [mean-centering
     type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type).
     It can be *\[0 1 2 3\]*, and default value is 0.
-5.  Value of [cormode]{style="font-family:\"Courier New\""} keyword
-    refers to [correlation
+5.  Value of
+    <span style="font-family:&quot;Courier New&quot;">cormode</span>
+    keyword refers to [correlation
     mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode). It
     can be *\[0 2 4 6\]*, and default value is 0.
-6.  Value of [num_perm]{style="font-family:\"Courier New\""} keyword
-    refers to [number of
+6.  Value of
+    <span style="font-family:&quot;Courier New&quot;">num\_perm</span>
+    keyword refers to [number of
     permutations](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm).
-7.  Value of [num_split]{style="font-family:\"Courier New\""} keyword
-    refers to [number of split
+7.  Value of
+    <span style="font-family:&quot;Courier New&quot;">num\_split</span>
+    keyword refers to [number of split
     half](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split)
     permutations.
-8.  Value of [num_boot]{style="font-family:\"Courier New\""} keyword
-    refers to [number of
+8.  Value of
+    <span style="font-family:&quot;Courier New&quot;">num\_boot</span>
+    keyword refers to [number of
     bootstraps](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot).
-9.  Value of [boot_type]{style="font-family:\"Courier New\""} keyword
-    refers to bootstrap type. It can be *strat* or *nonstrat*, and
-    default is *strat* (Please do not change this value).
-10. Value of [clim]{style="font-family:\"Courier New\""} keyword refers
-    to confidence level of bootstrap test for Behavior (or Multiblock)
-    PLS.
-11. Value of [save_data]{style="font-family:\"Courier New\""} keyword
-    can be either *0* or *1*. Choose *1* if you would like to save the
-    stacked datamat; choose [0]{style="font-family:\"Courier New\""}
+9.  Value of
+    <span style="font-family:&quot;Courier New&quot;">boot\_type</span>
+    keyword refers to bootstrap type. It can be *strat* or *nonstrat*,
+    and default is *strat* (Please do not change this value).
+10. Value of
+    <span style="font-family:&quot;Courier New&quot;">clim</span>
+    keyword refers to confidence level of bootstrap test for Behavior
+    (or Multiblock) PLS.
+11. Value of
+    <span style="font-family:&quot;Courier New&quot;">save\_data</span>
+    keyword can be either *0* or *1*. Choose *1* if you would like to
+    save the stacked datamat; choose
+    <span style="font-family:&quot;Courier New&quot;">0</span>
     otherwise.
-12. Leave values of [selected_cond]{style="font-family:\"Courier New\""}
+12. Leave values of
+    <span style="font-family:&quot;Courier New&quot;">selected\_cond</span>
     keyword commented if you do not deselect any condition. Otherwise,
     use only *1* or *0* for the value of each condition, where *0*
     stands for the deselected condition (condition for behavior block in
     multiblock PLS is not deselected here, and they should be deselected
-    by [selected_bcond]{style="font-family:
-         \"Courier New\""} below).
+    by <span style="font-family:
+         &quot;Courier New&quot;">selected\_bcond</span> below).
 13. Leave values of
-    [selected_bcond]{style="font-family:\"Courier New\""} keyword
-    commented if you do not deselect any condition for behavior block in
-    multiblock PLS. Otherwise, use only *1* or *0* for the value of each
-    condition, where *0* stands for the deselected conditions (keyword
-    [selected_bcond]{style="font-family:\"Courier New\""} is only
-    applied to conditions for behavior block in multiblock PLS). In
-    addition, you cannot select any conditions for
-    [selected_bcond]{style="font-family:\"Courier New\""} that were
-    deselected in [selected_cond]{style="font-family:\"Courier New\""}.
+    <span style="font-family:&quot;Courier New&quot;">selected\_bcond</span>
+    keyword commented if you do not deselect any condition for behavior
+    block in multiblock PLS. Otherwise, use only *1* or *0* for the
+    value of each condition, where *0* stands for the deselected
+    conditions (keyword
+    <span style="font-family:&quot;Courier New&quot;">selected\_bcond</span>
+    is only applied to conditions for behavior block in multiblock PLS).
+    In addition, you cannot select any conditions for
+    <span style="font-family:&quot;Courier New&quot;">selected\_bcond</span>
+    that were deselected in
+    <span style="font-family:&quot;Courier New&quot;">selected\_cond</span>.
 14. Values of the first
-    [contrast_data]{style="font-family:\"Courier New\""} stand for the
-    contrast data of selected condition1 in group1. Then, selected
-    condition2 in group1 for value of the second
-    [contrast_data]{style="font-family:\"Courier New\""} keyword \...
-    etc. So the sequence is selected condition in group. Number of
-    values for each [contrast_data]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">contrast\_data</span>
+    stand for the contrast data of selected condition1 in group1. Then,
+    selected condition2 in group1 for value of the second
+    <span style="font-family:&quot;Courier New&quot;">contrast\_data</span>
+    keyword ... etc. So the sequence is selected condition in group.
+    Number of values for each
+    <span style="font-family:&quot;Courier New&quot;">contrast\_data</span>
     row should be the same, and it represents the number of contrasts.
 15. Values of the first
-    [behavior_data]{style="font-family:\"Courier New\""} stand for the
-    behavior data of *subject1 of selected_condition1 of run1 of
-    group1*. The sequence should always be **subject in
-    selected_condition in run in group**. Number of values on each
-    [behavior_data]{style="font-family:\"Courier New\""} row should be
-    the same, and it represents the number of behavior measures.
+    <span style="font-family:&quot;Courier New&quot;">behavior\_data</span>
+    stand for the behavior data of *subject1 of selected\_condition1 of
+    run1 of group1*. The sequence should always be **subject in
+    selected\_condition in run in group**. Number of values on each
+    <span style="font-family:&quot;Courier New&quot;">behavior\_data</span>
+    row should be the same, and it represents the number of behavior
+    measures.
 
  
 
-## []{#_Toc127613214}[]{#_Toc127613373}[]{#_Toc127765113}[[[[9.4.[         ]{style="font:7.0pt \"Times New Roman\""}Batch file to create Blocked fMRI sessiondata]{style="mso-bookmark:
-_Toc127613214"}]{style="mso-bookmark:_Toc127613373"}]{style="mso-bookmark:
-_Toc127765113"}]{#_Toc349137865}
+## <span id="_Toc127613214"></span><span id="_Toc127613373"></span><span id="_Toc127765113"></span><span id="_Toc349137865"><span style="mso-bookmark:
+_Toc127765113"><span style="mso-bookmark:_Toc127613373"><span style="mso-bookmark:
+_Toc127613214">9.4.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Batch file to create Blocked fMRI sessiondata</span></span></span></span>
 
  
 
@@ -3624,30 +3697,34 @@ are some differences:
 
  
 
-1.  No [win_size]{style="font-family:\"Courier New\""} keyword for
-    Blocked fMRI.
-2.  [event_onsets]{style="font-family:\"Courier New\""} keyword is
-    replaced by [block_onsets]{style="font-family:\"Courier New\""}.
-3.  [block_length]{style="font-family:\"Courier New\""} keyword is used
-    after each [block_onsets]{style="font-family:\"Courier New\""} to
-    represents the number of scans for each block.
+1.  No
+    <span style="font-family:&quot;Courier New&quot;">win\_size</span>
+    keyword for Blocked fMRI.
+2.  <span style="font-family:&quot;Courier New&quot;">event\_onsets</span>
+    keyword is replaced by
+    <span style="font-family:&quot;Courier New&quot;">block\_onsets</span>.
+3.  <span style="font-family:&quot;Courier New&quot;">block\_length</span>
+    keyword is used after each
+    <span style="font-family:&quot;Courier New&quot;">block\_onsets</span>
+    to represents the number of scans for each block.
 
  
 
-## []{#_Toc127613215}[]{#_Toc127613374}[]{#_Toc127765114}[[[[9.5.[         ]{style="font:7.0pt \"Times New Roman\""}Batch file to run Blocked fMRI analysis]{style="mso-bookmark:
-_Toc127613215"}]{style="mso-bookmark:_Toc127613374"}]{style="mso-bookmark:
-_Toc127765114"}]{#_Toc349137866}
+## <span id="_Toc127613215"></span><span id="_Toc127613374"></span><span id="_Toc127765114"></span><span id="_Toc349137866"><span style="mso-bookmark:
+_Toc127765114"><span style="mso-bookmark:_Toc127613374"><span style="mso-bookmark:
+_Toc127613215">9.5.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Batch file to run Blocked fMRI analysis</span></span></span></span>
 
  
 
 It is very similar to Batch file to run E.R.fMRI analysis. The only
 difference would be that all the file names containing
-[fMRI]{style="font-family:\"Courier New\""} are now replaced by
-[BfMRI]{style="font-family:\"Courier New\""}.
+<span style="font-family:&quot;Courier New&quot;">fMRI</span> are now
+replaced by
+<span style="font-family:&quot;Courier New&quot;">BfMRI</span>.
 
  
 
-## []{#_Toc127613216}[]{#_Toc127613375}[]{#_Toc127765115}[]{#_Toc349137867}[]{#_Batch_file_to_2}[[[[9.6.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137867"}]{style="mso-bookmark:_Toc127765115"}]{style="mso-bookmark:_Toc127613375"}]{style="mso-bookmark:_Toc127613216"}[[[[Batch file to create ERP sessiondata]{style="mso-bookmark:_Toc349137867"}]{style="mso-bookmark:_Toc127765115"}]{style="mso-bookmark:_Toc127613375"}]{style="mso-bookmark:_Toc127613216"}
+## <span id="_Toc127613216"></span><span id="_Toc127613375"></span><span id="_Toc127765115"></span><span id="_Toc349137867"></span><span id="_Batch_file_to_2"></span><span style="mso-bookmark:_Toc127613216"><span style="mso-bookmark:_Toc127613375"><span style="mso-bookmark:_Toc127765115"><span style="mso-bookmark:_Toc349137867">9.6.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613216"><span style="mso-bookmark:_Toc127613375"><span style="mso-bookmark:_Toc127765115"><span style="mso-bookmark:_Toc349137867">Batch file to create ERP sessiondata</span></span></span></span>
 
  
 
@@ -3656,77 +3733,95 @@ fMRI, since a lot of EEG/ERP parameters have to be added in:
 
  
 
-1.  Value of [prefix]{style="font-family:\"Courier New\""} keyword is a
-    string (e.g. [demo]{style="font-family:\"Courier New\""}) that will
-    compose sessiondata file name (e.g. demp_ERPsessiondata.mat and
-    demo_ERPdata.mat).
-2.  Value of [prestim]{style="font-family:\"Courier New\""} keyword
-    stands for the number of milliseconds for prestimulus baseline.
-3.  Value of [interval]{style="font-family:\"Courier New\""} keyword
-    stands for the number of milliseconds for digitization interval.
-4.  Values of [chan_order]{style="font-family:\"Courier New\""} keyword
-    are indices for electrode channels. The best way to obtain them is
-    run MATLAB command:
+1.  Value of
+    <span style="font-family:&quot;Courier New&quot;">prefix</span>
+    keyword is a string (e.g.
+    <span style="font-family:&quot;Courier New&quot;">demo</span>) that
+    will compose sessiondata file name (e.g. demp\_ERPsessiondata.mat
+    and demo\_ERPdata.mat).
+2.  Value of
+    <span style="font-family:&quot;Courier New&quot;">prestim</span>
+    keyword stands for the number of milliseconds for prestimulus
+    baseline.
+3.  Value of
+    <span style="font-family:&quot;Courier New&quot;">interval</span>
+    keyword stands for the number of milliseconds for digitization
+    interval.
+4.  Values of
+    <span style="font-family:&quot;Courier New&quot;">chan\_order</span>
+    keyword are indices for electrode channels. The best way to obtain
+    them is run MATLAB command:
 
-[\[chan_order, system\] =
-erp_select_chan]{style="font-family:\"Courier New\""}
+<span style="font-family:&quot;Courier New&quot;">\[chan\_order,
+system\] = erp\_select\_chan</span>
 
-5.  Value of [system_class]{style="font-family:\"Courier New\""} keyword
-    takes structure variable value *system.class* that was obtained
-    together with *chan_order*.
-6.  Value of [system_type]{style="font-family:\"Courier New\""} keyword
-    takes structure variable value *system.type* that was obtained
-    together with *chan_order*.
-7.  If your data are in plain text file, leave
-    [binary_vendor]{style="font-family:\"Courier New\""} keyword
-    commented or put [none]{style="font-family:\"Courier New\""} for its
-    value. Otherwise, fill the value of
-    [binary_vendor]{style="font-family:\"Courier New\""} keyword with
-    the name of binary data vendor. They can be[ NeuroScan, ANT, and
-    EGI]{style="font-family:\"Courier New\""}.
-8.  If your data are in plain text file, leave
-    [binary_endian]{style="font-family:\"Courier New\""} keyword
-    commented, or put [none]{style="font-family:\"Courier New\""} for
+1.  Value of
+    <span style="font-family:&quot;Courier New&quot;">system\_class</span>
+    keyword takes structure variable value *system.class* that was
+    obtained together with *chan\_order*.
+2.  Value of
+    <span style="font-family:&quot;Courier New&quot;">system\_type</span>
+    keyword takes structure variable value *system.type* that was
+    obtained together with *chan\_order*.
+3.  If your data are in plain text file, leave
+    <span style="font-family:&quot;Courier New&quot;">binary\_vendor</span>
+    keyword commented or put
+    <span style="font-family:&quot;Courier New&quot;">none</span> for
     its value. Otherwise, fill the value of
-    [binary_endian]{style="font-family:\"Courier New\""} keyword with a
-    proper MATLAB machine format, they can be:
-    [ieee-le]{style="font-family:\"Courier New\""} or
-    [l]{style="font-family:\"Courier New\""},
-    [ieee-be]{style="font-family:\"Courier New\""} or
-    [b]{style="font-family:\"Courier New\""},
-    [ieee-le.l64]{style="font-family:\"Courier New\""} or
-    [a]{style="font-family:\"Courier New\""},
-    [ieee-be.l64]{style="font-family:\"Courier New\""} or
-    [s]{style="font-family:\"Courier New\""},
-    [vaxd]{style="font-family:\"Courier New\""} or
-    [d]{style="font-family:
-         \"Courier New\""}, [vaxg]{style="font-family:\"Courier New\""}
-    or [g]{style="font-family:\"Courier New\""},
-    [cray]{style="font-family:\"Courier New\""} or
-    [c]{style="font-family:
-         \"Courier New\""}, and
-    [native]{style="font-family:\"Courier New\""} or
-    [n]{style="font-family:\"Courier New\""}.
-9.  Value of the first [cond_name]{style="font-family:\"Courier New\""}
+    <span style="font-family:&quot;Courier New&quot;">binary\_vendor</span>
+    keyword with the name of binary data vendor. They can
+    be<span style="font-family:&quot;Courier New&quot;"> NeuroScan, ANT,
+    and EGI</span>.
+4.  If your data are in plain text file, leave
+    <span style="font-family:&quot;Courier New&quot;">binary\_endian</span>
+    keyword commented, or put
+    <span style="font-family:&quot;Courier New&quot;">none</span> for
+    its value. Otherwise, fill the value of
+    <span style="font-family:&quot;Courier New&quot;">binary\_endian</span>
+    keyword with a proper MATLAB machine format, they can be:
+    <span style="font-family:&quot;Courier New&quot;">ieee-le</span> or
+    <span style="font-family:&quot;Courier New&quot;">l</span>,
+    <span style="font-family:&quot;Courier New&quot;">ieee-be</span> or
+    <span style="font-family:&quot;Courier New&quot;">b</span>,
+    <span style="font-family:&quot;Courier New&quot;">ieee-le.l64</span>
+    or <span style="font-family:&quot;Courier New&quot;">a</span>,
+    <span style="font-family:&quot;Courier New&quot;">ieee-be.l64</span>
+    or <span style="font-family:&quot;Courier New&quot;">s</span>,
+    <span style="font-family:&quot;Courier New&quot;">vaxd</span> or
+    <span style="font-family:
+         &quot;Courier New&quot;">d</span>,
+    <span style="font-family:&quot;Courier New&quot;">vaxg</span> or
+    <span style="font-family:&quot;Courier New&quot;">g</span>,
+    <span style="font-family:&quot;Courier New&quot;">cray</span> or
+    <span style="font-family:
+         &quot;Courier New&quot;">c</span>, and
+    <span style="font-family:&quot;Courier New&quot;">native</span> or
+    <span style="font-family:&quot;Courier New&quot;">n</span>.
+5.  Value of the first
+    <span style="font-family:&quot;Courier New&quot;">cond\_name</span>
     keyword is name of condition1, and the name of condition2 is listed
     after condition1 in sequence for value of the second
-    [cond_name]{style="font-family:\"Courier New\""} keyword.
-10. All binary data and most plain text data are laid out in a way that
+    <span style="font-family:&quot;Courier New&quot;">cond\_name</span>
+    keyword.
+6.  All binary data and most plain text data are laid out in a way that
     each row represents an electrode channel. However, there are a few
     plain text data that are laid out in a way that each column
     represents an electrode channel. In the latter case, set the value
-    of [chan_in_col]{style="font-family:\"Courier New\""} keyword to
-    [1]{style="font-family:\"Courier New\""}.
-11. Value of the first [subj_file]{style="font-family:\"Courier New\""}
+    of
+    <span style="font-family:&quot;Courier New&quot;">chan\_in\_col</span>
+    keyword to
+    <span style="font-family:&quot;Courier New&quot;">1</span>.
+7.  Value of the first
+    <span style="font-family:&quot;Courier New&quot;">subj\_file</span>
     keyword stands for ERP data file name with path information for
     subject 1 in condition 1. Then, subject 2 in condition 1 for value
-    of the second [subj_file]{style="font-family:
-         \"Courier New\""} keyword \... etc. So the sequence should
-    always be subject in condition.
+    of the second <span style="font-family:
+         &quot;Courier New&quot;">subj\_file</span> keyword ... etc. So
+    the sequence should always be subject in condition.
 
  
 
-## []{#_Toc127613217}[]{#_Toc127613376}[]{#_Toc127765116}[]{#_Toc349137868}[]{#_Batch_file_to_3}[[[[9.7.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137868"}]{style="mso-bookmark:_Toc127765116"}]{style="mso-bookmark:_Toc127613376"}]{style="mso-bookmark:_Toc127613217"}[[[[Batch file to run ERP analysis]{style="mso-bookmark:_Toc349137868"}]{style="mso-bookmark:_Toc127765116"}]{style="mso-bookmark:_Toc127613376"}]{style="mso-bookmark:_Toc127613217"}
+## <span id="_Toc127613217"></span><span id="_Toc127613376"></span><span id="_Toc127765116"></span><span id="_Toc349137868"></span><span id="_Batch_file_to_3"></span><span style="mso-bookmark:_Toc127613217"><span style="mso-bookmark:_Toc127613376"><span style="mso-bookmark:_Toc127765116"><span style="mso-bookmark:_Toc349137868">9.7.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613217"><span style="mso-bookmark:_Toc127613376"><span style="mso-bookmark:_Toc127765116"><span style="mso-bookmark:_Toc349137868">Batch file to run ERP analysis</span></span></span></span>
 
  
 
@@ -3736,56 +3831,65 @@ analysis. Here are the differences:
  
 
 1.  All file names that contain
-    [fMRI]{style="font-family:\"Courier New\""} or
-    [BfMRI]{style="font-family:\"Courier New\""} are now replaced by
-    [ERP]{style="font-family:\"Courier New\""}.
-2.  [ERP]{style="font-family:\"Courier New\""} and
-    [PET]{style="font-family:
-         \"Courier New\""} modules use only one sessiondata file for
-    each [group_files]{style="font-family:\"Courier New\""} keyword,
-    while [fMRI]{style="font-family:\"Courier New\""} and
-    [BfMRI]{style="font-family:
-         \"Courier New\""} can use more sessiondata file names.
-3.  The sequences should be **subject in selected_condition in group**
+    <span style="font-family:&quot;Courier New&quot;">fMRI</span> or
+    <span style="font-family:&quot;Courier New&quot;">BfMRI</span> are
+    now replaced by
+    <span style="font-family:&quot;Courier New&quot;">ERP</span>.
+2.  <span style="font-family:&quot;Courier New&quot;">ERP</span> and
+    <span style="font-family:
+         &quot;Courier New&quot;">PET</span> modules use only one
+    sessiondata file for each
+    <span style="font-family:&quot;Courier New&quot;">group\_files</span>
+    keyword, while
+    <span style="font-family:&quot;Courier New&quot;">fMRI</span> and
+    <span style="font-family:
+         &quot;Courier New&quot;">BfMRI</span> can use more sessiondata
+    file names.
+3.  The sequences should be **subject in selected\_condition in group**
     for the value of
-    [behavior_data]{style="font-family:\"Courier New\""} keyword.
+    <span style="font-family:&quot;Courier New&quot;">behavior\_data</span>
+    keyword.
 
  
 
-## []{#_Toc127613218}[]{#_Toc127613377}[]{#_Toc127765117}[]{#_Toc349137869}[]{#_Batch_file_to_4}[[[[9.8.[         ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137869"}]{style="mso-bookmark:_Toc127765117"}]{style="mso-bookmark:_Toc127613377"}]{style="mso-bookmark:_Toc127613218"}[[[[Batch file to create PET sessiondata]{style="mso-bookmark:_Toc349137869"}]{style="mso-bookmark:_Toc127765117"}]{style="mso-bookmark:_Toc127613377"}]{style="mso-bookmark:_Toc127613218"}
+## <span id="_Toc127613218"></span><span id="_Toc127613377"></span><span id="_Toc127765117"></span><span id="_Toc349137869"></span><span id="_Batch_file_to_4"></span><span style="mso-bookmark:_Toc127613218"><span style="mso-bookmark:_Toc127613377"><span style="mso-bookmark:_Toc127765117"><span style="mso-bookmark:_Toc349137869">9.8.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span></span></span></span></span><span style="mso-bookmark:_Toc127613218"><span style="mso-bookmark:_Toc127613377"><span style="mso-bookmark:_Toc127765117"><span style="mso-bookmark:_Toc349137869">Batch file to create PET sessiondata</span></span></span></span>
 
  
 
 It is very similar to Batch file to create ERP sessiondata. Since PET
 does not use any of EEG/ERP parameters, those keywords can all be
-removed except [prefix]{style="font-family:\"Courier New\""},
-[cond_name]{style="font-family:\"Courier New\""}, and
-[subj_file]{style="font-family:\"Courier New\""}. However,
-[brain_region]{style="font-family:\"Courier New\""} and
-[normalize]{style="font-family:\"Courier New\""} keyword needs to be
-added in. [brain_region]{style="font-family:\"Courier New\""} value can
-be either a threshold number or a file name with path information that
-indicates the brain region binary file.
-[normalize]{style="font-family:\"Courier New\""} value is either *1* or
-*0*, and keep it as *1* (normalize volume mean) unless you have good
-reason not to do so.
+removed except
+<span style="font-family:&quot;Courier New&quot;">prefix</span>,
+<span style="font-family:&quot;Courier New&quot;">cond\_name</span>, and
+<span style="font-family:&quot;Courier New&quot;">subj\_file</span>.
+However,
+<span style="font-family:&quot;Courier New&quot;">brain\_region</span>
+and <span style="font-family:&quot;Courier New&quot;">normalize</span>
+keyword needs to be added in.
+<span style="font-family:&quot;Courier New&quot;">brain\_region</span>
+value can be either a threshold number or a file name with path
+information that indicates the brain region binary file.
+<span style="font-family:&quot;Courier New&quot;">normalize</span> value
+is either *1* or *0*, and keep it as *1* (normalize volume mean) unless
+you have good reason not to do so.
 
  
 
-## []{#_Toc127613219}[]{#_Toc127613378}[]{#_Toc127765118}[[[[9.9.[         ]{style="font:7.0pt \"Times New Roman\""}Batch file to run PET analysis]{style="mso-bookmark:
-_Toc127613219"}]{style="mso-bookmark:_Toc127613378"}]{style="mso-bookmark:
-_Toc127765118"}]{#_Toc349137870}
+## <span id="_Toc127613219"></span><span id="_Toc127613378"></span><span id="_Toc127765118"></span><span id="_Toc349137870"><span style="mso-bookmark:
+_Toc127765118"><span style="mso-bookmark:_Toc127613378"><span style="mso-bookmark:
+_Toc127613219">9.9.<span style="font:7.0pt &quot;Times New Roman&quot;">         </span>Batch file to run PET analysis</span></span></span></span>
 
  
 
 It is very similar to Batch file to run ERP analysis. The only
 difference would be that all the file names containing
-[ERP]{style="font-family:\"Courier New\""} are now replaced by
-[PET]{style="font-family:\"Courier New\""}.
+<span style="font-family:&quot;Courier New&quot;">ERP</span> are now
+replaced by
+<span style="font-family:&quot;Courier New&quot;">PET</span>.
 
  
 
-## [9.10.[    ]{style="font:7.0pt \"Times New Roman\""}Batch file to create Structural sessiondata]{#_Toc349137871}
+## <span id="_Toc349137871">9.10.<span style="font:7.0pt &quot;Times New Roman&quot;">    </span>Batch file to create Structural sessiondata</span>
 
  
 
@@ -3796,740 +3900,742 @@ differences:
 
 1.  Since Structural module cannot use threshold, a pre-defined brain
     region image file must be used for
-    [brain_region]{style="font-family:\"Courier New\""} keyword.
-2.  Value of [dataset_path]{style="font-family:\"Courier New\""} keyword
-    is a string that represents subject files\' folder.
-3.  Value of [normalize]{style="font-family:\"Courier New\""} keyword
-    should be kept as as *0* (do not normalize volume mean) unless you
-    have good reason not to do so.
-4.  Value of [cond_filter]{style="font-family:\"Courier New\""} keyword
-    is a string of wildcard to distinguish different conditions.
-5.  Value of [subj_name]{style="font-family:\"Courier New\""} keyword is
-    a string of subject\'s name.
-6.  Value of [subj_file]{style="font-family:\"Courier New\""} keyword is
-    just the subject\'s file name, and does not need to include its
-    path.
+    <span style="font-family:&quot;Courier New&quot;">brain\_region</span>
+    keyword.
+2.  Value of
+    <span style="font-family:&quot;Courier New&quot;">dataset\_path</span>
+    keyword is a string that represents subject files' folder.
+3.  Value of
+    <span style="font-family:&quot;Courier New&quot;">normalize</span>
+    keyword should be kept as as *0* (do not normalize volume mean)
+    unless you have good reason not to do so.
+4.  Value of
+    <span style="font-family:&quot;Courier New&quot;">cond\_filter</span>
+    keyword is a string of wildcard to distinguish different conditions.
+5.  Value of
+    <span style="font-family:&quot;Courier New&quot;">subj\_name</span>
+    keyword is a string of subject's name.
+6.  Value of
+    <span style="font-family:&quot;Courier New&quot;">subj\_file</span>
+    keyword is just the subject's file name, and does not need to
+    include its path.
 
  
 
-## [9.11.[    ]{style="font:7.0pt \"Times New Roman\""}Batch file to run Structural analysis]{#_Toc349137872}
+## <span id="_Toc349137872">9.11.<span style="font:7.0pt &quot;Times New Roman&quot;">    </span>Batch file to run Structural analysis</span>
 
  
 
 It is very similar to Batch file to run ERP analysis. The only
 difference would be that all the file names containing
-[ERP]{style="font-family:\"Courier New\""} are now replaced by
-[STRUCT]{style="font-family:\"Courier New\""}.
+<span style="font-family:&quot;Courier New&quot;">ERP</span> are now
+replaced by
+<span style="font-family:&quot;Courier New&quot;">STRUCT</span>.
 
  
 
-# [10.[      ]{style="font:7.0pt \"Times New Roman\""}Appendix]{#_Toc349137873}
+# <span id="_Toc349137873">10.<span style="font:7.0pt &quot;Times New Roman&quot;">      </span>Appendix</span>
 
  
 
-## []{#_Toc127613220}[]{#_Toc127613379}[]{#_Toc127765119}[[[[10.1.[    ]{style="font:7.0pt \"Times New Roman\""}Appendix A: Test Data Sets]{style="mso-bookmark:
-_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:
-_Toc127765119"}]{#_Toc349137874}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+## <span id="_Toc127613220"></span><span id="_Toc127613379"></span><span id="_Toc127765119"></span><span id="_Toc349137874"><span style="mso-bookmark:
+_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:
+_Toc127613220">10.1.<span style="font:7.0pt &quot;Times New Roman&quot;">    </span>Appendix A: Test Data Sets</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[The subjects\' data below is only for the purpose of illustrating the
-usage of PLS
-applications:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+subjects' data below is only for the purpose of illustrating the usage
+of PLS applications:</span></span></span>
 
-[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[http://pls.rotman-baycrest.on.ca/source/Testdata.zip]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/source/Testdata.zip)[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">http://pls.rotman-baycrest.on.ca/source/Testdata.zip</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/source/Testdata.zip)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[After unzip the above data, go to the unzipped \"Testdata\" folder
-and launch MATLAB from there. Follow the instructions below for the
-experiments.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">After
+unzip the above data, go to the unzipped "Testdata" folder and launch
+MATLAB from there. Follow the instructions below for the
+experiments.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-### [[[[10.1.1.[       ]{style="font:7.0pt \"Times New Roman\""}PET Experiment]{#_Toc349137875}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+### <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span id="_Toc349137875">10.1.1.<span style="font:7.0pt &quot;Times New Roman&quot;">       </span>PET Experiment</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[In this experiment, session files were created (in old style: session
-/ datamat file pair), and result file has been
-generated.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+this experiment, session files were created (in old style: session /
+datamat file pair), and result file has been
+generated.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[There are 12 subjects with 8 conditions in this experiment. Click
-*Show PLS Result for PET data* button, and open the
-\"pet_PETresult.mat\" file. The displayed plot is Bootstrap Ratio Plot.
-Click *View Brain LV* under *View* menu to switch to Brain LV
-Plot.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">There
+are 12 subjects with 8 conditions in this experiment. Click *Show PLS
+Result for PET data* button, and open the "pet\_PETresult.mat" file. The
+displayed plot is Bootstrap Ratio Plot. Click *View Brain LV* under
+*View* menu to switch to Brain LV Plot.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[Click *Design LV and Design Scores Plot* under Windows menu to open
-*PLS Scores Plot* window. As you can see that all \"sent\" conditions
-(sent enc, sent r1, sent r2, and sent r3) are positive, and all \"pict\"
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+*Design LV and Design Scores Plot* under Windows menu to open *PLS
+Scores Plot* window. As you can see that all "sent" conditions (sent
+enc, sent r1, sent r2, and sent r3) are positive, and all "pict"
 conditions are negative for LV1. This means that the red activation
 areas in Brain LV Plot correspond to sent conditions, while the blue
-activation areas correspond to pict
-conditions.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+activation areas correspond to pict conditions.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-### [[[[10.1.2.[       ]{style="font:7.0pt \"Times New Roman\""}fMRI Experiment]{#_Toc349137876}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+### <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span id="_Toc349137876">10.1.2.<span style="font:7.0pt &quot;Times New Roman&quot;">       </span>fMRI Experiment</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[In this experiment, you only have one subject\'s data. You can follow
-the steps below to see how to create sessiondata file, and run PLS
-analysis to generate result
-file.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+this experiment, you only have one subject's data. You can follow the
+steps below to see how to create sessiondata file, and run PLS analysis
+to generate result file.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[This subject performed 2 tasks with 1 baseline condition (Task1,
-Task2, and Baseline). There are totally 5 runs that are located in 5
-sub-folders (from dataset_001 to dataset_005). Each run lasts 6 minutes
-with TR of 2 seconds. So this gives us 180 time points (in TR) starting
-from 0, and each time point is represented by a scan
-image.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">This
+subject performed 2 tasks with 1 baseline condition (Task1, Task2, and
+Baseline). There are totally 5 runs that are located in 5 sub-folders
+(from dataset\_001 to dataset\_005). Each run lasts 6 minutes with TR of
+2 seconds. So this gives us 180 time points (in TR) starting from 0, and
+each time point is represented by a scan image.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[The onsets time points (in TR) of Task1 appeared at: 0 24 48 72 96
-120 144
-168]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+onsets time points (in TR) of Task1 appeared at: 0 24 48 72 96 120 144
+168</span></span></span>
 
-[[[The onsets time points (in TR) of Task2 appeared at: 12 36 60 84 108
-132
-156]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+onsets time points (in TR) of Task2 appeared at: 12 36 60 84 108 132
+156</span></span></span>
 
-[[[The onsets time points (in TR) of Baseline appeared at: 6 30 54 78
-102 126
-150]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+onsets time points (in TR) of Baseline appeared at: 6 30 54 78 102 126
+150</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[In this experiment, all images have been properly spatially and
-temporally realigned, normalized, and smoothed. In addition, only 5
-slices from the entire brain were used. The first step of the experiment
-is to create a sessiondata
-file:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+this experiment, all images have been properly spatially and temporally
+realigned, normalized, and smoothed. In addition, only 5 slices from the
+entire brain were used. The first step of the experiment is to create a
+sessiondata file:</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-1.  [[[Click *E.R.fMRI* button in PLS start window, and click *Session
-    Profile for fMRI data* button, the fMRI session window will
-    open.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-2.  [[[Type]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    test ]{style="font-family:\"Courier New\""}in *Datamat Prefix*
-    field.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-3.  [[[Leave]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    Across All Runs ]{style="font-family:\"Courier New\""}for *Merge
-    Data*
-    field.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-4.  [[[Click *Edit Conditions* button, and *Edit Condition* window will
-    open.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-5.  [[[Type]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    Task1 ]{style="font-family:\"Courier New\""}for condition1 field
-    under *Condition Name* column, and click *Add*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-6.  [[[When condition2 field shows up,
-    type]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    Task2 ]{style="font-family:\"Courier New\""}for condition2 and click
-    *Add*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-7.  [[[For condition3, type
-    in]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    Baseline ]{style="font-family:\"Courier New\""}and click *Add*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-8.  [[[Now, click *DONE* button to close the *Edit Condition* window,
-    and you will find the value in *Number of Conditions* field becomes
-    3.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-9.  [[[Type]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    5 ]{style="font-family:\"Courier New\""}in *Number of Runs* field,
-    and click *Edit Runs* button beside it, a *Run Information* window
-    will
-    open.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-10. [[[Type]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    180 ]{style="font-family:\"Courier New\""}in *Number of Scans*
-    field.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-11. [[[Leave]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    0 ]{style="font-family:\"Courier New\""}for *Number of Scans to be
-    skipped*
-    field.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-12. [[[Click *Browse* button to open *Select Data Files*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-13. [[[Click dataset_001 in the *Directories* panel and click *Select
-    All*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-14. [[[Click *DONE* button to close the *Select Data Files*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-15. [[[Click *Load Onsets from a text file* under *Edit* menu, and
-    select *onsets.txt*
-    file.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-16. [[[Keep *Replicate trial information across run* check box selected.
-    This means that the onset values will be the same across all
-    runs.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-17. [[[Click]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    \>\> ]{style="font-family:\"Courier New\""}button to proceed to the
-    second
-    run.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-18. [[[You will find that the
-    number]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    180 ]{style="font-family:\"Courier New\""}is already in *Number of
-    Scans* field. If the number of scans that selected for your second
-    run is not 180, you need to re-enter the
-    number.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-19. [[[Leave]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    0 ]{style="font-family:\"Courier New\""}for *Number of Scans to be
-    skipped*
-    field.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-20. [[[Click *Browse* button like you did in the first run, and open
-    *Select Data Files*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-21. [[[Click dataset_002 in the *Directories* panel and click *Select
-    All*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-22. [[[Click *DONE* button to close the *Select Data Files*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-23. [[[Click]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    \>\> ]{style="font-family:\"Courier New\""}button to proceed to the
-    next run, and repeat the above steps for all 5
-    runs.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-24. [[[Click *DONE* button to close the *Run Information*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-25. [[[Click *Create ST Datamat* button, and PLS will open a *Generate
-    ST Datamat*
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-26. [[[In *Generate ST Datamat* window, leave everything as default, and
-    click *Create* button to generate datamat. Once the generating
-    process indicated by a progress bar is finished, you are back to the
-    session
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-27. [[[Click *Close* button to close the session window, and you are now
-    in the start
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *E.R.fMRI* button in PLS start window, and click *Session Profile
+    for fMRI data* button, the fMRI session window will
+    open.</span></span></span>
+2.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Type</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    test </span>in *Datamat Prefix* field.</span></span></span>
+3.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Leave</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    Across All Runs </span>for *Merge Data* field.</span></span></span>
+4.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Edit Conditions* button, and *Edit Condition* window will
+    open.</span></span></span>
+5.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Type</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    Task1 </span>for condition1 field under *Condition Name* column, and
+    click *Add* button.</span></span></span>
+6.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">When
+    condition2 field shows up,
+    type</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    Task2 </span>for condition2 and click *Add*
+    button.</span></span></span>
+7.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">For
+    condition3, type
+    in</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    Baseline </span>and click *Add* button.</span></span></span>
+8.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Now,
+    click *DONE* button to close the *Edit Condition* window, and you
+    will find the value in *Number of Conditions* field becomes
+    3.</span></span></span>
+9.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Type</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    5 </span>in *Number of Runs* field, and click *Edit Runs* button
+    beside it, a *Run Information* window will
+    open.</span></span></span>
+10. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Type</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    180 </span>in *Number of Scans* field.</span></span></span>
+11. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Leave</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    0 </span>for *Number of Scans to be skipped*
+    field.</span></span></span>
+12. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Browse* button to open *Select Data Files*
+    window.</span></span></span>
+13. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    dataset\_001 in the *Directories* panel and click *Select All*
+    button.</span></span></span>
+14. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *DONE* button to close the *Select Data Files*
+    window.</span></span></span>
+15. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Load Onsets from a text file* under *Edit* menu, and select
+    *onsets.txt* file.</span></span></span>
+16. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Keep
+    *Replicate trial information across run* check box selected. This
+    means that the onset values will be the same across all
+    runs.</span></span></span>
+17. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    &gt;&gt; </span>button to proceed to the second
+    run.</span></span></span>
+18. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">You
+    will find that the
+    number</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    180 </span>is already in *Number of Scans* field. If the number of
+    scans that selected for your second run is not 180, you need to
+    re-enter the number.</span></span></span>
+19. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Leave</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    0 </span>for *Number of Scans to be skipped*
+    field.</span></span></span>
+20. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Browse* button like you did in the first run, and open *Select Data
+    Files* window.</span></span></span>
+21. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    dataset\_002 in the *Directories* panel and click *Select All*
+    button.</span></span></span>
+22. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *DONE* button to close the *Select Data Files*
+    window.</span></span></span>
+23. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    &gt;&gt; </span>button to proceed to the next run, and repeat the
+    above steps for all 5 runs.</span></span></span>
+24. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *DONE* button to close the *Run Information*
+    window.</span></span></span>
+25. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Create ST Datamat* button, and PLS will open a *Generate ST
+    Datamat* window.</span></span></span>
+26. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+    *Generate ST Datamat* window, leave everything as default, and click
+    *Create* button to generate datamat. Once the generating process
+    indicated by a progress bar is finished, you are back to the session
+    window.</span></span></span>
+27. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Close* button to close the session window, and you are now in the
+    start window.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[You can now run PLS analysis using the above sessiondata file and
-datamat file. Usually, you should have more than one subject for PLS
-analysis, and each subject has one sessiondata file. This is especially
-required for permutation or bootstrap test. Here we only have one
-subject for illustration purpose, so the following step will run
-Mean-Centering PLS without permutation or bootstrap
-test:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">You
+can now run PLS analysis using the above sessiondata file and datamat
+file. Usually, you should have more than one subject for PLS analysis,
+and each subject has one sessiondata file. This is especially required
+for permutation or bootstrap test. Here we only have one subject for
+illustration purpose, so the following step will run Mean-Centering PLS
+without permutation or bootstrap test:</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-1.  [[[Click *E.R.fMRI* button in PLS start window, and click *Run PLS
-    Analysis on fMRI data* button, the PLS Analysis window will
-    open.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-2.  [[[Click *Add* button to open *Select Session Profile*
-    Window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-3.  [[[Highlight]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    test_fMRIsession.mat ]{style="font-family:\"Courier New\""}file
-    name, and
-    click]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    \>\> ]{style="font-family:\"Courier New\""}button in the middle.
-    Then click *DONE* to close *Select Session Profile*
-    Window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-4.  [[[Click *Mean-Centering PLS* button in *PLS option*
-    frame.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-5.  [[[Leave everything as default, and only click *Run*
-    button.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-6.  [[[Now PLS will prompt you to enter a result file name. You can
-    either select a new result file name, or simply use the default
-    one]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    test_fMRIresult.mat ]{style="font-family:\"Courier New\""}as file
-    name.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-7.  [[[Once PLS analysis is done, it goes back to the start
-    window.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-8.  [[[In order to view the result data, you need to click *E.R.fMRI*
-    button in PLS start window, and click *Show PLS Result for fMRI
-    data* button. PLS will prompt you to select a result file name, and
-    you can
-    select]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    test_fMRIresult.mat ]{style="font-family:\"Courier New\""}to display
-    this result
-    file.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *E.R.fMRI* button in PLS start window, and click *Run PLS Analysis
+    on fMRI data* button, the PLS Analysis window will
+    open.</span></span></span>
+2.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Add* button to open *Select Session Profile*
+    Window.</span></span></span>
+3.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Highlight</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    test\_fMRIsession.mat </span>file name, and
+    click</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    &gt;&gt; </span>button in the middle. Then click *DONE* to close
+    *Select Session Profile* Window.</span></span></span>
+4.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Click
+    *Mean-Centering PLS* button in *PLS option*
+    frame.</span></span></span>
+5.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Leave
+    everything as default, and only click *Run*
+    button.</span></span></span>
+6.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Now
+    PLS will prompt you to enter a result file name. You can either
+    select a new result file name, or simply use the default
+    one</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    test\_fMRIresult.mat </span>as file name.</span></span></span>
+7.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Once
+    PLS analysis is done, it goes back to the start
+    window.</span></span></span>
+8.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+    order to view the result data, you need to click *E.R.fMRI* button
+    in PLS start window, and click *Show PLS Result for fMRI data*
+    button. PLS will prompt you to select a result file name, and you
+    can
+    select</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+    test\_fMRIresult.mat </span>to display this result
+    file.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-## [[[[]{#_Toc349137877}[]{#_Appendix_B:_Command-Line}[10.2.[    ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137877"}[Appendix B: Command-Line PLS]{style="mso-bookmark:_Toc349137877"}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+## <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span id="_Toc349137877"></span><span id="_Appendix_B:_Command-Line"></span><span style="mso-bookmark:_Toc349137877">10.2.<span style="font:7.0pt &quot;Times New Roman&quot;">    </span></span><span style="mso-bookmark:_Toc349137877">Appendix B: Command-Line PLS</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[As is mentioned earlier, the Command-Line PLS
-]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[pls_analysis]{style="font-family:\"Courier New\""}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">As
+is mentioned earlier, the Command-Line PLS
+</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">pls\_analysis</span>
 is the computation part of PLS Applications. However, its result cannot
 be displayed with GUI interface, because it is only part of the GUI
-result.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+result.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[In order to
-run]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-pls_analysis]{style="font-family:\"Courier New\""}, the following input
-variables must be assigned
-properly:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">In
+order to
+run</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+pls\_analysis</span>, the following input variables must be assigned
+properly:</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
--   [[[**[datamat_lst]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:
-    ]{style="font-family:\"Courier New\""}Datamat list cell array. Each
-    cell stands for one datamat (2-D Matrix), which is also referred as
-    a group. All datamats must be in the form of **subjects in
-    conditions**.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[num_subj_lst]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:
-    ]{style="font-family:\"Courier New\""}Number of subject list array,
-    containing the number of subjects in each
-    group.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[num_cond]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:
-    ]{style="font-family:\"Courier New\""}Number of conditions in
-    datamat_lst.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[option]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:
-    ]{style="font-family:\"Courier New\""}A struct of optional inputs.
-    It can
-    be:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">datamat\_lst</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:
+    </span>Datamat list cell array. Each cell stands for one datamat
+    (2-D Matrix), which is also referred as a group. All datamats must
+    be in the form of **subjects in conditions**.</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">num\_subj\_lst</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:
+    </span>Number of subject list array, containing the number of
+    subjects in each group.</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">num\_cond</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:
+    </span>Number of conditions in datamat\_lst.</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">option</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:
+    </span>A struct of optional inputs. It can be:</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[method]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">method</span>**:
 This option will decide which PLS method that the program will
-use:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+use:</span></span></span>
 
-[[[1.[      ]{style="font:7.0pt \"Times New Roman\""}Mean-Centering Task
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">1.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Mean-Centering Task PLS</span></span></span>
 
-[[[2.[      ]{style="font:7.0pt \"Times New Roman\""}Non-Rotated Task
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">2.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Non-Rotated Task PLS</span></span></span>
 
-[[[3.[      ]{style="font:7.0pt \"Times New Roman\""}Regular Behavior
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">3.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Regular Behavior PLS</span></span></span>
 
-[[[4.[      ]{style="font:7.0pt \"Times New Roman\""}Regular Multiblock
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">4.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Regular Multiblock PLS</span></span></span>
 
-[[[5.[      ]{style="font:7.0pt \"Times New Roman\""}Regular Multiblock
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">5.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Regular Multiblock PLS</span></span></span>
 
-[[[6.[      ]{style="font:7.0pt \"Times New Roman\""}Non-Rotated
-Multiblock
-PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">6.<span style="font:7.0pt &quot;Times New Roman&quot;">     
+</span>Non-Rotated Multiblock PLS</span></span></span>
 
-[[[If it is not specified, program will use default value
-1.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">If
+it is not specified, program will use default value
+1.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[**[num_perm]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm)[[[:
-If specified and num_perm \> 0, PLS will run permutation test with
-num_perm amount of samples; otherwise, num_perm will use default value
-0, and program will not run permutation
-test.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">num\_perm</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">:
+If specified and num\_perm &gt; 0, PLS will run permutation test with
+num\_perm amount of samples; otherwise, num\_perm will use default value
+0, and program will not run permutation test.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[is_struct]{style="font-family:\"Courier New\""}**:
-If it is not specified, is_struct will use default value 0. If specified
-and is_struct = 1, PLS will not permute conditions within a group. You
-only need to specify it when you run Non-Behavior Structure PLS and the
-segmented data is
-used.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">is\_struct</span>**:
+If it is not specified, is\_struct will use default value 0. If
+specified and is\_struct = 1, PLS will not permute conditions within a
+group. You only need to specify it when you run Non-Behavior Structure
+PLS and the segmented data is used.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[**[num_split]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split)[[[:
-If specified and num_split \> 0, PLS will run additonal loops for
-splithalf reliability test; otherwise num_split will take default value
-0, and program will not run
-splithalf.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">num\_split</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">:
+If specified and num\_split &gt; 0, PLS will run additonal loops for
+splithalf reliability test; otherwise num\_split will take default value
+0, and program will not run splithalf.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[**[num_boot]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot)[[[:
-If specified and num_boot \> 0, PLS will run bootstrap test with
-num_boot amount of samples; otherwise, num_boot will use default value
-0, and program will not run bootstrap
-test.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">num\_boot</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">:
+If specified and num\_boot &gt; 0, PLS will run bootstrap test with
+num\_boot amount of samples; otherwise, num\_boot will use default value
+0, and program will not run bootstrap test.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[clim]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">clim</span>**:
 Confidence level between 0 and 100. If not specified, program will use
-default value
-95.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+default value 95.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[bscan]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">bscan</span>**:
 In Multiblock PLS, you can specify a subset of conditions that are used
 in multiblock PLS behav block. e.g., bscan=\[1 3\] for 4 conditions. If
 it is not specified, it means that all the conditions are selected.
 Using the above example, bscan is equivalent to \[1 2 3 4\] for 4
 conditions. This option can be applied to method 4 and
-6.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+6.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[stacked_designdata]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">stacked\_designdata</span>**:
 If you are choosing Non-Rotated Task PLS, Non-Rotated Behavior PLS, or
 Non-Rotated Multiblock PLS, you have to specify this 2-D numerical
-matrix.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+matrix.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[stacked_behavdata]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">stacked\_behavdata</span>**:
 If you are choosing any Behavior PLS or Multiblock PLS, you have to
-specify this 2-D numerical
-matrix.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+specify this 2-D numerical matrix.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[**[meancentering_type]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type)[[[:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">meancentering\_type</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">:
 Type of meancentering. If it is not specified, program will use default
 value 0. This option can be applied to method 1, 2, 4, and
-6.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+6.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[**[cormode]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode)[[[:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">cormode</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">:
 correaltion mode determines correlation type to analyze. If it is not
 specified, program will use default value 0. This option can be applied
-to method 3, 4, 5, and
-6.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+to method 3, 4, 5, and 6.</span></span></span>
 
-[[[[o[      
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:\"Courier New\";mso-bidi-font-family:\"Times New Roman\""}**[boot_type]{style="font-family:\"Courier New\""}**:
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">o<span style="font:7.0pt &quot;Times New Roman&quot;">      
+</span></span>**<span style="font-family:&quot;Courier New&quot;">boot\_type</span>**:
 It can be strat or nonstrat, and default is strat (Please do not change
-this
-value).]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+this value).</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[Once the input variables are prepared, you can run PLS analysis with
-the following
-command:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Once
+the input variables are prepared, you can run PLS analysis with the
+following command:</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[[result = pls_analysis(datamat_lst, num_subj_lst, num_cond,
-\[option\])]{style="font-family:\"Courier New\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">result
+= pls\_analysis(datamat\_lst, num\_subj\_lst, num\_cond,
+\[option\])</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[The
-output]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-result ]{style="font-family:\"Courier New\""}is a structure variable
-that contains all the necessary items that are generated based on
-different PLS options. It could have items
-like:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+output</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+result </span>is a structure variable that contains all the necessary
+items that are generated based on different PLS options. It could have
+items like:</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
--   [[[**[u]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    Brainlv or
-    Salience]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[s]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    Singular
-    value]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[v]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    Designlv or
-    Behavlv]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[usc]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    Brainscores or
-    Scalpscores]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[vsc]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    Designscores or
-    Behavscores]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[datamatcorrs_lst]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">u</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    Brainlv or Salience</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">s</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    Singular value</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">v</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    Designlv or Behavlv</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">usc</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    Brainscores or Scalpscores</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">vsc</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    Designscores or Behavscores</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">datamatcorrs\_lst</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
     Correlation of behavior data with datamat, only available in
-    behavior
-    PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[lvcorrs]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
+    behavior PLS</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">lvcorrs</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
     Correlation of behavior data with usc, only available in behavior
-    PLS]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[perm_result]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    struct containing permutation
-    result]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[perm_splithalf]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    struct containing permutation
-    splithalf]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
--   [[[**[boot_result]{style="font-family:\"Courier New\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[:]{style="font-family:\"Courier New\""}
-    struct containing bootstrap
-    result]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+    PLS</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">perm\_result</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    struct containing permutation result</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">perm\_splithalf</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    struct containing permutation splithalf</span></span></span>
+-   <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="font-family:&quot;Courier New&quot;">boot\_result</span>**</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">:</span>
+    struct containing bootstrap result</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[Since command-line PLS requires you to provide a datamat cell array,
-it doesn't have to be image data or EEG/MEG data that is required by PLS
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Since
+command-line PLS requires you to provide a datamat cell array, it
+doesn’t have to be image data or EEG/MEG data that is required by PLS
 Applications. The following appendix is a tool in plscmd folder that
 allows people to plot the result of command-line PLS using Region of
-Interest (ROI)
-data.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+Interest (ROI) data.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-## [[[[10.3.[    ]{style="font:7.0pt \"Times New Roman\""}Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses]{#_Toc349137878}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+## <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span id="_Toc349137878">10.3.<span style="font:7.0pt &quot;Times New Roman&quot;">    </span>Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[When you assign data
-to]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-datamat_lst ]{style="font-family:\"Courier New\""}variable, it can be
-ROI values.
-The]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-plotroi ]{style="font-family:\"Courier New\""}tool in plscmd folder to
-plot bootstrap result of ROI analysis on a template image. The color of
-each region reflects the corresponding bootstrap ratio
-(salience/salience standard error). Thresholds as well as minimum and
-maximum bootstrap ratios are shown on the accompanying color
-bar.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">When
+you assign data
+to</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+datamat\_lst </span>variable, it can be ROI values.
+The</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+plotroi </span>tool in plscmd folder to plot bootstrap result of ROI
+analysis on a template image. The color of each region reflects the
+corresponding bootstrap ratio (salience/salience standard error).
+Thresholds as well as minimum and maximum bootstrap ratios are shown on
+the accompanying color bar.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[Before plotting any results, you need to make a flood-filled template
-image. This image can be created each time you use this tool. However,
-if you saved this flood-filled image, you can save some steps and load
-it
-directly.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Before
+plotting any results, you need to make a flood-filled template image.
+This image can be created each time you use this tool. However, if you
+saved this flood-filled image, you can save some steps and load it
+directly.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[Three files are required to run this tool, and optional files (below)
-make it easier to
-use.]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">Three
+files are required to run this tool, and optional files (below) make it
+easier to use.</span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[**[Required files:
-]{style="mso-fareast-font-family:\"MS Mincho\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="mso-fareast-font-family:&quot;MS Mincho&quot;">Required
+files: </span>**</span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-1.  [[[[A template image or a flood-filled
-    image:]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">A
+    template image or a flood-filled image:</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-a.  [[[[Template image: The template image should be a gray-scale image
-    in any format that can be read by MATLAB software. Image type and
-    number of bits (e.g, 8 or 16) are not important.[ 
-    ]{style="mso-spacerun: yes"}The centre of the ROIs and background
-    should be whiter than the lines used to indicate ROI boundaries. All
-    boundaries must be closed.]{style="mso-fareast-font-family:
-          \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-b.  [[[[Flood-filled image: An image that is created by this tool based
-    on the template image and ROI seed location file
-    (below).]{style="mso-fareast-font-family:
-          \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+          &quot;MS Mincho&quot;">Template image: The template image
+    should be a gray-scale image in any format that can be read by
+    MATLAB software. Image type and number of bits (e.g, 8 or 16) are
+    not important.<span style="mso-spacerun: yes">  </span>The centre of
+    the ROIs and background should be whiter than the lines used to
+    indicate ROI boundaries. All boundaries must be
+    closed.</span></span></span></span>
+2.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+          &quot;MS Mincho&quot;">Flood-filled image: An image that is
+    created by this tool based on the template image and ROI seed
+    location file (below).</span></span></span></span>
 
-[[[[[ ]{style="mso-spacerun:
-yes"}]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"><span style="mso-spacerun:
+yes"> </span></span></span></span></span>
 
-2.  [[[[An ROI seed location text file:
-    ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">An
+    ROI seed location text file: </span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[This file should have the following format:
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">This
+file should have the following format: </span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[1[    ]{style="mso-tab-count:1"}252[ 
-]{style="mso-tab-count:1"}263[ 
-]{style="mso-tab-count:1"}CBM_Left]{style="font-family:\"Courier New\";
-mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+mso-fareast-font-family:&quot;MS Mincho&quot;">1<span style="mso-tab-count:1">   
+</span>252<span style="mso-tab-count:1"> 
+</span>263<span style="mso-tab-count:1"> 
+</span>CBM\_Left</span></span></span></span>
 
-[[[[2[    ]{style="mso-tab-count:1"}448[ 
-]{style="mso-tab-count:1"}262[ 
-]{style="mso-tab-count:1"}CBM_Right]{style="font-family:\"Courier New\";
-mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+mso-fareast-font-family:&quot;MS Mincho&quot;">2<span style="mso-tab-count:1">   
+</span>448<span style="mso-tab-count:1"> 
+</span>262<span style="mso-tab-count:1"> 
+</span>CBM\_Right</span></span></span></span>
 
-[[[[3[    ]{style="mso-tab-count:1"}266[ 
-]{style="mso-tab-count:1"}157[  ]{style="mso-tab-count:1"}AngularGy_Left
-]{style="font-family:\"Courier New\";
-mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+mso-fareast-font-family:&quot;MS Mincho&quot;">3<span style="mso-tab-count:1">   
+</span>266<span style="mso-tab-count:1"> 
+</span>157<span style="mso-tab-count:1">  </span>AngularGy\_Left
+</span></span></span></span>
 
-[[[[4[    ]{style="mso-tab-count:1"}444[ 
-]{style="mso-tab-count:1"}165[ 
-]{style="mso-tab-count:1"}AngularGy_Right]{style="font-family:\"Courier New\";
-mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+mso-fareast-font-family:&quot;MS Mincho&quot;">4<span style="mso-tab-count:1">   
+</span>444<span style="mso-tab-count:1"> 
+</span>165<span style="mso-tab-count:1"> 
+</span>AngularGy\_Right</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[The 1st column is ROI number, and would typically be a vector
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">The
+1st column is ROI number, and would typically be a vector
 1:MaxNumberOfROIs. Use of this module will be most efficient if the
 order of this file is the same order that you typically use for
-analysis.
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+analysis. </span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[The 2nd and 3rd colums are the x and y coordinates of a seed point
-location inside each ROI (integer). If your favourite drawing software
-does not provide this information, you can obtain these coordinates by
-displaying the image in MATLAB and using the
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[ginput]{style="font-family:\"Courier New\";mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">The
+2nd and 3rd colums are the x and y coordinates of a seed point location
+inside each ROI (integer). If your favourite drawing software does not
+provide this information, you can obtain these coordinates by displaying
+the image in MATLAB and using the
+</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-fareast-font-family:&quot;MS Mincho&quot;">ginput</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">
 or
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[getpts]{style="font-family:\"Courier New\";mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-command to generate the
-coordinates.]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;mso-fareast-font-family:&quot;MS Mincho&quot;">getpts</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">
+command to generate the coordinates.</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[The 4th column is the name of region. If you omit the 4th column,
-the name of region will be automatically called *Region 1*, *Region 2*
-etc.
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">The
+4th column is the name of region. If you omit the 4th column, the name
+of region will be automatically called *Region 1*, *Region 2* etc.
+</span></span></span></span>
 
-[[[[[ ]{style="mso-spacerun:
-yes"}]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"><span style="mso-spacerun:
+yes"> </span></span></span></span></span>
 
-3.  [[[[A bootstrap ratio text file:
-    ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">A
+    bootstrap ratio text file: </span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[If you obtain the bootstrap data using the command-line PLS, it is
-actually:]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">If
+you obtain the bootstrap data using the command-line PLS, it is
+actually:</span></span></span></span>
 
-[[[[result.boot_result.compare_u]{style="font-family:\"Courier New\";
-mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+mso-fareast-font-family:&quot;MS Mincho&quot;">result.boot\_result.compare\_u</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[You can save this variable as a text file using this MATLAB command:
-]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">You
+can save this variable as a text file using this MATLAB command:
+</span></span></span></span>
 
-[[[[save -ascii my_compare.txt
-result.boot_result.compare_u]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">save
+-ascii my\_compare.txt
+result.boot\_result.compare\_u</span></span></span></span>
 
-[[[[[ ]{style="mso-spacerun:
-yes"}]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"><span style="mso-spacerun:
+yes"> </span></span></span></span></span>
 
-[[[**[Optional
-files:]{style="mso-fareast-font-family:\"MS Mincho\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="mso-fareast-font-family:&quot;MS Mincho&quot;">Optional
+files:</span>**</span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-1.  [[[[A text file containg a column vector of ROIs used for the
-    analysis.
-    e.g.:]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">A
+    text file containg a column vector of ROIs used for the analysis.
+    e.g.:</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[[1]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">1</span></span></span></span>
 
-[[[[3]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">3</span></span></span></span>
 
-[[[[10]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">10</span></span></span></span>
 
-[[[[20]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">20</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-2.  [[[[An image to use as an optional underlay for the results display
-    (e.g., a brain anatomical). This image should be a gray-scale image
-    in any format that can be read by MATLAB software. It must have the
-    same dimensions as the template image. Hint: if you are displaying
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">An
+    image to use as an optional underlay for the results display (e.g.,
+    a brain anatomical). This image should be a gray-scale image in any
+    format that can be read by MATLAB software. It must have the same
+    dimensions as the template image. Hint: if you are displaying
     multiple anatomical images as underlay, make the background
-    black.]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+    black.</span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-[[[**[Procedures:]{style="mso-fareast-font-family:\"MS Mincho\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="mso-fareast-font-family:&quot;MS Mincho&quot;">Procedures:</span>**</span></span></span>
 
-[[[[[ ]{style="mso-spacerun:
-yes"}]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"><span style="mso-spacerun:
+yes"> </span></span></span></span></span>
 
-1.  [[[[Start MATLAB, add a path to ]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[plotroi]{style="font-family:\"Courier New\";
-         mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    folder in ]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[plscmd]{style="font-family:\"Courier New\";
-         mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-    for *plotroi* tool.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-2.  [[[[Type ]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[plotroi]{style="font-family:\"Courier New\";
-         mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:
-         _Toc127765119"}[[[[ to open the *Information to plot ROI*
-    window.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-3.  [[[[If a flooded image is available, load flooded image and ROI seed
-    location file. Otherwise, click on the radio button for template
-    image, and load it with the ROI seed location file. Then, click
-    *Create Flooded Image File* button. Once the flooded image file has
-    been created, it remains loaded, and the name appears in the
-    *Flooded Image File* box.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-4.  [[[[Load bootstrap ratio (compare)
-    file.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-5.  [[[[Click *Select ROIs* button to select the ROIs used for the
-    analysis. The initial order will be the same as the order provided
-    in the seed location file. Highlight all ROI names (e.g., drag down
-    with the mouse) and move to the *Selected ROIs* panel using the
-    \"\>\>\" button. If your data are not in this order, you can move
-    ROI name using *UP* or *DOWN* button in the *Selected ROIs* panel.
-    The order is critically important. For future analyses, save the
-    selected ROIs to a text file, under the \"File\" menu. The next
-    time, you can go directly to \"File\" menu of the \"Select ROIs\"
-    window and load the saved text file, and the ROIs will be properly
-    selected and in the proper order. [ ]{style="mso-spacerun: yes"}If
-    you modify your analysis (e.g., drop ROIs), saving a separate text
-    file of the new ROI numbers will also save your
-    time.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-6.  [[[[Select the LV you would like to see, and input the threshold for
-    the selected LV.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-7.  [[[[If you would like to keep the information you entered, you can
-    click *Save information figure* in the *File* menu to save the data.
-    This can be reloaded for re-plotting by clicking *Load information
-    figure*, and go *Plo*t.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-8.  [[[[Before clicking *Plot* button, you can optionally input a title
-    for the plotted ROI.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-9.  [[[[Once you click the *Plot* button, the plotted ROI figure will be
-    displayed. The numbers at the right side of the color bar stands for
-    the value for the corresponding color. The name of ROI will pop up
-    by clicking an ROI. Minimum and Maximum bootstrap ratio thresholds
-    are updated automatically for each LV. If you want to display two or
-    more LVs using the same upper and lower values (same colormap
-    intensity range), you can change these to your preferred min/max
-    range. Only expansion of the colormaps is allowed. We do not allow
-    the min/max to go below the overall maximum or above the overall
-    minimum. Example: You have 2LVs you want to display side-by-side.
-    LV1 range is +6 to -1; LV2 range is +4 to -4.[ 
-    ]{style="mso-spacerun: yes"}They could be displayed on the same
-    scale of +6 to -4, but not +4 to -4.[ 
-    ]{style="mso-spacerun: yes"}Re-entering the LV number will reset the
-    minimum and maximum values to the actual values in the bootstrap
-    ratio results.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-10. [[[[Optionally, if you have a brain anatomical image prepared, you
-    can go to *File* menu and click *Load background image* to underlay
-    the ROI with the brain anatomical
-    image.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
-11. [[[[There are several other options under *File* menu. The *Copy to
-    Clipboard* option is very useful, but only available for MS
-    Window\'s version of MATLAB.]{style="mso-fareast-font-family:
-         \"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+1.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Start MATLAB, add a path to
+    </span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+         mso-fareast-font-family:&quot;MS Mincho&quot;">plotroi</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;"> folder in
+    </span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+         mso-fareast-font-family:&quot;MS Mincho&quot;">plscmd</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;"> for *plotroi*
+    tool.</span></span></span></span>
+2.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Type
+    </span></span></span></span><span style="mso-bookmark:
+         _Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;;
+         mso-fareast-font-family:&quot;MS Mincho&quot;">plotroi</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;"> to open the *Information to plot ROI*
+    window.</span></span></span></span>
+3.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">If a flooded image is available, load
+    flooded image and ROI seed location file. Otherwise, click on the
+    radio button for template image, and load it with the ROI seed
+    location file. Then, click *Create Flooded Image File* button. Once
+    the flooded image file has been created, it remains loaded, and the
+    name appears in the *Flooded Image File*
+    box.</span></span></span></span>
+4.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Load bootstrap ratio (compare)
+    file.</span></span></span></span>
+5.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Click *Select ROIs* button to select the
+    ROIs used for the analysis. The initial order will be the same as
+    the order provided in the seed location file. Highlight all ROI
+    names (e.g., drag down with the mouse) and move to the *Selected
+    ROIs* panel using the "&gt;&gt;" button. If your data are not in
+    this order, you can move ROI name using *UP* or *DOWN* button in the
+    *Selected ROIs* panel. The order is critically important. For future
+    analyses, save the selected ROIs to a text file, under the "File"
+    menu. The next time, you can go directly to "File" menu of the
+    "Select ROIs" window and load the saved text file, and the ROIs will
+    be properly selected and in the proper order.
+    <span style="mso-spacerun: yes"> </span>If you modify your analysis
+    (e.g., drop ROIs), saving a separate text file of the new ROI
+    numbers will also save your time.</span></span></span></span>
+6.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Select the LV you would like to see, and
+    input the threshold for the selected LV.</span></span></span></span>
+7.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">If you would like to keep the
+    information you entered, you can click *Save information figure* in
+    the *File* menu to save the data. This can be reloaded for
+    re-plotting by clicking *Load information figure*, and go
+    *Plo*t.</span></span></span></span>
+8.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Before clicking *Plot* button, you can
+    optionally input a title for the plotted
+    ROI.</span></span></span></span>
+9.  <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Once you click the *Plot* button, the
+    plotted ROI figure will be displayed. The numbers at the right side
+    of the color bar stands for the value for the corresponding color.
+    The name of ROI will pop up by clicking an ROI. Minimum and Maximum
+    bootstrap ratio thresholds are updated automatically for each LV. If
+    you want to display two or more LVs using the same upper and lower
+    values (same colormap intensity range), you can change these to your
+    preferred min/max range. Only expansion of the colormaps is allowed.
+    We do not allow the min/max to go below the overall maximum or above
+    the overall minimum. Example: You have 2LVs you want to display
+    side-by-side. LV1 range is +6 to -1; LV2 range is +4 to
+    -4.<span style="mso-spacerun: yes">  </span>They could be displayed
+    on the same scale of +6 to -4, but not +4 to
+    -4.<span style="mso-spacerun: yes">  </span>Re-entering the LV
+    number will reset the minimum and maximum values to the actual
+    values in the bootstrap ratio results.</span></span></span></span>
+10. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">Optionally, if you have a brain
+    anatomical image prepared, you can go to *File* menu and click *Load
+    background image* to underlay the ROI with the brain anatomical
+    image.</span></span></span></span>
+11. <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:
+         &quot;MS Mincho&quot;">There are several other options under
+    *File* menu. The *Copy to Clipboard* option is very useful, but only
+    available for MS Window's version of
+    MATLAB.</span></span></span></span>
 
-[[[ ]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"> </span></span></span>
 
-[[[**[Sample
-data:]{style="mso-fareast-font-family:\"MS Mincho\""}**]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">**<span style="mso-fareast-font-family:&quot;MS Mincho&quot;">Sample
+data:</span>**</span></span></span>
 
-[[[[[ ]{style="mso-spacerun:
-yes"}]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"><span style="mso-spacerun:
+yes"> </span></span></span></span></span>
 
-[[[The sample data below is only for the purpose of illustration the
-usage
-of]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[
-plotroi
-]{style="font-family:\"Courier New\""}tool:]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220">The
+sample data below is only for the purpose of illustration the usage
+of</span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="font-family:&quot;Courier New&quot;">
+plotroi </span>tool:</span></span></span>
 
-[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[[[http://pls.rotman-baycrest.on.ca/source/Plotroi_testdata.zip]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}[[[]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}](http://pls.rotman-baycrest.on.ca/source/Plotroi_testdata.zip)[[[[]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>[<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;">http://pls.rotman-baycrest.on.ca/source/Plotroi\_testdata.zip</span></span></span></span><span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"></span></span></span>](http://pls.rotman-baycrest.on.ca/source/Plotroi_testdata.zip)<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"></span></span></span></span>
 
-[[[[ ]{style="mso-fareast-font-family:\"MS Mincho\""}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"}
+<span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span style="mso-fareast-font-family:&quot;MS Mincho&quot;"> </span></span></span></span>
 
-# [[[[11.[      ]{style="font:7.0pt \"Times New Roman\""}Acknowledgments]{#_Toc349137879}]{style="mso-bookmark:_Toc127613220"}]{style="mso-bookmark:_Toc127613379"}]{style="mso-bookmark:_Toc127765119"} {#acknowledgments style="text-align:justify"}
+# <span style="mso-bookmark:_Toc127765119"><span style="mso-bookmark:_Toc127613379"><span style="mso-bookmark:_Toc127613220"><span id="_Toc349137879">11.<span style="font:7.0pt &quot;Times New Roman&quot;">      </span>Acknowledgments</span></span></span></span>
 
  
 
@@ -4538,167 +4644,168 @@ Shen, and many others who made contribution to this PLS Applications.
 
  
 
-# []{#_Toc127613221}[]{#_Toc127613380}[]{#_Toc127765120}[]{#_Toc349137880}[]{#_References}[[[[12.[      ]{style="font:7.0pt \"Times New Roman\""}]{style="mso-bookmark:_Toc349137880"}]{style="mso-bookmark:_Toc127765120"}]{style="mso-bookmark:_Toc127613380"}]{style="mso-bookmark:_Toc127613221"}[[[[References]{style="mso-bookmark:_Toc349137880"}]{style="mso-bookmark:_Toc127765120"}]{style="mso-bookmark:_Toc127613380"}]{style="mso-bookmark:_Toc127613221"} {#references style="text-align:justify"}
+# <span id="_Toc127613221"></span><span id="_Toc127613380"></span><span id="_Toc127765120"></span><span id="_Toc349137880"></span><span id="_References"></span><span style="mso-bookmark:_Toc127613221"><span style="mso-bookmark:_Toc127613380"><span style="mso-bookmark:_Toc127765120"><span style="mso-bookmark:_Toc349137880">12.<span style="font:7.0pt &quot;Times New Roman&quot;">      </span></span></span></span></span><span style="mso-bookmark:_Toc127613221"><span style="mso-bookmark:_Toc127613380"><span style="mso-bookmark:_Toc127765120"><span style="mso-bookmark:_Toc349137880">References</span></span></span></span>
 
  
 
-[[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;
-mso-ansi-language:FR"}[McIntosh]{lang="FR"
-style="mso-ansi-language:FR"}]{#R1996}[, A. R., F. L. Bookstein, J. V.
-Haxby, C. L. Grady ]{lang="FR" style="mso-ansi-language:FR"}(1996).
-Spatial pattern analysis of functional brain images using Partial Least
-Squares. *[Neuroimage]{lang="FR" style="mso-ansi-language:FR"}*[ 3:
-143-157.]{lang="FR" style="mso-ansi-language:FR"}
+<span id="R1996"><span lang="FR" style="font-family:Symbol;
+mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span><span lang="FR"
+style="mso-ansi-language:FR">McIntosh</span></span><span lang="FR"
+style="mso-ansi-language:FR">, A. R., F. L. Bookstein, J. V. Haxby, C.
+L. Grady </span>(1996). Spatial pattern analysis of functional brain
+images using Partial Least Squares. *<span lang="FR"
+style="mso-ansi-language:FR">Neuroimage</span>*<span lang="FR"
+style="mso-ansi-language:FR"> 3: 143-157.</span>
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}[McIntosh, A. R., N. J.
-Lobaugh, et al. ]{lang="FR" style="mso-ansi-language:FR"}(1998).
-Convergence of neural systems processing stimulus associations and
-coordinating motor responses. *Cerebral Cortex* 8: 648-659.[]{lang="FR"
-style="mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span><span lang="FR" style="mso-ansi-language:FR">McIntosh, A.
+R., N. J. Lobaugh, et al. </span>(1998). Convergence of neural systems
+processing stimulus associations and coordinating motor responses.
+*Cerebral Cortex* 8: 648-659.<span lang="FR"
+style="mso-ansi-language:FR"></span>
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}Lobaugh, N. J., R. West,
-[A. R. McIntosh]{lang="FR" style="mso-ansi-language:FR"} (2001).
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Lobaugh, N. J., R. West, <span lang="FR"
+style="mso-ansi-language:FR">A. R. McIntosh</span> (2001).
 Spatiotemporal analysis of experimental differences in event-related
-potential data with partial least squares. *[Psychophysiology]{lang="FR"
-style="mso-ansi-language:FR"}*[ 38: 517-530.]{lang="FR"
-style="mso-ansi-language:FR"}
+potential data with partial least squares. *<span lang="FR"
+style="mso-ansi-language:FR">Psychophysiology</span>*<span lang="FR"
+style="mso-ansi-language:FR"> 38: 517-530.</span>
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}McIntosh, A. R., W. K.
-Chau, A. B. Protzner (2004). Spatiotemporal analysis of event-related
-fMRI data using partial least squares. *[NeuroImage]{lang="FR"
-style="mso-ansi-language:FR"}*[ 23: 764--775.]{lang="FR"
-style="mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>McIntosh, A. R., W. K. Chau, A. B. Protzner (2004).
+Spatiotemporal analysis of event-related fMRI data using partial least
+squares. *<span lang="FR"
+style="mso-ansi-language:FR">NeuroImage</span>*<span lang="FR"
+style="mso-ansi-language:FR"> 23: 764–775.</span>
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}McIntosh, A. R., N. J.
-Lobaugh (2004). Partial least squares analysis of neuroimaging data:
-applications and advances. *[NeuroImage]{lang="FR"
-style="mso-ansi-language:FR"}*[ 23 *Supplement* 1: S250--263.]{lang="FR"
-style="mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>McIntosh, A. R., N. J. Lobaugh (2004). Partial least
+squares analysis of neuroimaging data: applications and advances.
+*<span lang="FR"
+style="mso-ansi-language:FR">NeuroImage</span>*<span lang="FR"
+style="mso-ansi-language:FR"> 23 *Supplement* 1: S250–263.</span>
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Kovacevic,
-N., H. Abdi, D. Beaton, ADNI, [A. R. McIntosh,]{lang="FR"
-style="mso-ansi-language:FR"} (2013). Revisiting PLS Resampling:
-Comparing Significance vs. Reliability Across Range of Simulations.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Kovacevic, N., H. Abdi, D. Beaton, ADNI, <span lang="FR"
+style="mso-ansi-language:FR">A. R. McIntosh,</span> (2013). Revisiting
+PLS Resampling: Comparing Significance vs. Reliability Across Range of
+Simulations.
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}Herv[é]{lang="FR"
-style="mso-ansi-language:FR"}, A., W. Chin, E. V. Vinzi, G. Russolillo,
-[L. Trinchera,]{lang="FR" style="mso-ansi-language:
-FR"} (2013). *New Perspectives in Partial Least Squares and Related
-Methods*. New York, Springer-Verlag.[]{lang="FR"
-style="mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Herv<span lang="FR" style="mso-ansi-language:FR">é</span>,
+A., W. Chin, E. V. Vinzi, G. Russolillo, <span lang="FR"
+style="mso-ansi-language:
+FR">L. Trinchera,</span> (2013). *New Perspectives in Partial Least
+Squares and Related Methods*. New York, Springer-Verlag.<span lang="FR"
+style="mso-ansi-language:FR"></span>
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Edgington,
-E. S. (1980). *Randomization tests*. New York, Marcel Dekker.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Edgington, E. S. (1980). *Randomization tests*. New York,
+Marcel Dekker.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Efron,
-B. and R. Tibshirani (1985). *The Bootstrap Method for Assessing
-Statistical Accuracy*. Toronto, University of Toronto.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Efron, B. and R. Tibshirani (1985). *The Bootstrap Method
+for Assessing Statistical Accuracy*. Toronto, University of Toronto.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}[Wold,
-S., P. Geladi, et al. ]{lang="FR" style="mso-ansi-language:FR"}(1987).
-Multi-Way Principal Components and PLS Analysis. *Journal of
-Chemometrics* 1: 41-56.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span><span lang="FR" style="mso-ansi-language:FR">Wold, S., P.
+Geladi, et al. </span>(1987). Multi-Way Principal Components and PLS
+Analysis. *Journal of Chemometrics* 1: 41-56.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Streissguth,
-A. P., F. L. Bookstein, et al. (1993). *The enduring effects of prenatal
-alcohol exposure on child development:[ 
-]{style="mso-spacerun: yes"}Birth through seven years, a partial least
-squares solution.* Ann Arbor, Michigan, The University of Michigan
-Press.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Streissguth, A. P., F. L. Bookstein, et al. (1993). *The
+enduring effects of prenatal alcohol exposure on child
+development:<span style="mso-spacerun: yes">  </span>Birth through seven
+years, a partial least squares solution.* Ann Arbor, Michigan, The
+University of Michigan Press.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Efron,
-B. and R. J. Tibshirani (1993). *An introduction to the bootstrap*. New
-York, Chapman & Hall.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Efron, B. and R. J. Tibshirani (1993). *An introduction to
+the bootstrap*. New York, Chapman & Hall.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Milan,
-L. and J. Whittaker (1995). Application of the parametric bootstrap to
-models that incorporation a singular value decomposition. *Royal
-Statistical Society Journal, Series C: Applied Statistics* 44(1): 31-49.
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Milan, L. and J. Whittaker (1995). Application of the
+parametric bootstrap to models that incorporation a singular value
+decomposition. *Royal Statistical Society Journal, Series C: Applied
+Statistics* 44(1): 31-49.
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}[Martin,
-Y. C., C. T. Lin, et al. ]{lang="FR"
-style="mso-ansi-language:FR"}(1995). PLS analysis of distance matrices
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span><span lang="FR" style="mso-ansi-language:FR">Martin, Y.
+C., C. T. Lin, et al. </span>(1995). PLS analysis of distance matrices
 to detect nonlinear relationships between biological potency and
 molecular properties. *J Med Chem* 38(16): 3009-15.
 
-[·[        ]{style="font:7.0pt \"Times New Roman\""}]{lang="FR"
-style="font-family:Symbol;mso-ansi-language:FR"}[Gargallo, R., C. A.
-Sotriffer, et al. ]{lang="FR" style="mso-ansi-language:FR"}(1999).
-Application of multivariate data analysis methods to comparative
-molecular field analysis (CoMFA) data: proton affinities and pKa
-prediction for nucleic acids components. *[J Comput Aided Mol
-Des]{lang="FR" style="mso-ansi-language:FR"}*[ 13(6): 611-23.]{lang="FR"
-style="mso-ansi-language:FR"}
+<span lang="FR"
+style="font-family:Symbol;mso-ansi-language:FR">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span><span lang="FR" style="mso-ansi-language:FR">Gargallo, R.,
+C. A. Sotriffer, et al. </span>(1999). Application of multivariate data
+analysis methods to comparative molecular field analysis (CoMFA) data:
+proton affinities and pKa prediction for nucleic acids components.
+*<span lang="FR" style="mso-ansi-language:FR">J Comput Aided Mol
+Des</span>*<span lang="FR" style="mso-ansi-language:FR"> 13(6):
+611-23.</span>
 
-[·[       
-]{style="font:7.0pt \"Times New Roman\""}]{style="font-family:Symbol"}Good,
-P. (2000). *Permutation tests: A practical guide to resampling methods
-for testing hypotheses*. New York, Springer.
-
- 
+<span style="font-family:Symbol">·<span style="font:7.0pt &quot;Times New Roman&quot;">       
+</span></span>Good, P. (2000). *Permutation tests: A practical guide to
+resampling methods for testing hypotheses*. New York, Springer.
 
  
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+ 
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
 
-[ ]{style="mso-bidi-font-size:12.0pt"}
+<span style="mso-bidi-font-size:12.0pt"> </span>
+
+<span style="mso-bidi-font-size:12.0pt"> </span>
