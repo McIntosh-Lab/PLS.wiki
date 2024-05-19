@@ -1,0 +1,1 @@
+This User's Guide only describes how to display a PLS result file. If you would like to know how to interpret your result, please refer to relevant papers.
