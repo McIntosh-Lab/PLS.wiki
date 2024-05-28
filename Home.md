@@ -3,15 +3,15 @@
 
 [1.     Introduction](https://github.com/McIntosh-Lab/PLS/wiki/Introduction)
 
-[2.     PLS Applications Support](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137820)
+[2.     PLS Applications Support](https://github.com/McIntosh-Lab/PLS/wiki/PLS-Applications-Support)
 
-[3.     System Requirement](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137821)
+[3.     System Requirement](https://github.com/McIntosh-Lab/PLS/wiki/System-Requirement)
 
-[4.     Getting Started](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137822)
+[4.     Getting Started](https://github.com/McIntosh-Lab/PLS/wiki/Getting-Started)
 
-[5.     Session Profile](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137823)
+[5.     Session Profile](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile)
 
-[5.1.      Creating PET sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137824)
+[5.1.      Creating PET sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile)
 
 [5.2.      Creating ERP sessiondata file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137825)
 
