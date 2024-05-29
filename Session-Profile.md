@@ -22,7 +22,7 @@ For PET, Structural MRI, E.R.fMRI and Blocked fMRI data, PLS can use both Aanaly
 All raw data must be properly pre-processed (registered to the same brain template, smoothed with some filters, etc.) prior to using PLS.
 
 
-## Creating PET sessiondata file
+## [Creating PET sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Creating-PET-sessiondata-file)
 
 In PLS start window, click PET button and it will be highlighted. Then click Session Profile for PET data button below, the session window will open ([Figure 2](http://pls.rotman-baycrest.on.ca/UserGuide.htm#figure2)).
 
