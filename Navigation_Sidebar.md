@@ -1,16 +1,17 @@
 * [Home](https://github.com/McIntosh-Lab/PLS/wiki)
+* [Introduction](https://github.com/McIntosh-Lab/PLS/wiki/Introduction)
 * [PLS Applications Suport](https://github.com/McIntosh-Lab/PLS/wiki/PLS-Applications-Support)
 * [System Requirement](https://github.com/McIntosh-Lab/PLS/wiki/System-Requirement)
 * [Getting Started](https://github.com/McIntosh-Lab/PLS/wiki/Getting-Started)
 * [Session Profile](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile)
-  * Creating PET sessiondata file
-  * Creating ERP sessiondata file
-  * Modifying ERP sessiondata file and saving to a different file name
-  * Creating E.R.fMRI sessiondata file
-  * Creating E.R.fMRI sessiondata file with user defined HRF
-  * Creating Blocked fMRI sessiondata file
-  * Creating Structural sessiondata file
-  * Modifying Structural sessiondata file and saving to a different name
+  * [Creating PET sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-pet-sessiondata-file)
+  * [Creating ERP sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-erp-sessiondata-file)
+  * [Modifying ERP sessiondata file and saving to a different file name](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#modifying-erp-sessiondata-file-and-saving-to-a-different-file-name)
+  * [Creating E.R.fMRI sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-erfmri-sessiondata-file)
+  * [Creating E.R.fMRI sessiondata file with user defined HRF](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-erfmri-sessiondata-file-with-user-defined-hrf)
+  * [Creating Blocked fMRI sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-blocked-fmri-sessiondata-file)
+  * [Creating Structural sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-structural-sessiondata-file)
+  * [Modifying Structural sessiondata file and saving to a different name](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#modifying-structural-sessiondata-file-and-saving-to-a-different-name)
 * Run PLS analysis
 * Show PLS Result
   * Displaying PET result file
