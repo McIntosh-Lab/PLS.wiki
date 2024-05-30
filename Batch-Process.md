@@ -98,11 +98,11 @@ As I mentioned above, the easiest way to get batch file for running PLS analysis
 1. Value of result_file keyword is a string for result file name with path information. It **must be listed first** in the analysis batch file.
 2. Values of the first group_files keyword stand for all sessiondata file names for group1. (In E.R.fMRI or Blocked fMRI, each group can contain more than one sessiondata file, and each sessiondata file can have more than one run). Group2 is listed after group1 in sequence for value of the second group_files keyword.
 3. You have 6 PLS analysis option. Set value of pls keyword to 1 if you would like to do _Mean-Centering PLS_; set it to 2 for _Non-Rotated Task PLS_; set it to 3 for _Regular Behav PLS_; set it to 4 for _Multiblock PLS_; set it to 5 for _Non-Rotated Behav PLS_; set it to 6 for _Non-Rotated Multiblock PLS_.
-4. Value of mean_type keyword refers to [mean-centering type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type). It can be _[0 1 2 3]_, and default value is 0.
-5. Value of cormode keyword refers to [correlation mode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode). It can be _[0 2 4 6]_, and default value is 0.
-6. Value of num_perm keyword refers to [number of permutations](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm).
-7. Value of num_split keyword refers to [number of split half](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split) permutations.
-8. Value of num_boot keyword refers to [number of bootstraps](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot).
+4. Value of mean_type keyword refers to mean-centering type. It can be _[0 1 2 3]_, and default value is 0.
+5. Value of cormode keyword refers to correlation mode. It can be _[0 2 4 6]_, and default value is 0.
+6. Value of num_perm keyword refers to number of permutations.
+7. Value of num_split keyword refers to number of split half permutations.
+8. Value of num_boot keyword refers to number of bootstraps.
 9. Value of boot_type keyword refers to bootstrap type. It can be _strat_ or _nonstrat_, and default is _strat_ (Please do not change this value).
 10. Value of clim keyword refers to confidence level of bootstrap test for Behavior (or Multiblock) PLS.
 11. Value of save_data keyword can be either _0_ or _1_. Choose _1_ if you would like to save the stacked datamat; choose _0_ otherwise.
