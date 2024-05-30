@@ -12,52 +12,52 @@
   * [Creating Blocked fMRI sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-blocked-fmri-sessiondata-file)
   * [Creating Structural sessiondata file](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#creating-structural-sessiondata-file)
   * [Modifying Structural sessiondata file and saving to a different name](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile#modifying-structural-sessiondata-file-and-saving-to-a-different-name)
-* Run PLS analysis
-* Show PLS Result
-  * Displaying PET result file
-    * Singular Values Plot
-    * Voxel Intensity Response
-    * Multiple Voxels Extraction
-    * Design LV and Design Scores Plot
-    * Task PLS Brain Scores with Cl
-    * Brain Scores vs Behavior Data Plot
-    * Datamat Correlations Response
-    * Datamat Correlations Plot
-    * Cluster Report
-    * File menu
-  * Displaying Structural MRI result file
-  * Displaying Blocked fMRI result file
-  * Displaying E.R.fMRI result file
-    * [Different slices layout in result window](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137848)
-    * [Response Function Plot vs. Voxel Intensity Response](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137849)
-    * [Temporal Brain Scores Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137850)
-    * [Temporal Brain Correlation Plot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137851)
-    * [Different Datamat Correlations Response window](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137852)
-  * [Displaying ERP result file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137853)
-    * [TOOL menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137854)
-    * [LEGEND menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137855)
-    * [ZOOM menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137856)
-    * [EDIT menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137857)
-    * [VIEW menu](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137858)
-* Seed PLS Analysis
-  * Step-by-Step Procedures
-* Batch Process
-  * [How to write a batch file](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137862)
-  * [Batch file to create E.R.fMRI sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137863)
-  *  Batch file to run E.R.fMRI analysis
-  * [Batch file to create Blocked fMRI sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137865)
-  * [Batch file to run Blocked fMRI analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137866)
-  * [Batch file to create ERP sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137867)
-  * [Batch file to run ERP analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137868)
-  * [Batch file to create PET sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137869)
-  * [Batch file to run PET analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137870)
-  * [Batch file to create Structural sessiondata](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137871)
-  * [Batch file to run Structural analysis](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137872)
-* Appendix
-  * [Appendix A: Test Data Sets](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137874)
-    * [PET Experiment](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137875)
-    * [fMRI Experiment](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137876)
-  * [Appendix B: Command-Line PLS](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137877)
-  * [Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses](http://pls.rotman-baycrest.on.ca/UserGuide.htm#_Toc349137878)
-* Acknowledgments
-* References
+* [Run PLS analysis](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis)
+* [Show PLS Result](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result)
+  * [Displaying PET result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-pet-result-file)
+    * [Singular Values Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#singular-values-plot)
+    * [Voxel Intensity Response](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#voxel-intensity-response)
+    * [Multiple Voxels Extraction](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#multiple-voxels-extraction)
+    * [Design LV and Design Scores Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#design-lv-and-design-scores-plot)
+    * [Task PLS Brain Scores with Cl](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#task-pls-brain-scores-with-ci)
+    * [Brain Scores vs Behavior Data Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#brain-scores-vs-behavior-data-plot)
+    * [Datamat Correlations Response](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#datamat-correlations-response)
+    * [Datamat Correlations Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#datamat-correlations-plot)
+    * [Cluster Report](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#cluster-report)
+    * [File menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#file-menu)
+  * [Displaying Structural MRI result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-structural-mri-result-file)
+  * [Displaying Blocked fMRI result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-blocked-fmri-result-file)
+  * [Displaying E.R.fMRI result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-erfmri-result-file)
+    * [Different slices layout in result window](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#different-slices-layout-in-result-window)
+    * [Response Function Plot vs. Voxel Intensity Response](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#response-function-plot-vs-voxel-intensity-response)
+    * [Temporal Brain Scores Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#temporal-brain-scores-plot)
+    * [Temporal Brain Correlation Plot](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#temporal-brain-correlation-plot)
+    * [Different Datamat Correlations Response window](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#different-datamat-correlations-response-window)
+  * [Displaying ERP result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-erp-result-file)
+    * [TOOL menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#tool-menu)
+    * [LEGEND menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#legend-menu)
+    * [ZOOM menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#zoom-menu)
+    * [EDIT menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#edit-menu)
+    * [VIEW menu](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#view-menu)
+* [Seed PLS Analysis](https://github.com/McIntosh-Lab/PLS/wiki/Seed-PLS-Analysis)
+  * [Step-by-Step Procedures](https://github.com/McIntosh-Lab/PLS/wiki/Seed-PLS-Analysis#step-by-step-procedures)
+* [Batch Process](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process)
+  * [How to write a batch file](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#how-to-write-a-batch-file)
+  * [Batch file to create E.R.fMRI sessiondata](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-create-erfmri-sessiondata)
+  * [Batch file to run E.R.fMRI analysis](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-run-erfmri-analysis)
+  * [Batch file to create Blocked fMRI sessiondata](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-create-blocked-fmri-sessiondata)
+  * [Batch file to run Blocked fMRI analysis](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-run-blocked-fmri-analysis)
+  * [Batch file to create ERP sessiondata](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-create-erp-sessiondata)
+  * [Batch file to run ERP analysis](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-run-erp-analysis)
+  * [Batch file to create PET sessiondata](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-create-pet-sessiondata)
+  * [Batch file to run PET analysis](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-run-pet-analysis)
+  * [Batch file to create Structural sessiondata](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-create-structural-sessiondata)
+  * [Batch file to run Structural analysis](https://github.com/McIntosh-Lab/PLS/wiki/Batch-Process#batch-file-to-run-structural-analysis)
+* [Appendix](https://github.com/McIntosh-Lab/PLS/wiki/Appendix)
+  * [Appendix A: Test Data Sets](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#appendix-a-test-data-sets)
+    * [PET Experiment](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#pet-experiment)
+    * [fMRI Experiment](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#fmri-experiment)
+  * [Appendix B: Command-Line PLS](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#appendix-b-command-line-pls)
+  * [Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#appendix-c-plot-bootstrap-results-for-region-of-interest-roi-analyses)
+* [Acknowledgments](https://github.com/McIntosh-Lab/PLS/wiki/Acknowledgments)
+* [References](https://github.com/McIntosh-Lab/PLS/wiki/References)
