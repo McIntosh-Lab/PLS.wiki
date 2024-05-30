@@ -13,4 +13,4 @@ We can use correlation between datamat value from a seed voxel and entire brain 
 3. Check the extracted values. If it is all the same for certain column, please remove the entire column. For example, for E.R.fMRI, the baseline lag (lag0) usually contains all 0, and it should be removed.
 4. Start _Run PLS Analysis_ window. Add the same datamats and select the same conditions as you did to create the above result file.
 5. Choose _Regular Behav PLS_ option. Click _Load behavior data_ button, and load the behavior data in format A (including all subjects in all groups). If there is any column (specified by _Behavior Name_) containing the same Behavior Data value across all rows in the edit window, that column should be removed.
-6. Enter the number of Permutation / Bootstrap (optional), and click Run to run Seed PLS Analysis.
+6. Enter the number of Permutation / Bootstrap (optional), and click _Run_ to run Seed PLS Analysis.
