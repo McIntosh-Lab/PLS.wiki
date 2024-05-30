@@ -151,7 +151,7 @@ It is very similar to Batch file to create ERP sessiondata. Since PET does not u
 ## Batch file to run PET analysis
 It is very similar to Batch file to run ERP analysis. The only difference would be that all the file names containing ERP are now replaced by PET.
 
-##Batch file to create Structural sessiondata
+## Batch file to create Structural sessiondata
 It is very similar to Batch file to create PET sessiondata. Here are the differences:
 
 1. Since Structural module cannot use threshold, a pre-defined brain region image file must be used for brain_region keyword.
