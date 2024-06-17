@@ -1,4 +1,4 @@
-Instead of using mouse click, messages can also be loaded from a batch file and sent automatically to GUI interface in batch. The first advantage of the batch process is that it dramatically reduces the Human-Computer Interactions. So, you can issue batches at the end of a day, and the computer will create all the sessiondata files one by one and run all the analysis for you. When you come back next day, a PLS result file is ready for you to display. The second advantage is that it is very easy to modify a batch file to re-create a sessiondata file or re-run an analysis. The third advantage is that the sessiondata files and result files that are generated from batch files are fully compatible with those that are generated from GUI interface. The only disadvantage is that batch files must be checked carefully, especially when you want to run batch overnight.
+Instead of using the mouse, messages can also be loaded from a batch file and sent automatically to the GUI as a batch. The first advantage of the batch process is that it dramatically reduces Human-Computer Interactions. You can issue batches at the end of a day, and the computer will create all sessiondata files in sequence and run the analysis. When you come back next day, a PLS result file will be ready. The second advantage is that it is very easy to modify a batch file to re-create a sessiondata file or re-run an analysis. The third advantage is that the sessiondata files and result files that are generated from batch files are fully compatible with those that are generated from the GUI. The only disadvantage is that batch files must be checked carefully, especially when you want to run batches unattended.
 
 ## How to write a batch file
 In order to create datamats or run analyses in batch, you will first need to prepare corresponding batch files. Batch files are simply text files, and we will discuss them in detail in the following sections.
@@ -62,7 +62,7 @@ batch_plsgui batch_demo_fmri_data3.txt
 
 batch_plsgui batch_demo_fmri_analysis.txt
 
-The easiest way to get started is to copy a demo batch file that comes with PLS Applications, and then modify it based on your scenario:
+The easiest way to get started is to copy a demo batch file from PLS Applications, and then modify it based on your scenario:
 1. Go to plsgui folder in PLS Applications. If you don't know where it is, you can type which plsgui in MATLAB command window to locate the path.
 2. Search batch_demo_MODULE* for MODULE related batch files. e.g. batch_demo_erp* is for ERP related batch files. batch_demo_erp_data1.txt is for creating ERP sessiondata file for group1; batch_demo_erp_analysis.txt is for running ERP analysis.
 3. Copy all related batch files to your working folder that you prepare to keep the result. You may remember that result file must be kept in the same folder as sessiondata files and batch files that are used when creating the result.
