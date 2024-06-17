@@ -81,16 +81,16 @@ In order to run pls_analysis, the following input variables must be assigned pro
 6. Non-Rotated Multiblock PLS
 
 If it is not specified, program will use default value 1.
-   * [num_perm](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_perm): If specified and num_perm > 0, PLS will run permutation test with num_perm amount of samples; otherwise, num_perm will use default value 0, and program will not run permutation test.
+   * [num_perm](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis): If specified and num_perm > 0, PLS will run permutation test with num_perm amount of samples; otherwise, num_perm will use default value 0, and program will not run permutation test.
    * **is_struct**: If it is not specified, is_struct will use default value 0. If specified and is_struct = 1, PLS will not permute conditions within a group. You only need to specify it when you run Non-Behavior Structure PLS and the segmented data is used.
-   * [num_split](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_split): If specified and num_split > 0, PLS will run additonal loops for splithalf reliability test; otherwise num_split will take default value 0, and program will not run splithalf.
-   * [num_boot](http://pls.rotman-baycrest.on.ca/UserGuide.htm#num_boot): If specified and num_boot > 0, PLS will run bootstrap test with num_boot amount of samples; otherwise, num_boot will use default value 0, and program will not run bootstrap test.
+   * [num_split](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis): If specified and num_split > 0, PLS will run additonal loops for splithalf reliability test; otherwise num_split will take default value 0, and program will not run splithalf.
+   * [num_boot](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis): If specified and num_boot > 0, PLS will run bootstrap test with num_boot amount of samples; otherwise, num_boot will use default value 0, and program will not run bootstrap test.
    * **clim**: Confidence level between 0 and 100. If not specified, program will use default value 95.
    * **bscan**: In Multiblock PLS, you can specify a subset of conditions that are used in multiblock PLS behav block. e.g., bscan=[1 3] for 4 conditions. If it is not specified, it means that all the conditions are selected. Using the above example, bscan is equivalent to [1 2 3 4] for 4 conditions. This option can be applied to method 4 and 6.
    * **stacked_designdata**: If you are choosing Non-Rotated Task PLS, Non-Rotated Behavior PLS, or Non-Rotated Multiblock PLS, you have to specify this 2-D numerical matrix.
    * **stacked_behavdata**: If you are choosing any Behavior PLS or Multiblock PLS, you have to specify this 2-D numerical matrix.
-   * [meancentering_type](http://pls.rotman-baycrest.on.ca/UserGuide.htm#meancentering_type): Type of meancentering. If it is not specified, program will use default value 0. This option can be applied to method 1, 2, 4, and 6.
-   * [cormode](http://pls.rotman-baycrest.on.ca/UserGuide.htm#cormode): correaltion mode determines correlation type to analyze. If it is not specified, program will use default value 0. This option can be applied to method 3, 4, 5, and 6.
+   * [meancentering_type](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis): Type of meancentering. If it is not specified, program will use default value 0. This option can be applied to method 1, 2, 4, and 6.
+   * [cormode](https://github.com/McIntosh-Lab/PLS/wiki/Run-PLS-analysis): correaltion mode determines correlation type to analyze. If it is not specified, program will use default value 0. This option can be applied to method 3, 4, 5, and 6.
    * **boot_type**: It can be strat or nonstrat, and default is strat (Please do not change this value).
 
 Once the input variables are prepared, you can run PLS analysis with the following command:
