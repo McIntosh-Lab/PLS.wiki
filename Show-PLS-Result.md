@@ -259,7 +259,7 @@ Figure 34
 
  
 
-Lag stands for scan in temporal window, which starts from 0. Lag is displayed on Y-axis, and each row displays all the slices that are selected. This is very different from Blocked fMRI or PET display, which do not have lag information. In Blocked fMRI and PET result widnow, all slices are displayed row by row.
+Lag stands for scan in temporal window, which starts from 0. Lag is displayed on Y-axis, and each row displays all the slices that are selected. This is very different from Blocked fMRI or PET display, which do not have lag information. In Blocked fMRI and PET result window, all slices are displayed row by row.
 
  
 
@@ -299,7 +299,7 @@ For Behavior PLS or Multiblock PLS, there is a submenu under _Windows_ menu for 
 
 
 ### Different Datamat Correlations Response window
-_Datamat Correlations Response_ window in E.R.fMRI plots the correlations between behavior data and datamats of a clicked voxel for the entire temporal window. Its counterpart in Blocked fMRI and PET does not have time series information. The appearance and usage of _Datamat Correlations Response_ window is very similar to the _Temporal Brain Correlation Plot_ window. However, it opens behind the result window. If you click anywhere of the brain in result window, correlation value for the entire temporal window at XYZ will be plotted.
+_Datamat Correlations Response_ window in E.R.fMRI plots the correlations between behavior data and datamats of a clicked voxel for the entire temporal window. Its counterpart in Blocked fMRI and PET does not have time series information. The appearance and usage of _Datamat Correlations Response_ window is very similar to the _Temporal Brain Correlation Plot_ window. However, it opens behind the result window. If you click anywhere on the brain in result window, correlation value for the entire temporal window at XYZ will be plotted.
 
 ## Displaying ERP result file
 The way to display ERP result file is much different from the way to display Blocked fMRI, E.R.fMRI, or PET result file.
@@ -395,7 +395,7 @@ If you only want to plot some of those electrodes, you can open _Plot Detail_ wi
 
  
 
-In _Plot Detail_ window ([Figure 37](https://github.com/McIntosh-Lab/PLS/assets/131815768/3aeb3a8b-a227-4046-a2df-e9f3fa2f13fa)), it only displays the waveforms of the selected electrodes, with detail grid and units. If you click on any waveform, an pink information box that contains wave name, channel name, X & Y locations will be popped up.
+In _Plot Detail_ window ([Figure 37](https://github.com/McIntosh-Lab/PLS/assets/131815768/3aeb3a8b-a227-4046-a2df-e9f3fa2f13fa)), it only displays the waveforms of the selected electrodes, with detail grid and units. If you click on any waveform, a pink information box that contains wave name, channel name, X & Y locations will be popped up.
 
  
 
@@ -408,7 +408,7 @@ Figure 37
 
  
 
-It looks like _Plot Detai_l window with two more menus: _Response Plot_ and _Multiple Extraction_, and you can plot the response of datamat value and extract multiple time points from this window.
+It looks like _Plot Detail_ window with two more menus: _Response Plot_ and _Multiple Extraction_, and you can plot the response of datamat value and extract multiple time points from this window.
 
  
 
