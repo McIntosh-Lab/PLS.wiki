@@ -45,7 +45,7 @@ Figure 23
 Click _Singular Values Plot under Windows_ menu, and the _Singular Value Plot_ window will open (blue bar). If the value is very low for certain LVs, you may want to discard those LVs. If permutation test is included, you can also check whether those LVs are trustable by plotting the permuted singular value. Click _Permuted Singular Values_ under _View_ menu of _Singular Value Plot_ window, _Permuted Singular Plot_ window will open (red bar). It is the probability of those permuted singular values that are greater than the observed singular values. If the chances that permuted singular values are greater than the observed singular values are very high for certain LVs, you may also want to discard those LVs.
 
 ### Voxel Intensity Response
-To view voxel values in the created datamat, click _Voxel Intensity Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere of the brain in result window, voxel value in the location that is specified by XYZ will be plotted ([Figure 24](https://github.com/McIntosh-Lab/PLS/assets/131815768/84130abb-9125-401b-87a6-b5ce82ef6561)).
+To view voxel values in the created datamat, click _Voxel Intensity Response_ under _Windows_ menu, and the response window will open behind the result window. If you click anywhere on the brain in the result window, the voxel value in the location that is specified by XYZ will be plotted ([Figure 24](https://github.com/McIntosh-Lab/PLS/assets/131815768/84130abb-9125-401b-87a6-b5ce82ef6561)).
 
  
 
@@ -56,7 +56,7 @@ Figure 24
 
  
 
-Different subjects can be distinguished by legend mark. Subject average for each condition is provided in bar graph. If you have more than one datamat, select the datamat that you would like to watch from the _Datamat_ selection box.
+Different subjects can be distinguished by legend marks. Subject average for each condition is provided in the bar graph. If you have more than one datamat, select the datamat that you would like to watch from the _Datamat_ selection box.
 
  
 
@@ -69,7 +69,7 @@ You can use average intensity of the neighborhood voxels for intensity of the cl
 3. The clustered voxels of the current view. (Cluster mask of BrainLV View is different from that of Bootstrap View).
  
 
-Do not set neighborhood size unnecessary large, because the maximum number of neighborhood voxels is equal to the cubic of  (SIZE * 2 + 1). e.g. Neighborhood Size 1 could have a neighborhood of 27, and Neighborhood Size 3 could have a neighborhood of 343, etc.
+Do not set neighborhood size unnecessarily large, because the maximum number of neighborhood voxels is equal to the cubic of  (SIZE * 2 + 1). e.g. Neighborhood Size 1 could have a neighborhood of 27, and Neighborhood Size 3 could have a neighborhood of 343, etc.
 
 ### Multiple Voxels Extraction
 To extract voxel values from created datamats to a text file, you should prepare a voxel location text file in advance. This file contains XYZmm positions. It must be voxel location with unit in millimeter, instead of absolute voxel location XYZ. One row stands for each voxel, XYZmm are separated by spaces, like:
@@ -121,7 +121,7 @@ Figure 26
 For Behavior PLS or Multiblock PLS, the following submenu will also be available under _Windows_ menu: _Brain Scores vs. Behavior Data Plot, Datamat Correlations Response_, and _Datamat Correlations Plot_.
 
 ###   Brain Scores vs. Behavior Data Plot
-Click _Brain Scores vs. Behavior Data Plot_ submenu will start with the _Brain Scores Plot_ window ([Figure 27](https://github.com/McIntosh-Lab/PLS/assets/131815768/47364eaf-46a0-4883-8b36-5552626096f1)).
+Clicking _Brain Scores vs. Behavior Data Plot_ submenu will start with the _Brain Scores Plot_ window ([Figure 27](https://github.com/McIntosh-Lab/PLS/assets/131815768/47364eaf-46a0-4883-8b36-5552626096f1)).
 
  
 
@@ -147,7 +147,7 @@ Figure 28
 
  
 
-Click _Show Correlation Plot_ under _Plot_ menu will display the correlation bar. It reflects the correlations between behavior data and brain scores. If bootstrap test is included, correlation bar will come with an error bar specified by upper and lower error range for the correlation. You can also select different groups and LVs in the same way above. Click _Show Correlation Overview_ under _Plot_ menu to view a correlation bar that includes all groups and conditions with all behavior measures ([Figure 29](https://github.com/McIntosh-Lab/PLS/assets/131815768/cb1533c8-daed-47b0-9280-c66a12554232)).
+Clicking _Show Correlation Plot_ under _Plot_ menu will display the correlation bar. It reflects the correlations between behavior data and brain scores. If bootstrap test is included, the correlation bar will come with an error bar specified by the upper and lower error range for the correlation. You can also select different groups and LVs in the same way above. Click _Show Correlation Overview_ under _Plot_ menu to view a correlation bar that includes all groups and conditions with all behavior measures ([Figure 29](https://github.com/McIntosh-Lab/PLS/assets/131815768/cb1533c8-daed-47b0-9280-c66a12554232)).
 
  
 
@@ -192,11 +192,11 @@ Figure 32
 Instead of selecting a group name from selection box, you need to enter a group ID, which is ordered sequentially, in _Group Index_ field. Parameters in _Datamat Correlation_s frame below that are merely for display purposes. Only those voxels with values that are above the _Threshold_ (and _BS Threshold_ if bootstrap test is included) will be displayed. Voxel's datamat correlation value is referred by to its color.
 
 ### Cluster Report
-We define it as a cluster if there are at lease N voxels connected together (5 voxels by default), and we call the one with the highest value as peak voxel. If the distance between the peak voxels of any two clusters is too close (10 mm by default), they will be treated as one cluster. _Report_ menu provides you with capabilities of creating and loading a cluster report. You can also click _Set Cluster Report Options_ under _Report_ menu to change the default setting. Don't change _Origin location_ field unless you have a good reason.
+We define it as a cluster if there are at lease N voxels connected together (5 voxels by default), and we call the one with the highest value a peak voxel. If the distance between the peak voxels of any two clusters is too close (10 mm by default), they will be treated as one cluster. _Report_ menu provides you with capabilities of creating and loading a cluster report. You can also click _Set Cluster Report Options_ under _Report_ menu to change the default setting. Don't change _Origin location_ field unless you have a good reason.
 
  
 
-The accuracy of cluster report also depends on the recursion limitation of the MATLAB on your computer. Because of this recursion limit, you may encounter active voxels in the same cluster are separated into two or more clusters, some active cluster are not listed, the result of cluster report are different from one computer (or MATLAB version) to the other. Please refer to the FAQ.txt for more details.
+The accuracy of cluster report also depends on the recursion limitation of the MATLAB on your computer. Because of this recursion limit, you may encounter active voxels in the same cluster are separated into two or more clusters, some active clusters are not listed, the result of cluster report are different from one computer (or MATLAB version) to the other. Please refer to the FAQ.txt for more details.
 
  
 
@@ -239,10 +239,10 @@ _Save Current Display to IMG files_ saves the result image that is currently dis
 _Save the BLV (or BSR) result to IMG files_ saves the result values (either Brain LV or Bootstrap Ratio) that are currently displayed to image files.
 
 ## Displaying Structural MRI result file
-The way to display a Structural MRI result file is the same as the way to display a PET result file.
+The way to display a Structural MRI result file is the same as the way to display a [PET result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-pet-result-file).
 
 ## Displaying Blocked fMRI result file
-The way to display a Blocked fMRI result file is the same as the way to display a PET result file.
+The way to display a Blocked fMRI result file is the same as the way to display a [PET result file](https://github.com/McIntosh-Lab/PLS/wiki/Show-PLS-Result#displaying-pet-result-file).
 
 ## Displaying E.R.fMRI result file
 The way to display an E.R.fMRI result file is a little bit different from the way to display a PET or a Blocked fMRI result file. Here are the differences:
