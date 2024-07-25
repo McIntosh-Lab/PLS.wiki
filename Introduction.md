@@ -14,8 +14,4 @@ If you would like to use GUI interface, path to plsgui folder must be manually a
 
  
 
-PLS Applications are zipped into Pls.zip file, and can be downloaded from the [Download Files](http://pls.rotman-baycrest.on.ca/source) web page.
-
- 
-
 This User Guide only intends to show _HOW_ to use PLS Applications for those users who have already understood the PLS method. If PLS is new to you and you want to know WHY PLS Applications are designed this way, please refer to the [relevant articles](https://github.com/McIntosh-Lab/PLS/wiki/References) listed at the bottom.
