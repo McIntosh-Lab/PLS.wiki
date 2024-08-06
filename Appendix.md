@@ -1,7 +1,7 @@
 ## Appendix A: Test Data Sets
 The subjects' data below is only for the purpose of illustrating the usage of PLS applications:
 
-http://pls.rotman-baycrest.on.ca/source/Testdata.zip
+[Download Testdata.zip (77.6 MB)](https://1sfu-my.sharepoint.com/:u:/g/personal/ksa203_sfu_ca/EV9A3YAu-ItBjV4hBczHiysBJvs1iu7b7ncmzphl9tbkzQ?e=TArVVg)
 
 After unzip the above data, go to the unzipped "Testdata" folder and launch MATLAB from there. Follow the instructions below for the experiments.
 
