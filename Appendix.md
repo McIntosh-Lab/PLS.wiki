@@ -170,7 +170,7 @@ save -ascii my_compare.txt result.boot_result.compare_u
 **Sample data:**
 The sample data below is only for the purpose of illustration the usage of plotroi tool:
 
-http://pls.rotman-baycrest.on.ca/source/Plotroi_testdata.zip
+[Download Plotroi_testdata.zip (51 MB)](https://1sfu-my.sharepoint.com/:u:/g/personal/ksa203_sfu_ca/EWkE6XABxwRMjNkiHwIA9zsBSzQU8pIEiLdFmXQTC650Mg?e=I45wv3)
 
 
 
