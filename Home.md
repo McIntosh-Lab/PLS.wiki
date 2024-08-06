@@ -10,7 +10,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
 Check out the [FAQ](https://github.com/McIntosh-Lab/PLS/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/PLS/discussions) if you need help.
 
 ## Papers
-Journal articles to support this package can be found here.
+Journal articles to support this package can be found [here](https://1sfu-my.sharepoint.com/:f:/g/personal/ksa203_sfu_ca/EqybXd8ToFBEqSDqSQb_s8EBspxrbGZbew7R6Lu4rU-koA?e=vdF3M1).
 
 ## PLS Wiki Outline
 
