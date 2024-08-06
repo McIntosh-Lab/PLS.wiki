@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/McIntosh-Lab/PLS/wiki)
 * [User Guide for PLS Applications](https://github.com/McIntosh-Lab/PLS/wiki/User-Guide)
-  * [Introduction](https://github.com/McIntosh-Lab/PLS/wiki/Introduction)
   * [PLS Applications Support](https://github.com/McIntosh-Lab/PLS/wiki/PLS-Applications-Support)
   * [System Requirement](https://github.com/McIntosh-Lab/PLS/wiki/System-Requirement)
   * [Getting Started](https://github.com/McIntosh-Lab/PLS/wiki/Getting-Started)
