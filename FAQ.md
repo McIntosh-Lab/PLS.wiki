@@ -1,48 +1,51 @@
-	Frequently Asked Question for PLS Applications
-	==============================================
+Frequently Asked Question for PLS Applications:
 
-Q:	Why the figures in UserGuide.htm cannot be displayed?
+* [Besides GUI interface, how can I get meaningful information]
+* [Can I enter decimal number in "Onsets" field for MRI study?]
+* [How many LVs do I have?]
+* [Which side is the left side of my image?]
+* [Can I use ANALYZE image with different orientation?]
+* [Can I use a 4D NIfTI or ANALYZE image?]
+* [Does PLS support ANT average binary data?]
+* [In my MEG data, the number of channels and their corresponding names do not match up with any of the pre-specified system. How can I read in my data when channel configuration and names	do not match?]
+* [I wrote a batch file to create fMRI datamat. I have five conditions and two runs. Since I set "across_run" keyword to "0" (merging data within each run), I will have ten conditions. I listed all 10 after 10 "cond_name" keywords. When I run the batch, I got error message saying "Index exceeds matrix dimensions".]
+* [What should be the content of input file for "multiple voxel extraction"? I created a text file with 1 XYZ coordinate per row. However, I keep getting an error message.]
+* [When I use the multiple voxel extraction, does it output the	baseline-adjusted values or the raw image values?]
+* [I would like to get intensity values at particular coordinates from the raw image. How do I load image and extract the voxel	intensity from XYZmm file?]
+* [In E.R.fMRI and Blocked fMRI datamat create window, what does the "Normalize data with ref.scans" check box mean?]
+* [I have completed a group analysis with 7 subjects under 3 conditions (positive, negtive and neutral) using Non-Rotated Task PLS. When showing the result, how could I find the the values of latent vectors for design contrast?]
+* [In my result the "Brain LV" view is very different from the "Bootstrap Ratio" view with default threshold, and which view do I prefer to support my experiment result?]
+* [I have more than one runs in my MRI study. However, for some	runs, I do not have all the conditions. How should I fill out the onset field?]
+* [Why the results I obtained using Matlab 7 cannot be loaded under earlier version of Matlabs?]
+* [I got "divide by zero" error when I tried to run Behavior PLS analysis, while there is no error when I ran task PLS.]
+* [Is there any restriction on file name?]
+* [When I opened the result file, it crashed and told me that the datamat file was unable to open. But I checked and the datamat files are there in my datamat directory.]
+* [When I add or edit subject directory for ERP and PET, I saw an edit box called "Number of character for subject initial". What should I enter?]
+* [I received a "Subject file name convention is not consistent" message when I try to edit a subject. However, all my subject file name convention are consistent. Is this a bug?]
+* [All my subject files have consistent naming convention, and I also input the correct length in the "Number of Characters for	subject initial" box. Why the "File names are the same across subjects" checkbox is grayed?]
+* [Does the letter case of the data file name matter?]
+* [I made some changes, but it disappeared. Why?]
+* [After deselect the conditions, why the behavior data I loaded before running analysis get lost?]
+* [When I generate fMRI datamat, I got something like this: Scans 147 for the condition 3 of run1 are not included due to out of bound. Do you have any idea what this means?]
+* [What is the lag number? Is there anywhere I can enter lag values?]
+* [I literarily counted those active voxels, why are they not listed in PLS cluster report? The two clusters in the cluster report are within the same cluster, why PLS separate them into two different clusters? The result of cluster report on one computer is totally different from the cluster report from the other one, but I have the same result file, and the same threshold. Why do I get the different results?]
 
-A:	Those figures are stored in our website, you need to connect
-	to internet in order to view them. If you still have problem
-	to view the figures, please check the webpage address of the
-	User Guide for PLS Applications. Make sure it is:
-
-	http://pls.rotman-baycrest.on.ca/UserGuide.htm
 
 
-Q:	Besides GUI interface, how can I get meaningful information 
-	directly from PLS result file (i.e. *result.mat)?
-
-A:	In "result" structure variable, there is a field called
-	"field_descrip", which is a mapping list between all the
-	field names in result variable and their meaningful names.
 
 
-Q:	Can I enter decimal number in "Onsets" field for MRI study?
+### Besides GUI interface, how can I get meaningful information directly from PLS result file (i.e. *result.mat)?
 
-A:	Yes, you can. However, since the smallest unit is a scan (i.e.
-	1 TR), the PLS application will round your decimal number to 
-	integer.
+In "result" structure variable, there is a field called	"field_descrip", which is a mapping list between all the field names in result variable and their meaningful names.
 
-	If you selected "Use HRF instead of Block length", we adopted
-	some feature from SPM. Instead of only using 1 time bin, SPM 
-	increases the Microtime resolution 16 times. This may bring 
-	some benefit if you input decimal onset time directly, though
-	eventually the length of convolved onsets is still the number 
-	of scans (i.e. one scan is still the smallest unit). If you 
-	input decimal onset time directly, please make sure that your 
-	slices must be in sequential order rather than interleaved 
-	order. Also, please make sure that your slices must be in 
-	ascending order (i.e. 1st slice is at bottom) instead of 
-	descending order or rounding order. Otherwise, you must enter 
-	integer for the onset time.
 
-	For all other fMRI PLS, since they are either based on 
-	temporal window or block length, there is no chance to take 
-	decimal onset time. If you do input decimal onsets, they will
-	be rounded to the bottom slice using "round" function (before
-	Feb 24, 2011, they were rounded using "floor" function).
+### Can I enter decimal number in "Onsets" field for MRI study?
+
+Yes, you can. However, since the smallest unit is a scan (i.e. 1 TR), the PLS application will round your decimal number to integer.
+
+If you selected "Use HRF instead of Block length", we adopted some feature from SPM. Instead of only using 1 time bin, SPM increases the Microtime resolution 16 times. This may bring some benefit if you input decimal onset time directly, though eventually the length of convolved onsets is still the number of scans (i.e. one scan is still the smallest unit). If you input decimal onset time directly, please make sure that your slices must be in sequential order rather than interleaved order. Also, please make sure that your slices must be in ascending order (i.e. 1st slice is at bottom) instead of descending order or rounding order. Otherwise, you must enter integer for the onset time.
+
+For all other fMRI PLS, since they are either based on temporal window or block length, there is no chance to take decimal onset time. If you do input decimal onsets, they will be rounded to the bottom slice using "round" function (before Feb 24, 2011, they were rounded using "floor" function).
 
 
 Q:	How many LVs do I have?
