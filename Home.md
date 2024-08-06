@@ -16,7 +16,6 @@ Journal articles to support this package can be found here.
 
 * [Home](https://github.com/McIntosh-Lab/PLS/wiki)
 * [User Guide for PLS Applications](https://github.com/McIntosh-Lab/PLS/wiki/User-Guide)
-  * [PLS Applications Support](https://github.com/McIntosh-Lab/PLS/wiki/PLS-Applications-Support)
   * [System Requirement](https://github.com/McIntosh-Lab/PLS/wiki/System-Requirement)
   * [Getting Started](https://github.com/McIntosh-Lab/PLS/wiki/Getting-Started)
   * [Session Profile](https://github.com/McIntosh-Lab/PLS/wiki/Session-Profile)
