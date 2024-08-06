@@ -9,6 +9,8 @@ To search for content in our codebase, wiki, or discussions, enter the following
 ## Need help?
 Check out the [FAQ](https://github.com/McIntosh-Lab/PLS/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/PLS/discussions) if you need help.
 
+## Papers
+Journal articles to support this package can be found here.
 
 ## PLS Wiki Outline
 
