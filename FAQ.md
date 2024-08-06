@@ -1,7 +1,7 @@
 Frequently Asked Question for PLS Applications:
 
-* [Besides GUI interface, how can I get meaningful information]
-* [Can I enter decimal number in "Onsets" field for MRI study?]
+* [Besides GUI interface, how can I get meaningful information directly from PLS result file (i.e. *result.mat)?](https://github.com/McIntosh-Lab/PLS/wiki/FAQ#besides-gui-interface-how-can-i-get-meaningful-information-directly-from-pls-result-file-ie-resultmat)
+* [Can I enter decimal number in "Onsets" field for MRI study?](https://github.com/McIntosh-Lab/PLS/wiki/FAQ#can-i-enter-decimal-number-in-onsets-field-for-mri-study)
 * [How many LVs do I have?]
 * [Which side is the left side of my image?]
 * [Can I use ANALYZE image with different orientation?]
