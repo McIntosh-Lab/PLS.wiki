@@ -78,235 +78,157 @@ If your raw image is in ANALYZE format, PLS will display whatever orientation in
 Yes. A new feature has been added to the version of Oct. 29 in 2004. This allows people to use ANALYZE images in any orientation for PET, Structural, E.R.fMRI and Blocked fMRI. 	In "Create Datamat" window, a new button named "Check image orientation" is added beside the "Create" button. Once you click this button, the 3 Cardinal Plane View of one of the subject images will be displayed in the "Change Image Orientation" window, and you can re-orient it by click the "Re-orient" button. Once you click the "Re-orient" button, it will ask you to input the orientation of the CURRENT DISPLAYED image. After done, the PLS will display the image in RAS orientation. i.e. from Left to Right on X axes, from posterior to Anterior on Y axes, and from Inferior to Superior on Z axes.
 
 
-Q:	Can I use a 4D NIfTI or ANALYZE image?
+### Can I use a 4D NIfTI or ANALYZE image?
 
-A:	Yes. For E.R.fMRI or Blocked fMRI modules, you can use a 4D 
-	image directly. For other modules, all you have to do is to 
-	run a small program called "expand_nii_scan.m" under command 
-	promot, and expand all the 3D scans in that 4D image into a 
-	directory.
+Yes. For E.R.fMRI or Blocked fMRI modules, you can use a 4D image directly. For other modules, all you have to do is to run a small program called "expand_nii_scan.m" under command promot, and expand all the 3D scans in that 4D image into a directory.
 
 
-Q:	Does PLS support ANT average binary data?
+### Does PLS support ANT average binary data?
 
-A:	Yes. The "load_ant.m" program in PLS is based on openlib
-	library "cntopenlib.zip" and other information in "avr.txt" 
-	file that are released by ANT technical support. 
+Yes. The "load_ant.m" program in PLS is based on openlib library "cntopenlib.zip" and other information in "avr.txt" file that are released by ANT technical support. 
 
-	Since January 2004, ANT's average data file has been changed,
-	and the history section is included in its header. This info
-	is not included in the "cntopenlib.zip"; however, it is in the
-	"avr.txt" file released by ANT's support people.
+Since January 2004, ANT's average data file has been changed, and the history section is included in its header. This infois not included in the "cntopenlib.zip"; however, it is in the "avr.txt" file released by ANT's support people.
 
-	Some people used "avr2asc" provided by ANT's EEProbe_3.3.120 
-	to convert ANT's average data to plain text file. However, the
-	disadvantage is that the "avr2asc" only supports new version
-	of ANT's average data on Linux and Mac platforms, and does not
-	work under MATLAB.
+Some people used "avr2asc" provided by ANT's EEProbe_3.3.120 to convert ANT's average data to plain text file. However, the disadvantage is that the "avr2asc" only supports new version of ANT's average data on Linux and Mac platforms, and does not work under MATLAB.
 
-	Other programs relied on their "cntopenlib.zip" (e.g. Robert
-	Oostenveld's "read_eep_avr" that is used by EEGLAB) can only
-	support old version, and they are compiled in mex or dll file.
-	You must first use "avrstrip" in EEProbe_3.3.120 to convert 
-	your new version of ANT's average data to old version before
-	you can use "read_eep_avr" to load them.
+Other programs relied on their "cntopenlib.zip" (e.g. Robert Oostenveld's "read_eep_avr" that is used by EEGLAB) can only support old version, and they are compiled in mex or dll file. You must first use "avrstrip" in EEProbe_3.3.120 to convert your new version of ANT's average data to old version before you can use "read_eep_avr" to load them.
 
-	My "load_ant.m" is the only explicit .m program so far (April
-	2007) that supports both old & new versions of ANT's average
-	data file on any platform.
+My "load_ant.m" is the only explicit .m program so far (April 2007) that supports both old & new versions of ANT's average data file on any platform.
 
 
-Q:	In my MEG data, the number of channels and their corresponding
-	names do not match up with any of the pre-specified system. 
-	How can I read in my data when channel configuration and names
-	do not match?
+### In my MEG data, the number of channels and their corresponding names do not match up with any of the pre-specified system. How can I read in my data when channel configuration and names	do not match?
 
-A:	Up to this version (5.0704231) We only have 4 scalp electrode
-	location systems in PLS. They are the ones that we are using
-	most frequently. There is a way to add any system by yourself,
-	as long as you know the channel names with their corresponding
-	x and y locations. Because PLS will normalize the locations to
-	Xmin/Xmax and Ymin/Ymax, you don't need to worry about the 
-	exact locations.
+Up to this version (5.0704231) We only have 4 scalp electrode location systems in PLS. They are the ones that we are using most frequently. There is a way to add any system by yourself, as long as you know the channel names with their corresponding x and y locations. Because PLS will normalize the locations to	Xmin/Xmax and Ymin/Ymax, you don't need to worry about the exact locations.
 
-	Here is the details of how to add a Standard 10-20 EEG System
-	with 19 cap electrodes:
+Here is the details of how to add a Standard 10-20 EEG System with 19 cap electrodes:
 
-	1. First step:	Put all electrode names on a piece of grid 
-		paper, and make sure that they are spatially located 
-		appropriately.
+1. First step:	Put all electrode names on a piece of grid paper, and make sure that they are spatially located appropriately.
+2. Second step:	Select an origin for XY coordinates. You can pick any point (on or off any electrode) as your origin. For example, Cz is a good selection, the most lower left grid also serves a good selection.
+3. Third step:	Use a ruler (or count the grid) to measure the x and y locations from the origin.
+4. Forth step:	Pick any of the 4 PLS electrode systems for your system. In PLS, each system is determined by a	"erp_loc*.mat" MATLAB file. We have:
+  erp_loc_besa148.mat (default)
+  erp_loc_egi128.mat
+  erp_loc_egi256.mat
+  erp_loc_ctf150.mat
 
-	2. Second step:	Select an origin for XY coordinates. You can 
-		pick any point (on or off any electrode) as your 
-		origin. For example, Cz is a good selection, the most 
-		lower left grid also serves a good selection.
+Since "erp_loc_besa148.mat" is the default system for "Edit Channel Order" window, it will be convenient for you if you also pick this one.
 
-	3. Third step:	Use a ruler (or count the grid) to measure the 
-		x and y locations from the origin.
+The whole idea is to write one of the four files above in your own PLS working directory. So PLS will pick the one in your own directory (the same directory for sessiondata file and result file), rather than the PLS applications directory.
 
-	4. Forth step:	Pick any of the 4 PLS electrode systems for
-		your system. In PLS, each system is determined by a
-		"erp_loc*.mat" MATLAB file. We have:
-			erp_loc_besa148.mat (default)
-			erp_loc_egi128.mat
-			erp_loc_egi256.mat
-			erp_loc_ctf150.mat
-		Since "erp_loc_besa148.mat" is the default system for 
-		"Edit Channel Order" window, it will be convenient for
-		you if you also pick this one.
+All four electrode system files in PLS contain two variables:
 
-	The whole idea is to write one of the four files above in your
-	own PLS working directory. So PLS will pick the one in your own
-	directory (the same directory for sessiondata file and result 
-	file), rather than the PLS applications directory.
-
-	All four electrode system files in PLS contain two variables:
-
-	1. chan_nam (char array) - the number of rows is the number of
-		channels; the number of columns is the longest length 
-		of the electrode names.
-	2. chan_loc (double array) - the number of rows is the number 
-		of channels; column one is for x values, and column 
-		two is for y values.
-
-	For example:
-
-		chan_nam=[
-			'Fp1'
-			'Fp2'
-			'F7 '
-			'F3 '
-			'Fz '
-			'F4 '
-			'F8 '
-			'T7 '
-			'C3 '
-			'Cz '
-			'C4 '
-			'T8 '
-			'P7 '
-			'P3 '
-			'Pz '
-			'P4 '
-			'P8 '
-			'O1 '
-			'O2 ']
-
-		chan_loc=[
-			-3  10
-			3   10
-			-8  6
-			-5  7
-			0   8
-			5   7
-			8   6
-			-10 0
-			-7  0
-			0   0
-			7   0
-			10  0
-			-8  -6
-			-5  -7
-			0   -8
-			5   -7
-			8   -6
-			-3  -10
-			3   -10]
-
-		save erp_loc_besa148 chan_loc chan_nam
-
-	Now you will use your own electrode system in "Edit Channel 
-	Order" window if you select "ERP/BESAThetaPhi" system.
+1. chan_nam (char array) - the number of rows is the number of channels; the number of columns is the longest length of the electrode names.
+2. chan_loc (double array) - the number of rows is the number of channels; column one is for x values, and column two is for y values. For example:
 
 
-Q:	I wrote a batch file to create fMRI datamat. I have five 
-	conditions and two runs. Since I set "across_run" keyword to 
-	"0" (merging data within each run), I will have ten conditions.
-	I listed all 10 after 10 "cond_name" keywords. When I run the 
-	batch, I got error message saying "Index exceeds matrix 
-	dimensions".
+```
+    chan_nam=[
+	'Fp1'
+	'Fp2'
+	'F7 '
+	'F3 '
+	'Fz '
+	'F4 '
+	'F8 '
+	'T7 '
+	'C3 '
+	'Cz '
+	'C4 '
+	'T8 '
+	'P7 '
+	'P3 '
+	'Pz '
+	'P4 '
+	'P8 '
+	'O1 '
+	'O2 ']
 
-A:	You can only list your five conditions after five "cond_name" 
-	keywords. This is because PLS applications will expand your 5 
-	conditions in your 2 runs to something like Run1Cond1, ..., 
-	Run2Cond4, Run2Cond5, etc.
+    chan_loc=[
+	-3  10
+	3   10
+	-8  6
+	-5  7
+	0   8
+	5   7
+	8   6
+	-10 0
+	-7  0
+	0   0
+	7   0
+	10  0
+	-8  -6
+	-5  -7
+	0   -8
+	5   -7
+	8   -6
+	-3  -10
+	3   -10]
+
+    save erp_loc_besa148 chan_loc chan_nam
+```
+
+Now you will use your own electrode system in "Edit Channel Order" window if you select "ERP/BESAThetaPhi" system.
 
 
-Q:	What should be the content of input file for "multiple voxel 
-	extraction"? I created a text file with 1 XYZ coordinate per 
-	row. However, I keep getting an error message.
+### I wrote a batch file to create fMRI datamat. I have five conditions and two runs. Since I set "across_run" keyword to "0" (merging data within each run), I will have ten conditions. I listed all 10 after 10 "cond_name" keywords. When I run the batch, I got error message saying "Index exceeds matrix dimensions".
 
-A:	That's the correct content. However, please make sure that the
-	XYZ coordinates should be in unit of millimeter (Note: we did 
-	use absolute voxel location before 15-SEP-2006). You can use 
-	script "xyz2xyzmm.m" to easily convert locations in voxel to
-	locations in millimeter.
+You can only list your five conditions after five "cond_name" keywords. This is because PLS applications will expand your 5 conditions in your 2 runs to something like Run1Cond1, ..., Run2Cond4, Run2Cond5, etc.
 
 
-Q:	When I use the multiple voxel extraction, does it output the
-	baseline-adjusted values or the raw image values?
+### What should be the content of input file for "multiple voxel extraction"? I created a text file with 1 XYZ coordinate per row. However, I keep getting an error message.
 
-A:	It outputs the baseline-adjusted value (from sessiondata.mat),
-	and there is no raw image values kept. If you need raw image 
-	values, you have to load images by yourself, and extract only 
-	the voxels indexed by the XYZmm file you provided.
+That's the correct content. However, please make sure that the XYZ coordinates should be in unit of millimeter (Note: we did use absolute voxel location before 15-SEP-2006). You can use script "xyz2xyzmm.m" to easily convert locations in voxel to locations in millimeter.
 
 
-Q:	I would like to get intensity values at particular coordinates
-	from the raw image. How do I load image and extract the voxel
-	intensity from XYZmm file?
+### When I use the multiple voxel extraction, does it output the baseline-adjusted values or the raw image values?
 
-A:	Let's say your raw image is:
+It outputs the baseline-adjusted value (from sessiondata.mat), and there is no raw image values kept. If you need raw image values, you have to load images by yourself, and extract only the voxels indexed by the XYZmm file you provided.
 
-		filename = 'SCAN.img';
-		or filename = 'SCAN.nii';
 
-	and you would like to get the intensity values at particular
-	coordinates from it.
+### I would like to get intensity values at particular coordinates from the raw image. How do I load image and extract the voxel intensity from XYZmm file?
 
-	First, you need to load the image by yourself:
+Let's say your raw image is:
 
-		A = load_nii(filename);
+    filename = 'SCAN.img';
 
-	Then, display the image:
+or
 
-		view_nii(A);
+    filename = 'SCAN.nii';
 
-	Since you have already prepared XYZ(mm) in voxel file, you 
-	need to switch the selection of "Axes Unit" from "Voxel" to
-	"Millimeter", and then enter each XYZmm value in "[X Y Z] 
-	at crosshair" field and click TAB key.
+and you would like to get the intensity values at particular coordinates from it.
 
-	The value displayed in "Value at crosshair" is the intensity
-	value at the particular coordinate you entered.
+First, you need to load the image by yourself:
 
-	If you have many coordinates, you can use the simple script
-	below to automatically extract intensity values list from
-	locations list in your XYZmm file:
+`A = load_nii(filename);`
 
+Then, display the image:
+
+`view_nii(A);`
+
+Since you have already prepared XYZ(mm) in voxel file, you need to switch the selection of "Axes Unit" from "Voxel" to "Millimeter", and then enter each XYZmm value in "[X Y Z] at crosshair" field and click TAB key.
+
+The value displayed in "Value at crosshair" is the intensity value at the particular coordinate you entered.
+
+If you have many coordinates, you can use the simple script below to automatically extract intensity values list from locations list in your XYZmm file:
+
+```
 		I = []; xyz = xyzmm2xyz(xyzmm, result_file);
 
 		for i = 1:size(xyz, 1)
 		   I = [I; A.img(xyz(i,1), xyz(i,2), xyz(i,3)];
 		end
+```
 
 
-Q:	In E.R.fMRI and Blocked fMRI datamat create window, what
-	does the "Normalize data with ref.scans" check box mean?
+### In E.R.fMRI and Blocked fMRI datamat create window, what does the "Normalize data with ref.scans" check box mean?
 
-A:	This check box is checked by default to remove the low 
-	frequency noises and scale the data. The formula for this 
-	check box is very simple:
+This check box is checked by default to remove the low frequency noises and scale the data. The formula for this check box is very simple:
 
-		data = (data - ref_data) * 100 ./ ref_data
+`	data = (data - ref_data) * 100 ./ ref_data`
 
-	This way, activity for each event is expressed as a percentage
-	change from the reference scan (i.e. baseline) similar to what
-	is done for ERP, where activity is expressed as a change from 
-	prestimulus baseline.
+This way, activity for each event is expressed as a percentage change from the reference scan (i.e. baseline) similar to what is done for ERP, where activity is expressed as a change from prestimulus baseline.
 
-	Please keep this check box checked unless you have a good 
-	reason not to do so.
+Please keep this check box checked unless you have a good reason not to do so.
 
 
 Q:	I have completed a group analysis with 7 subjects under 3
