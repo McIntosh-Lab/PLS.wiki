@@ -10,7 +10,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
 Check out the [FAQ](https://github.com/McIntosh-Lab/PLS/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/PLS/discussions) if you need help.
 
 
-# PLS Wiki Outline
+## PLS Wiki Outline
 
 * [Home](https://github.com/McIntosh-Lab/PLS/wiki)
 * [User Guide for PLS Applications](https://github.com/McIntosh-Lab/PLS/wiki/User-Guide)
