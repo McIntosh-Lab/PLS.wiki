@@ -199,11 +199,11 @@ and you would like to get the intensity values at particular coordinates from it
 
 First, you need to load the image by yourself:
 
-`A = load_nii(filename);`
+    A = load_nii(filename);
 
 Then, display the image:
 
-`view_nii(A);`
+    view_nii(A);
 
 Since you have already prepared XYZ(mm) in voxel file, you need to switch the selection of "Axes Unit" from "Voxel" to "Millimeter", and then enter each XYZmm value in "[X Y Z] at crosshair" field and click TAB key.
 
@@ -212,11 +212,11 @@ The value displayed in "Value at crosshair" is the intensity value at the partic
 If you have many coordinates, you can use the simple script below to automatically extract intensity values list from locations list in your XYZmm file:
 
 ```
-		I = []; xyz = xyzmm2xyz(xyzmm, result_file);
+I = []; xyz = xyzmm2xyz(xyzmm, result_file);
 
-		for i = 1:size(xyz, 1)
-		   I = [I; A.img(xyz(i,1), xyz(i,2), xyz(i,3)];
-		end
+for i = 1:size(xyz, 1)
+   I = [I; A.img(xyz(i,1), xyz(i,2), xyz(i,3)];
+end
 ```
 
 
@@ -224,156 +224,81 @@ If you have many coordinates, you can use the simple script below to automatical
 
 This check box is checked by default to remove the low frequency noises and scale the data. The formula for this check box is very simple:
 
-`	data = (data - ref_data) * 100 ./ ref_data`
+`data = (data - ref_data) * 100 ./ ref_data`
 
 This way, activity for each event is expressed as a percentage change from the reference scan (i.e. baseline) similar to what is done for ERP, where activity is expressed as a change from prestimulus baseline.
 
 Please keep this check box checked unless you have a good reason not to do so.
 
 
-Q:	I have completed a group analysis with 7 subjects under 3
-	conditions (positive, negtive and neutral) using Non-Rotated
-	Task PLS. When showing the result, how could I find the the
-	values of latent vectors for design contrast?
+### I have completed a group analysis with 7 subjects under 3 conditions (positive, negtive and neutral) using Non-Rotated Task PLS. When showing the result, how could I find the the values of latent vectors for design contrast?
 
-A:	Click "Design Scores and LVs Plot" in the "Windows" menu of 
-	the result display window. The Design Scores for each latent
-	variable reflect the impact of your contrast data.
+Click "Design Scores and LVs Plot" in the "Windows" menu of the result display window. The Design Scores for each latent variable reflect the impact of your contrast data.
 
 
-Q:	In my result the "Brain LV" view is very different from the 
-	"Bootstrap Ratio" view with default threshold, and which view
-	do I prefer to support my experiment result?
+### In my result the "Brain LV" view is very different from the "Bootstrap Ratio" view with default threshold, and which view do I prefer to support my experiment result?
 
-A:	The Bootstrap Ratio view gives you a "stability map", so you
-	can focus on the high positve (or high negative) voxels in the
-	Bootstrap Ratio view. "Brain LV" gives you a "activation map",
-	so it is the one to support your experiment result. The 
-	positive (negative) values in "Brain LV" should be consistent 
-	with the one in Design Scores plot.
+The Bootstrap Ratio view gives you a "stability map", so you can focus on the high positve (or high negative) voxels in the Bootstrap Ratio view. "Brain LV" gives you a "activation map", so it is the one to support your experiment result. The positive (negative) values in "Brain LV" should be consistent with the one in Design Scores plot.
 
 
-Q:	I have more than one runs in my MRI study. However, for some
-	runs, I do not have all the conditions. How should I fill out
-	the onset field?
+### I have more than one runs in my MRI study. However, for some runs, I do not have all the conditions. How should I fill out the onset field?
 
-A:	If you want to exclude certain conditions for certain runs, 
-	you can simply put a -1 for the onset field, (and put a 1 for 
-	the length of Blocked fMRI). Then in "Merge data" under session
-	window, choose "Across All Runs" to create a datamat. Please 
-	ignore the command line message saying "Scans -01 not included 
-	due to out of bound". You cannot choose "Within each run only",
-	since you do not have all the conditions filled for every 
-	runs. In additon, for each condition, you must have at least 
-	one valid onset (not -1) in one of your runs.
+If you want to exclude certain conditions for certain runs, you can simply put a -1 for the onset field, (and put a 1 for the length of Blocked fMRI). Then in "Merge data" under session window, choose "Across All Runs" to create a datamat. Please ignore the command line message saying "Scans -01 not included due to out of bound". You cannot choose "Within each run only", since you do not have all the conditions filled for every runs. In additon, for each condition, you must have at least one valid onset (not -1) in one of your runs.
 
 
-Q:	Why the results I obtained using Matlab 7 cannot be loaded
-	under earlier version of Matlabs?
+### Why the results I obtained using Matlab 7 cannot be loaded under earlier version of Matlabs?
 
-A:	In order to load results generated using Matlab 7 on earlier
-	versions of Matlab, a special Matlab 7 switch must be included
-	during the saving process. Since such a switch is not coded in
-	the package, a small program called 'matlab7to5.m' is included
-	to covert the .mat files generated from Matlab 7 to be loaded
-	on earlier versions of Matlab that are above Matlab 5.
+In order to load results generated using Matlab 7 on earlier versions of Matlab, a special Matlab 7 switch must be included during the saving process. Since such a switch is not coded in the package, a small program called 'matlab7to5.m' is included to covert the .mat files generated from Matlab 7 to be loaded on earlier versions of Matlab that are above Matlab 5.
 
 
-Q:	I got "divide by zero" error when I tried to run Behavior PLS
-	analysis, while there is no error when I ran task PLS.
+### I got "divide by zero" error when I tried to run Behavior PLS analysis, while there is no error when I ran task PLS.
 
-A:	There are two reasons that could bring you into this trouble:
+There are two reasons that could bring you into this trouble:
 
-	1. You must have at least 3 subjects to do the behavior PLS.
-
-	2. Values should not be all the same for behavior data. Even
-	   if they are really all the same, you must add (or minus) an
-	   insignificant value to make it work.
+1. You must have at least 3 subjects to do the behavior PLS.
+2. Values should not be all the same for behavior data. Even if they are really all the same, you must add (or minus) an insignificant value to make it work.
 
 
-Q:	Is there any restriction on file name?
+### Is there any restriction on file name?
 
-A:	Yes, but not many. There are 2 kinds of major files that will 
-	be used in PLS applications. They are sessiondata file, and 
-	result file.
+Yes, but not many. There are 2 kinds of major files that will be used in PLS applications. They are sessiondata file, and result file.
 
-	The 2 major files must be in the forms of:
+The 2 major files must be in the forms of:
+    *_MODULEsessiondata.mat
+    *_MODULEresult.mat
 
-		*_MODULEsessiondata.mat
-		*_MODULEresult.mat
+You can replace MODULE with any of PET, ERP, fMRI, BfMRI, or STRUCT depending which PLS method are you working on, and the dialogbox will always prompt you with the correct MODULE.
 
-	You can replace MODULE with any of PET, ERP, fMRI, BfMRI, or 
-	STRUCT depending which PLS method are you working on, and the 
-	dialogbox will always prompt you with the correct MODULE.
+You cannot insert your own string into the above forms and break it. However, you can always use your own string before "_MODULE", which is called "prefix" in PLS applications. I do not recommend you to use any blank space or symbol characters like "+ - * / % ^ $ ' ..." etc. inside the string.
 
-	You cannot insert your own string into the above forms and
-	break it. However, you can always use your own string before 
-	"_MODULE", which is called "prefix" in PLS applications. I do 
-	not recommend you to use any blank space or symbol characters 
-	like "+ - * / % ^ $ ' ..." etc. inside the string.
-
-	In addition, you should not rename the filename manually by 
-	yourself, since this will break the filename linkage stored
-	inside the above major files.
+In addition, you should not rename the filename manually by yourself, since this will break the filename linkage stored	inside the above major files.
 
 
-Q:	When I opened the result file, it crashed and told me that the
-	datamat file was unable to open. But I checked and the datamat
-	files are there in my datamat directory.
+### When I opened the result file, it crashed and told me that the datamat file was unable to open. But I checked and the datamat files are there in my datamat directory.
 
-A:	In the early version of PLS applications, we placed the datamat 
-	files location in the 'pls_data_path' variable. However, this 
-	also caused troubles when people tried to copy those datamat
-	files from directory to directory, and even from one computer
-	to the other.
+In the early version of PLS applications, we placed the datamat files location in the 'pls_data_path' variable. However, this also caused troubles when people tried to copy those datamat files from directory to directory, and even from one computer to the other.
 
-	So we decided to use the "current directory" rather than the 
-	stored 'pls_data_path' variable for "Run PLS" window and "PLS 
-	result" window.
+So we decided to use the "current directory" rather than the stored 'pls_data_path' variable for "Run PLS" window and "PLS result" window.
 
 
-Q:	When I add or edit subject directory for ERP and PET, I saw
-	an edit box called "Number of character for subject initial".
-	What should I enter?
+### When I add or edit subject directory for ERP and PET, I saw	an edit box called "Number of character for subject initial". What should I enter?
 
-A:	For ERP and PET data, each subject has its own directory.
-	Each raw data inside the subject directory stand for one
-	conditions in this subject. The name of these files can be 
-	arbitrary; however, if you give "consistent naming across 
-	subjects", it will be convenience for you to match those
-	conditions.
+For ERP and PET data, each subject has its own directory. Each raw data inside the subject directory stand for one conditions in this subject. The name of these files can be arbitrary; however, if you give "consistent naming across subjects", it will be convenience for you to match those conditions.
 
-	Here is what the "consistent naming across subjects" means:
+Here is what the "consistent naming across subjects" means:
 
-	1. All subject files consist 2 parts, subject initial part
-	   and condition name part. e.g. SubjInit1_CondName1
-	2. Across all subject directories, the condition name part
-	   should be the same for the same condition.
-	3. Within each subject directory, the subject initial part
-	   should be the same for all conditions within this subject.
+1. All subject files consist 2 parts, subject initial part and condition name part. e.g. SubjInit1_CondName1
+2. Across all subject directories, the condition name part should be the same for the same condition.
+3. Within each subject directory, the subject initial part should be the same for all conditions within this subject.
 
-	Here is how to make this feature work for you:
+Here is how to make this feature work for you:
 
-	1. Enter the length of the subject initials in the "Number of
-	   Characters for subject initial" box. (You can disable this
-	   feature by leaving this value as default -1)
-	2. Click Add or Edit button in the same window (Edit Subject
-	   Directory window), and a window called Subject Directory
-	   Detail will open.
-	3. Select one of subjects that will be used in this datamat
-	   group (Note: Remember to only select 1 subject this time).
-	4. If you have "consistent naming across subjects", you will
-	   notice that "File names are the same across subjects" check
-	   box is checked. Uncheck it to disable this feature.
-	5. Go to right hand side, select correct subject files that 
-	   match the inputted conditions at their left side. Make sure
-	   that no subject file can be duplicated.
-	6. If you have multiple subjects in this group, you can now
-	   select the rest of subjects by holding Shift or Ctrl key
-	   combination while selecting (Note: You cannot do so before
-	   this step).
-	7. Click Done button when you finish, and return to "Session
-	   Information" window.
+1. Enter the length of the subject initials in the "Number of Characters for subject initial" box. (You can disable this feature by leaving this value as default -1)
+2. Click Add or Edit button in the same window (Edit Subject Directory window), and a window called Subject Directory Detail will open.	3. Select one of subjects that will be used in this datamat group (Note: Remember to only select 1 subject this time).
+4. If you have "consistent naming across subjects", you will notice that "File names are the same across subjects" check box is checked. Uncheck it to disable this feature.
+5. Go to right hand side, select correct subject files that match the inputted conditions at their left side. Make sure that no subject file can be duplicated.
+6. If you have multiple subjects in this group, you can now select the rest of subjects by holding Shift or Ctrl key combination while selecting (Note: You cannot do so before this step).
+7. Click Done button when you finish, and return to "Session Information" window.
 
 
 Q:	I received a "Subject file name convention is not consistent"
