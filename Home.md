@@ -76,3 +76,4 @@ Journal articles to support this package can be found here.
     * [Appendix C: Plot Bootstrap Results for Region of Interest (ROI) analyses](https://github.com/McIntosh-Lab/PLS/wiki/Appendix#appendix-c-plot-bootstrap-results-for-region-of-interest-roi-analyses)
   * [Acknowledgments](https://github.com/McIntosh-Lab/PLS/wiki/Acknowledgments)
   * [References](https://github.com/McIntosh-Lab/PLS/wiki/References)
+* [FAQ](https://github.com/McIntosh-Lab/PLS/wiki/FAQ)
