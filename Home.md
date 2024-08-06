@@ -1,3 +1,15 @@
+## Welcome
+Welcome to the `PLS` wiki! This is the knowledge base for the Partial Least Squares applications package.
+
+## Searching the Wiki
+To search for content in our codebase, wiki, or discussions, enter the following in the GitHub search bar:
+
+`repo:McIntosh-Lab/PLS <content_keywords>`
+
+## Need help?
+Check out the [FAQ](https://github.com/McIntosh-Lab/PLS/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/PLS/discussions) if you need help.
+
+
 # PLS Wiki Outline
 
 * [Home](https://github.com/McIntosh-Lab/PLS/wiki)
